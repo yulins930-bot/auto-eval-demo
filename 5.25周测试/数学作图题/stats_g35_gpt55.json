@@ -1,0 +1,258 @@
+{
+  "Gemini_3_5_Flash": {
+    "model": "Gemini 3.5 Flash",
+    "samples_dedup": 132,
+    "topics": 3,
+    "parse_fail_rows": 15,
+    "scored_instances": 425,
+    "micro_accuracy": 0.7882,
+    "micro_cohen_kappa": 0.6649,
+    "micro_macro_f1": 0.6534,
+    "exact_sample_match_rate": 0.5214,
+    "exact_sample_match": 61,
+    "exact_sample_valid": 117,
+    "by_point": {
+      "采分点1": {
+        "n": 117,
+        "accuracy": 0.8376,
+        "cohen_kappa": 0.7637,
+        "macro_f1": 0.7699,
+        "mae": 0.4017,
+        "score_agree": 98,
+        "reason_agree_rate": 0.0,
+        "reason_agree": 0
+      },
+      "采分点2": {
+        "n": 117,
+        "accuracy": 0.8034,
+        "cohen_kappa": 0.6366,
+        "macro_f1": 0.4368,
+        "mae": 0.4359,
+        "score_agree": 94,
+        "reason_agree_rate": 0.0,
+        "reason_agree": 0
+      },
+      "采分点3": {
+        "n": 117,
+        "accuracy": 0.6581,
+        "cohen_kappa": 0.4566,
+        "macro_f1": 0.4378,
+        "mae": 0.8462,
+        "score_agree": 77,
+        "reason_agree_rate": 0.0085,
+        "reason_agree": 1
+      },
+      "采分点4": {
+        "n": 37,
+        "accuracy": 0.9189,
+        "cohen_kappa": 0.5277,
+        "macro_f1": 0.7633,
+        "mae": 0.1622,
+        "score_agree": 34,
+        "reason_agree_rate": 0.027,
+        "reason_agree": 1
+      },
+      "采分点5": {
+        "n": 37,
+        "accuracy": 0.8649,
+        "cohen_kappa": 0.251,
+        "macro_f1": 0.6055,
+        "mae": 0.2703,
+        "score_agree": 32,
+        "reason_agree_rate": 0.0,
+        "reason_agree": 0
+      }
+    },
+    "by_topic": {
+      "75442b9f41de4e7090f35b67a6c3d543#21+": {
+        "采分点1": {
+          "n": 37,
+          "accuracy": 0.8108,
+          "cohen_kappa": 0.1279
+        },
+        "采分点2": {
+          "n": 37,
+          "accuracy": 0.9459,
+          "cohen_kappa": 0.0
+        },
+        "采分点3": {
+          "n": 37,
+          "accuracy": 0.8649,
+          "cohen_kappa": 0.3934
+        },
+        "采分点4": {
+          "n": 37,
+          "accuracy": 0.9189,
+          "cohen_kappa": 0.5277
+        },
+        "采分点5": {
+          "n": 37,
+          "accuracy": 0.8649,
+          "cohen_kappa": 0.251
+        }
+      },
+      "99d4d9cfdbb34e7b804940c545903992#9++": {
+        "采分点1": {
+          "n": 41,
+          "accuracy": 0.9512,
+          "cohen_kappa": 0.9285
+        },
+        "采分点2": {
+          "n": 41,
+          "accuracy": 0.7561,
+          "cohen_kappa": 0.1126
+        },
+        "采分点3": {
+          "n": 41,
+          "accuracy": 0.7805,
+          "cohen_kappa": 0.2515
+        }
+      },
+      "a5efe6aa54ce4126b273a331af1839c2#24+": {
+        "采分点1": {
+          "n": 39,
+          "accuracy": 0.7436,
+          "cohen_kappa": 0.0
+        },
+        "采分点2": {
+          "n": 39,
+          "accuracy": 0.7179,
+          "cohen_kappa": 0.0
+        },
+        "采分点3": {
+          "n": 39,
+          "accuracy": 0.3333,
+          "cohen_kappa": 0.0231
+        }
+      }
+    }
+  },
+  "GPT_5_5": {
+    "model": "GPT 5.5",
+    "samples_dedup": 132,
+    "topics": 3,
+    "parse_fail_rows": 6,
+    "scored_instances": 460,
+    "micro_accuracy": 0.863,
+    "micro_cohen_kappa": 0.7794,
+    "micro_macro_f1": 0.7407,
+    "exact_sample_match_rate": 0.6667,
+    "exact_sample_match": 84,
+    "exact_sample_valid": 126,
+    "by_point": {
+      "采分点1": {
+        "n": 126,
+        "accuracy": 0.9365,
+        "cohen_kappa": 0.9061,
+        "macro_f1": 0.8705,
+        "mae": 0.127,
+        "score_agree": 118,
+        "reason_agree_rate": 0.0159,
+        "reason_agree": 2
+      },
+      "采分点2": {
+        "n": 126,
+        "accuracy": 0.8254,
+        "cohen_kappa": 0.6652,
+        "macro_f1": 0.4645,
+        "mae": 0.2937,
+        "score_agree": 104,
+        "reason_agree_rate": 0.0079,
+        "reason_agree": 1
+      },
+      "采分点3": {
+        "n": 126,
+        "accuracy": 0.7937,
+        "cohen_kappa": 0.6207,
+        "macro_f1": 0.4778,
+        "mae": 0.3651,
+        "score_agree": 100,
+        "reason_agree_rate": 0.0317,
+        "reason_agree": 4
+      },
+      "采分点4": {
+        "n": 41,
+        "accuracy": 0.9268,
+        "cohen_kappa": 0.6886,
+        "macro_f1": 0.8425,
+        "mae": 0.1463,
+        "score_agree": 38,
+        "reason_agree_rate": 0.0244,
+        "reason_agree": 1
+      },
+      "采分点5": {
+        "n": 41,
+        "accuracy": 0.9024,
+        "cohen_kappa": 0.6095,
+        "macro_f1": 0.8048,
+        "mae": 0.1951,
+        "score_agree": 37,
+        "reason_agree_rate": 0.0976,
+        "reason_agree": 4
+      }
+    },
+    "by_topic": {
+      "75442b9f41de4e7090f35b67a6c3d543#21+": {
+        "采分点1": {
+          "n": 41,
+          "accuracy": 0.8293,
+          "cohen_kappa": 0.3608
+        },
+        "采分点2": {
+          "n": 41,
+          "accuracy": 0.7561,
+          "cohen_kappa": 0.0639
+        },
+        "采分点3": {
+          "n": 41,
+          "accuracy": 0.6098,
+          "cohen_kappa": 0.052
+        },
+        "采分点4": {
+          "n": 41,
+          "accuracy": 0.9268,
+          "cohen_kappa": 0.6886
+        },
+        "采分点5": {
+          "n": 41,
+          "accuracy": 0.9024,
+          "cohen_kappa": 0.6095
+        }
+      },
+      "99d4d9cfdbb34e7b804940c545903992#9++": {
+        "采分点1": {
+          "n": 46,
+          "accuracy": 0.9783,
+          "cohen_kappa": 0.9682
+        },
+        "采分点2": {
+          "n": 46,
+          "accuracy": 0.7391,
+          "cohen_kappa": 0.128
+        },
+        "采分点3": {
+          "n": 46,
+          "accuracy": 0.8043,
+          "cohen_kappa": 0.3408
+        }
+      },
+      "a5efe6aa54ce4126b273a331af1839c2#24+": {
+        "采分点1": {
+          "n": 39,
+          "accuracy": 1.0,
+          "cohen_kappa": 1.0
+        },
+        "采分点2": {
+          "n": 39,
+          "accuracy": 1.0,
+          "cohen_kappa": 1.0
+        },
+        "采分点3": {
+          "n": 39,
+          "accuracy": 0.9744,
+          "cohen_kappa": 0.0
+        }
+      }
+    }
+  }
+}

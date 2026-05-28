@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>语文错别字评测</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+  <style>
+    :root { font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; }
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 24px; background: #f5f6fa; color: #1a1a2e; }
+    .container { max-width: 1100px; margin: 0 auto; }
+    h1 { font-size: 1.75rem; margin-bottom: 8px; color: #16213e; }
+    .subtitle { color: #666; margin-bottom: 4px; }
+    .sample-note { color: #888; font-size: 0.9rem; margin-bottom: 24px; }
+    section { background: #fff; border-radius: 12px; padding: 20px; margin-bottom: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
+    section h2 { font-size: 1.15rem; margin: 0 0 16px 0; color: #0f3460; border-bottom: 2px solid #e94560; padding-bottom: 8px; }
+    .chart-wrap { position: relative; height: 360px; margin: 16px 0; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { border: 1px solid #ddd; padding: 10px 12px; text-align: center; }
+    th { background: #0f3460; color: #fff; }
+    tr:nth-child(even) { background: #f8f9fa; }
+    .rank-1 { background: #e8f5e9 !important; font-weight: 600; }
+    .xianzhuang { background: #fff8e1 !important; font-weight: 600; border-left: 4px solid #ff9800; }
+    .analysis { line-height: 1.8; color: #333; }
+    .analysis p { margin: 0 0 12px 0; }
+    footer { text-align: center; color: #888; font-size: 0.85rem; margin-top: 24px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>语文错别字评测</h1>
+    <p class="subtitle">AI 模型批阅效果汇总 · 现状基准：OCR（gemini_3.0_flash_v0）</p>
+    <p class="sample-note">样本量：各模型 143～1,655 字符</p>
+
+    <section>
+      <h2>宏观分析</h2>
+      <div class="analysis"><p><strong>1. 样本概况</strong>：本次评测覆盖 5 个 AI 模型，各模型样本量 143～1,655 字符，以 OCR 识别结果作为现状基准进行对比。</p><p><strong>2. 总体表现</strong>：AI 模型总体准确率区间为 69.1%～76.9%，均值 72.8%。GPT 5.2 以 76.9% 领先。</p><p><strong>3. 正确字识别</strong>：各模型正确字判对率普遍较高（89.0% 均值），说明对「无错误」字符的识别较为稳定。</p><p><strong>4. 错字识别短板</strong>：错字判对率整体偏低（均值 14.9%），是制约总体准确率的核心瓶颈；Gemini 3.1 Pro 仅 2.1%，Seed 2.0 Pro 达 31.8%。</p><p><strong>5. 别字识别</strong>：别字判对率均值 77.5%，介于正确字与错字之间，部分模型（如 GPT 5.2）在别字识别上表现突出。</p><p><strong>6. 与现状对比</strong>：最优 AI 模型总体准确率较 OCR 现状基准高 0.1 个百分点，说明 AI 语义理解在错别字判别上具有提升空间。</p><p><strong>7. 建议</strong>：建议针对错字场景加强 prompt 设计与样本训练，重点提升错字判对率；同时可结合别字、错字的混淆模式进行定向优化。</p></div>
+    </section>
+
+    <section>
+      <h2>总体准确率对比</h2>
+      <div class="chart-wrap"><canvas id="chartTotal"></canvas></div>
+    </section>
+
+    <section>
+      <h2>分项准确率对比（正确字 / 别字 / 错字）</h2>
+      <div class="chart-wrap"><canvas id="chartBreakdown"></canvas></div>
+    </section>
+
+    <section>
+      <h2>数据明细表</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>模型</th>
+            <th>样本量</th>
+            <th>正确字判对率</th>
+            <th>别字判对率</th>
+            <th>错字判对率</th>
+            <th>总体准确率</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="xianzhuang"><td>现状</td><td>1,655</td><td>98.49%</td><td>84.62%</td><td>1.74%</td><td>76.86%</td></tr>
+          <tr class="rank-1"><td>GPT 5.2</td><td>143</td><td>90.24%</td><td>93.55%</td><td>23.33%</td><td>76.92%</td></tr>
+          <tr><td>Gemini 3.1 Pro</td><td>253</td><td>93.71%</td><td>84.78%</td><td>2.08%</td><td>74.70%</td></tr>
+          <tr><td>Gemini 3.0 Flash</td><td>1,655</td><td>94.69%</td><td>66.48%</td><td>9.01%</td><td>73.78%</td></tr>
+          <tr><td>Seed 1.6</td><td>1,648</td><td>88.72%</td><td>63.19%</td><td>8.24%</td><td>69.30%</td></tr>
+          <tr><td>Seed 2.0 Pro</td><td>346</td><td>77.48%</td><td>79.31%</td><td>31.82%</td><td>69.08%</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <footer>由 summary_accuracy.py 生成</footer>
+  </div>
+
+  <script>
+    const labels = ["\u73b0\u72b6", "GPT 5.2", "Gemini 3.1 Pro", "Gemini 3.0 Flash", "Seed 1.6", "Seed 2.0 Pro"];
+    const correctVals = [98.49, 90.24, 93.71, 94.69, 88.72, 77.48];
+    const bieziVals = [84.62, 93.55, 84.78, 66.48, 63.19, 79.31];
+    const cuoziVals = [1.74, 23.33, 2.08, 9.01, 8.24, 31.82];
+    const totalVals = [76.86, 76.92, 74.7, 73.78, 69.3, 69.08];
+    const colors = ['#4ecca3', '#5d8bf4', '#e94560', '#0f3460', '#f39c12', '#9b59b6'];
+
+    new Chart(document.getElementById('chartTotal'), {
+      type: 'bar',
+      data: {
+        labels: labels,
+        datasets: [{
+          label: '总体准确率 (%)',
+          data: totalVals,
+          backgroundColor: labels.map((l, i) => l === '现状' ? '#ff9800' : colors[i % colors.length]),
+        }]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: {
+          legend: { display: false },
+          tooltip: { callbacks: { afterLabel: (ctx) => totalVals[ctx.dataIndex].toFixed(2) + '%' } }
+        },
+        scales: {
+          y: { min: 0, max: 100, title: { display: true, text: '准确率 (%)' } },
+          x: { title: { display: true, text: '模型' } }
+        }
+      }
+    });
+
+    new Chart(document.getElementById('chartBreakdown'), {
+      type: 'bar',
+      data: {
+        labels: labels,
+        datasets: [
+          { label: '正确字判对率', data: correctVals, backgroundColor: '#4caf50' },
+          { label: '别字判对率', data: bieziVals, backgroundColor: '#ff9800' },
+          { label: '错字判对率', data: cuoziVals, backgroundColor: '#d32f2f' },
+        ]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: {
+          legend: { position: 'top' },
+          tooltip: { callbacks: { afterLabel: (ctx) => ctx.raw.toFixed(2) + '%' } }
+        },
+        scales: {
+          y: { min: 0, max: 100, title: { display: true, text: '准确率 (%)' } },
+          x: { title: { display: true, text: '模型' } }
+        }
+      }
+    });
+  </script>
+</body>
+</html>

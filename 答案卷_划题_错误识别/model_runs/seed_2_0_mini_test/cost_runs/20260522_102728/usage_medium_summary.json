@@ -1,0 +1,50 @@
+{
+  "schema": "llm_usage_summary_v1",
+  "ts_utc": "2026-05-22T02:28:03.337709+00:00",
+  "totals": {
+    "prompt_tokens": 45931,
+    "completion_tokens": 32909,
+    "total_tokens": 78840,
+    "reasoning_tokens": 31309,
+    "cached_tokens": 14696,
+    "visible_completion_tokens_est": 1600,
+    "cost_input_cny": 0.01148275,
+    "cost_output_cny": 0.0691089,
+    "cost_total_cny": 0.08059165
+  },
+  "reasoning_tokens_share_of_completion": 0.9514,
+  "by_stage": {
+    "main": {
+      "calls": 29,
+      "errors": 0,
+      "cost_input_cny": 0,
+      "cost_output_cny": 0,
+      "cost_total_cny": 0.08059165,
+      "prompt_tokens": 45931,
+      "completion_tokens": 32909,
+      "reasoning_tokens": 31309
+    }
+  },
+  "errors": 0,
+  "latency_ms": {
+    "count": 29.0,
+    "mean": 17068.68,
+    "p50": 16470.13,
+    "p95": 27216.47,
+    "max": 34928.07
+  },
+  "avg_cost_cny_per_completion_1k": 0.00244892,
+  "avg_cost_cny_per_successful_call": 0.00277902,
+  "run_id": "ebbeccbc4c33",
+  "jsonl_path": "C:\\Users\\ylsong10\\Desktop\\自动化_V0\\答案卷_划题_错误识别\\model_runs\\seed_2_0_mini_test\\cost_runs\\20260522_102728\\usage_medium.jsonl",
+  "call_count": 29,
+  "run_config": {
+    "model": "doubao-seed-2-0-mini-260215",
+    "provider": "gpt",
+    "ocr_only": true,
+    "classical_prefilter": false,
+    "group_by_subtopic": false,
+    "reasoning_effort": "medium",
+    "row_count": 30
+  }
+}

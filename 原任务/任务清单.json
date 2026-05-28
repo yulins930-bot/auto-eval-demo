@@ -1,0 +1,106 @@
+{
+  "version": "1.0",
+  "updated": "2026-05-19",
+  "tasks": [
+    {
+      "id": "T000",
+      "folder": "T000_平台演示用例",
+      "subject": null,
+      "name": "平台演示最小 CSV",
+      "source_dirs": ["demo"],
+      "data_type": "csv",
+      "output_format": null,
+      "platform_template": null,
+      "status": "ready"
+    },
+    {
+      "id": "T001",
+      "folder": "T001_语文_错别字识别",
+      "subject": "语文",
+      "name": "错别字/别字识别",
+      "source_dirs": ["test_chinese", "错别字"],
+      "data_type": "excel_embedded_image",
+      "primary_column": "image",
+      "ground_truth": "judge_human 或 biezi/cuozi 列",
+      "output_format": "judge_abc",
+      "platform_template": "classify_chinese_typo.j2",
+      "status": "needs_xlsx",
+      "note": "仓库内未见 sample.xlsx，需从业务侧拷贝到本目录 data/"
+    },
+    {
+      "id": "T002",
+      "folder": "T002_语文_答案卷OCR质检",
+      "subject": "语文",
+      "name": "答案卷 OCR 标答质检",
+      "source_dirs": ["答案卷_划题_错误识别"],
+      "data_type": "csv_url_image",
+      "primary_column": "answer_img_url",
+      "context_columns": ["sub_topic_stem", "ocr_standard_answer"],
+      "output_format": "verification_json",
+      "platform_template": null,
+      "status": "ready"
+    },
+    {
+      "id": "T003",
+      "folder": "T003_数学_高优抛出批改",
+      "subject": "数学",
+      "name": "数学高优抛出自动批改",
+      "source_dirs": ["3.5数学高优抛出"],
+      "data_type": "csv_url_image",
+      "primary_column": "图片URL",
+      "ground_truth": "教师评分",
+      "output_format": "score_1_05_0_neg1",
+      "platform_template": null,
+      "status": "ready"
+    },
+    {
+      "id": "T004",
+      "folder": "T004_英语_读后续写评分",
+      "subject": "英语",
+      "name": "读后续写五档评分",
+      "source_dirs": ["英语大偏差"],
+      "data_type": "csv_text",
+      "columns": ["题面", "题型", "学生作答"],
+      "output_format": "score_0_25",
+      "platform_template": null,
+      "status": "ready"
+    },
+    {
+      "id": "T005",
+      "folder": "T005_数学_几何证明",
+      "subject": "数学",
+      "name": "初中几何证明/作图",
+      "source_dirs": ["test_math/初中几何证明"],
+      "data_type": "excel_url_image",
+      "primary_column": "切图",
+      "reference_column": "正确答案",
+      "output_format": "score_numeric",
+      "platform_template": "score_geometry_proof.j2",
+      "status": "needs_xlsx"
+    },
+    {
+      "id": "T006",
+      "folder": "T006_数学_作图题评分",
+      "subject": "数学",
+      "name": "作图题按采分点评分",
+      "source_dirs": ["数学作图题", "数学作图题_v0"],
+      "data_type": "excel_embedded_image_plus_rules",
+      "rules_file": "rules/数学评分规则.txt",
+      "output_format": "per_point",
+      "platform_template": "score_drawing_math.j2",
+      "status": "needs_xlsx"
+    },
+    {
+      "id": "T007",
+      "folder": "T007_英语_高优抛出批改",
+      "subject": "英语",
+      "name": "英语高优抛出批改",
+      "source_dirs": ["3.6英语高优抛出"],
+      "data_type": "excel_url_image",
+      "output_format": "score_1_05_0_neg1",
+      "platform_template": null,
+      "status": "needs_xlsx",
+      "note": "脚本期望 sample_clean.xlsx，与 T003 字段类似"
+    }
+  ]
+}

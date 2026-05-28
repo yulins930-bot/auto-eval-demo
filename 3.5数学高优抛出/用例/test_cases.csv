@@ -1,0 +1,9 @@
+case_id,批改类型,题空号,正确答案,图片URL,教师评分,机器评分,备注
+TC001,填空题,2, =2 \sqrt{y},https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/03/05/1500000100338025163/09105861300162_5d4b6e4c6a93423f9d7dd5027735ae3a_97_1444_1147_337.jpg,0.0,0.0,填空题-LaTeX答案-含等号开头
+TC002,选择题,1,B,https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/03/05/2300000001000102274/10325705400371_d7083d5c30d442ebbd636a7fce6023ba_1630_1070_1187_97.jpg,0.0,0.0,选择题-单字母答案
+TC003,填空题,2,一百八十六万三千四百零四,https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/03/05/1500000100054386443/11025523200281_9628fb8c55584e96ba897f6b4c921d23_134_1275_1313_312.jpg,0.0,1.0,填空题-中文数字-机器错误(给1但教师给0)
+TC004,填空题,1,34+65;43+56;35+64;46+53,https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/03/05/2300000001000667007/16384460500311_c27058c881044c84aca366ebd7cf3d29_157_1634_1085_480.jpg,1.0,1.0,填空题-多个等价答案-教师机器一致(全对)
+TC005,填空题,13,4,https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/03/05/2300000001000667007/16355677900071_fe10d240a9ae48a39a5a35db89385673_154_1644_1097_485.jpg,1.0,0.0,填空题-高题空号(13)-机器漏判
+TC006,填空题,1,\frac{x}{2}-2\le -1,https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/school-book/scanPicture/2026/03/05/1500000100099523924/18271769900091_12e201c9e5a14106a007dad0c8505e08_148_1634_937_83.jpg,0.0,0.0,填空题-LaTeX不等式-OSS已失效(预期ERROR)
+TC007,填空题,1,\frac{7\sqrt{3}-\sqrt{57}}{3},https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/03/05/1010000001000022100/08160387900381_212c1005125c4b56a74fcdb026499652_1696_304_1067_147.jpg,1.0,1.0,填空题-复杂LaTeX分式-教师机器一致(全对)
+TC008,填空题,21,4,https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/03/05/1500000100013334822/12264005100081_af3f9566643b4c7da7325d45b521e134_1536_46_1459_2021.jpg,0.0,0.0,填空题-极高题空号(21)-大图多题

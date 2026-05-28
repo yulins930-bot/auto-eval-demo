@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI 判断准确率分析报告</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+  <style>
+    :root { font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; }
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 24px; background: #f5f6fa; color: #1a1a2e; }
+    .container { max-width: 960px; margin: 0 auto; }
+    h1 { font-size: 1.75rem; margin-bottom: 8px; color: #16213e; }
+    .subtitle { color: #666; margin-bottom: 24px; }
+    section { background: #fff; border-radius: 12px; padding: 20px; margin-bottom: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
+    section h2 { font-size: 1.15rem; margin: 0 0 16px 0; color: #0f3460; border-bottom: 2px solid #e94560; padding-bottom: 8px; }
+    .stats-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 12px; margin-bottom: 16px; }
+    .stat-card { background: linear-gradient(135deg, #0f3460 0%, #16213e 100%); color: #fff; padding: 16px; border-radius: 10px; text-align: center; }
+    .stat-card .value { font-size: 1.75rem; font-weight: 700; }
+    .stat-card .label { font-size: 0.85rem; opacity: 0.9; margin-top: 4px; }
+    .chart-wrap { position: relative; height: 280px; margin: 16px 0; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { border: 1px solid #ddd; padding: 10px 12px; text-align: center; }
+    th { background: #0f3460; color: #fff; }
+    tr:nth-child(even) { background: #f8f9fa; }
+    .confusion-cell { font-weight: 600; }
+    .confusion-cell.diag { background: #d4edda; color: #155724; }
+    .confusion-cell.off { background: #f8d7da; color: #721c24; }
+    .error-msg { padding: 24px; text-align: center; color: #721c24; background: #f8d7da; border-radius: 12px; }
+    .preview-table { font-size: 0.9rem; }
+    .preview-table td { padding: 6px 10px; }
+    footer { text-align: center; color: #888; font-size: 0.85rem; margin-top: 24px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>AI 判断准确率分析报告</h1>
+    <p class="subtitle">数据来源: sample_graded.xlsx · 与 analyze_accuracy 一致</p>
+    <div id="content"></div>
+    <footer>由 visualize_accuracy.py 生成</footer>
+  </div>
+  <script>
+    const data = {"total_chars": 1655, "correct_chars": 1129, "biezi_chars": 182, "cuozi_chars": 344, "correct_judged_as_a": 1069, "biezi_judged_as_b": 121, "cuozi_judged_as_c": 31, "total_correct": 1221, "correct_accuracy": 94.69, "biezi_accuracy": 66.48, "cuozi_accuracy": 9.01, "total_accuracy": 73.78, "correct_judged_wrong": 60, "biezi_judged_wrong": 61, "cuozi_judged_wrong": 313, "confusion_matrix": [[1069, 41, 19], [55, 121, 6], [286, 27, 31]], "human_labels": ["正确", "别字", "错字"], "ai_labels": ["a", "b", "c"], "accuracy_bars": [{"name": "正确字判对率", "value": 94.68556244464128, "detail": "1069/1129"}, {"name": "别字判对率", "value": 66.48351648351648, "detail": "121/182"}, {"name": "错字判对率", "value": 9.011627906976743, "detail": "31/344"}, {"name": "总体准确率", "value": 73.77643504531723, "detail": "1221/1655"}], "confidence_range_stats": [], "confidence_histogram": [{"label": "0-25", "count": 0}, {"label": "25-50", "count": 0}, {"label": "50-75", "count": 0}, {"label": "75-100", "count": 0}], "has_confidence": false, "confidence_mean": null, "confidence_std": null, "error_details_preview": [{"row": 2, "char_pos": 5, "human": "正确", "ai": "c", "expected": "a", "confidence": null}, {"row": 3, "char_pos": 1, "human": "错字", "ai": "a", "expected": "c", "confidence": null}, {"row": 5, "char_pos": 6, "human": "错字", "ai": "a", "expected": "c", "confidence": null}, {"row": 6, "char_pos": 5, "human": "错字", "ai": "a", "expected": "c", "confidence": null}, {"row": 6, "char_pos": 6, "human": "错字", "ai": "a", "expected": "c", "confidence": null}, {"row": 8, "char_pos": 1, "human": "错字", "ai": "a", "expected": "c", "confidence": null}, {"row": 10, "char_pos": 4, "human": "别字", "ai": "a", "expected": "b", "confidence": null}, {"row": 10, "char_pos": 5, "human": "别字", "ai": "a", "expected": "b", "confidence": null}, {"row": 11, "char_pos": 4, "human": "错字", "ai": "a", "expected": "c", "confidence": null}, {"row": 12, "char_pos": 2, "human": "错字", "ai": "a", "expected": "c", "confidence": null}, {"row": 12, "char_pos": 5, "human": "错字", "ai": "b", "expected": "c", "confidence": null}, {"row": 13, "char_pos": 1, "human": "错字", "ai": "a", "expected": "c", "confidence": null}, {"row": 13, "char_pos": 4, "human": "错字", "ai": "a", "expected": "c", "confidence": null}, {"row": 13, "char_pos": 5, "human": "错字", "ai": "a", "expected": "c", "confidence": null}, {"row": 14, "char_pos": 1, "human": "错字", "ai": "a", "expected": "c", "confidence": null}, {"row": 18, "char_pos": 4, "human": "正确", "ai": "b", "expected": "a", "confidence": null}, {"row": 18, "char_pos": 5, "human": "别字", "ai": "a", "expected": "b", "confidence": null}, {"row": 19, "char_pos": 4, "human": "错字", "ai": "a", "expected": "c", "confidence": null}, {"row": 19, "char_pos": 5, "human": "错字", "ai": "a", "expected": "c", "confidence": null}, {"row": 20, "char_pos": 1, "human": "错字", "ai": "a", "expected": "c", "confidence": null}, {"row": 20, "char_pos": 2, "human": "错字", "ai": "a", "expected": "c", "confidence": null}, {"row": 22, "char_pos": 1, "human": "别字", "ai": "c", "expected": "b", "confidence": null}, {"row": 22, "char_pos": 3, "human": "错字", "ai": "b", "expected": "c", "confidence": null}, {"row": 22, "char_pos": 6, "human": "错字", "ai": "b", "expected": "c", "confidence": null}, {"row": 27, "char_pos": 7, "human": "别字", "ai": "a", "expected": "b", "confidence": null}, {"row": 28, "char_pos": 6, "human": "正确", "ai": "c", "expected": "a", "confidence": null}, {"row": 29, "char_pos": 2, "human": "正确", "ai": "b", "expected": "a", "confidence": null}, {"row": 30, "char_pos": 5, "human": "错字", "ai": "a", "expected": "c", "confidence": null}, {"row": 30, "char_pos": 7, "human": "错字", "ai": "a", "expected": "c", "confidence": null}, {"row": 31, "char_pos": 2, "human": "错字", "ai": "a", "expected": "c", "confidence": null}], "error_counts": [{"name": "正确字被误判", "value": 60}, {"name": "别字被误判", "value": 61}, {"name": "错字被误判", "value": 313}]};
+    const content = document.getElementById('content');
+
+    function el(tag, attrs, children) {
+      const e = document.createElement(tag);
+      if (attrs) for (const k in attrs) {
+        if (k === 'className') e.className = attrs[k];
+        else if (k === 'innerHTML') e.innerHTML = attrs[k];
+        else if (k.startsWith('on')) e[k] = attrs[k];
+        else if (k !== 'style' && typeof attrs[k] === 'object') e.setAttribute(k, JSON.stringify(attrs[k]));
+        else e.setAttribute(k, attrs[k]);
+      }
+      if (attrs && attrs.style) for (const k in attrs.style) e.style[k] = attrs.style[k];
+      if (children) children.forEach(c => { if (typeof c === 'string') e.appendChild(document.createTextNode(c)); else if (c) e.appendChild(c); });
+      return e;
+    }
+
+    // 概览
+    const s = document.createElement('section');
+    s.innerHTML = '<h2>概览</h2>';
+    const grid = el('div', { className: 'stats-grid' });
+    grid.appendChild(el('div', { className: 'stat-card' }, [el('div', { className: 'value' }, [String(data.total_chars)]), el('div', { className: 'label' }, ['总字符数'])]));
+    grid.appendChild(el('div', { className: 'stat-card' }, [el('div', { className: 'value' }, [String(data.correct_chars)]), el('div', { className: 'label' }, ['人工标注正确'])]));
+    grid.appendChild(el('div', { className: 'stat-card' }, [el('div', { className: 'value' }, [String(data.biezi_chars)]), el('div', { className: 'label' }, ['人工标注别字'])]));
+    grid.appendChild(el('div', { className: 'stat-card' }, [el('div', { className: 'value' }, [String(data.cuozi_chars)]), el('div', { className: 'label' }, ['人工标注错字'])]));
+    s.appendChild(grid);
+    content.appendChild(s);
+
+    // 准确率条形图
+    const sec2 = document.createElement('section');
+    sec2.innerHTML = '<h2>准确率</h2><div class="chart-wrap"><canvas id="chartAccuracy"></canvas></div>';
+    content.appendChild(sec2);
+    new Chart(document.getElementById('chartAccuracy'), {
+      type: 'bar',
+      data: {
+        labels: data.accuracy_bars.map(x => x.name),
+        datasets: [{
+          label: '准确率 (%)',
+          data: data.accuracy_bars.map(x => x.value),
+          backgroundColor: ['#4ecca3', '#5d8bf4', '#e94560', '#0f3460'],
+        }]
+      },
+      options: {
+        indexAxis: 'y',
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: { legend: { display: false }, tooltip: { callbacks: { afterLabel: (ctx) => data.accuracy_bars[ctx.dataIndex].detail } } },
+        scales: { x: { max: 100, title: { display: true, text: '准确率 (%)' } } }
+      }
+    });
+
+    // 混淆矩阵
+    const sec3 = document.createElement('section');
+    sec3.innerHTML = '<h2>混淆矩阵（人工标注 vs AI 判断）</h2>';
+    const tbl = document.createElement('table');
+    let tr = document.createElement('tr');
+    tr.appendChild(document.createElement('th'));
+    data.ai_labels.forEach(a => { const th = document.createElement('th'); th.textContent = 'AI=' + a; tr.appendChild(th); });
+    tbl.appendChild(tr);
+    data.confusion_matrix.forEach((row, i) => {
+      tr = document.createElement('tr');
+      const th = document.createElement('th');
+      th.textContent = data.human_labels[i];
+      tr.appendChild(th);
+      row.forEach((cell, j) => {
+        const td = document.createElement('td');
+        td.textContent = cell;
+        td.className = 'confusion-cell ' + (i === j ? 'diag' : 'off');
+        tr.appendChild(td);
+      });
+      tbl.appendChild(tr);
+    });
+    sec3.appendChild(tbl);
+    content.appendChild(sec3);
+
+    // 误判次数
+    const sec4 = document.createElement('section');
+    sec4.innerHTML = '<h2>误判分析</h2><div class="chart-wrap"><canvas id="chartErrors"></canvas></div>';
+    content.appendChild(sec4);
+    new Chart(document.getElementById('chartErrors'), {
+      type: 'bar',
+      data: {
+        labels: data.error_counts.map(x => x.name),
+        datasets: [{
+          label: '次数',
+          data: data.error_counts.map(x => x.value),
+          backgroundColor: ['#ff6b6b', '#feca57', '#ff9ff3'],
+        }]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: { legend: { display: false } },
+        scales: { y: { beginAtZero: true } }
+      }
+    });
+
+    // 置信度
+    if (data.has_confidence && data.confidence_range_stats.length > 0) {
+      const sec5 = document.createElement('section');
+      sec5.innerHTML = '<h2>置信度分析</h2>';
+      const p = document.createElement('p');
+      p.textContent = '平均置信度: ' + data.confidence_mean + (data.confidence_std != null ? '，标准差: ' + data.confidence_std : '');
+      p.style.marginBottom = '12px';
+      sec5.appendChild(p);
+      sec5.appendChild(el('div', { className: 'chart-wrap' }, [el('canvas', { id: 'chartConfRange' })]));
+      content.appendChild(sec5);
+      new Chart(document.getElementById('chartConfRange'), {
+        type: 'bar',
+        data: {
+          labels: data.confidence_range_stats.map(x => x.label),
+          datasets: [{
+            label: '准确率 (%)',
+            data: data.confidence_range_stats.map(x => x.accuracy),
+            backgroundColor: '#5d8bf4',
+          }]
+          },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: { legend: { display: false }, tooltip: { callbacks: { afterLabel: (t) => {
+            const r = data.confidence_range_stats[t.dataIndex];
+            return r.correct + '/' + r.count + ' = ' + r.accuracy + '%';
+          } } } },
+          scales: { y: { max: 100, title: { display: true, text: '准确率 (%)' } } }
+        }
+      });
+    }
+
+    // 错误示例
+    if (data.error_details_preview && data.error_details_preview.length > 0) {
+      const sec6 = document.createElement('section');
+      sec6.innerHTML = '<h2>错误示例（前 ' + data.error_details_preview.length + ' 条）</h2>';
+      const t = document.createElement('table');
+      t.className = 'preview-table';
+      t.innerHTML = '<thead><tr><th>行</th><th>字位</th><th>人工</th><th>AI</th><th>期望</th><th>置信度</th></tr></thead><tbody></tbody>';
+      const tbody = t.querySelector('tbody');
+      data.error_details_preview.forEach(err => {
+        const tr = document.createElement('tr');
+        tr.innerHTML = '<td>' + err.row + '</td><td>' + err.char_pos + '</td><td>' + err.human + '</td><td>' + err.ai + '</td><td>' + err.expected + '</td><td>' + (err.confidence != null ? err.confidence : '-') + '</td>';
+        tbody.appendChild(tr);
+      });
+      sec6.appendChild(t);
+      content.appendChild(sec6);
+    }
+  </script>
+</body>
+</html>

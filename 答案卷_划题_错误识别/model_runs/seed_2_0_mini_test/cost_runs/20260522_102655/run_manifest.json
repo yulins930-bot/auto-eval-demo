@@ -1,0 +1,16 @@
+{
+  "ts": "20260522_102655",
+  "model": "doubao-seed-2-0-mini-260215",
+  "base_url": "https://ark.cn-beijing.volces.com/api/v3",
+  "input_csv": "C:\\Users\\ylsong10\\Desktop\\自动化_V0\\答案卷_划题_错误识别\\data\\v6.csv",
+  "row_count": 2,
+  "ocr_only": true,
+  "classical_prefilter": false,
+  "group_by_subtopic": false,
+  "max_workers": 24,
+  "efforts": [
+    "medium"
+  ],
+  "repeat": 1,
+  "pricing_note": "doubao-seed-2-0-mini 公开阶梯价，见 llm_usage_cost.SEED_2_0_MINI_TIERS"
+}

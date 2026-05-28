@@ -1,0 +1,2 @@
+# HTTP 连接池，复用 TLS，高并发时明显降低延迟（llm_verify_core._http_json 优先使用）
+urllib3>=2.0.0

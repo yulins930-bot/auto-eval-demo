@@ -1,0 +1,3504 @@
+题面,题型,学生作答,学生,分数,模型纠错
+"When I was ten, my parents told me we were going to China for our summer holiday. I was over the moon—I had only ever seen the Great Wall and the Forbidden City in books, and now I would actually get to walk through history!
+For weeks, I imagined the towering palaces, the red-and-gold gates, and the stories hidden in every corner. Finally, the day arrived, and there I was, standing in the heart of Beijing, staring up at the most magnificent buildings I had ever seen.
+The Forbidden City was even more incredible in real life. The golden roofs shone under the sun, the delicate carvings told silent tales of emperors and warriors, and the vast courtyards made me feel like I had stepped into a fairy tale. Every turn revealed something new—a dragon statue, a marble staircase, a hidden garden—and I couldn't stop taking pictures, desperate to capture every detail. My parents laughed as I dragged them from one spot to another, insisting on yet another photo.
+What struck me most were the colors. The imperial yellow of the rooftops against the deep red walls looked brighter than any picture could show. Even the stone pathways seemed to glow with centuries of footsteps. I remembered running my fingers along a carved marble railing, wondering how many hands had touched that same spot over six hundred years.
+The place was packed with tourists, all murmuring in different languages, their faces filled with the same amazement as mine. Some pointed at the architecture, others posed for pictures, and a few just stood quietly, taking it all in. The energy was infectious—everyone seemed to feel the magic of this ancient place.
+As the afternoon wore on, we followed the crowd toward the exit. The sea of people was overwhelming, and I, being small for my age, grasped my father's hand tightly, afraid to get lost in the rushing crowd. The noise, the heat, and the excitement made everything feel like a blur—until suddenly, I looked down at the large hand I was holding—the wrong watch, the wrong-colored ring.
+注意：续写词数应为 150 左右；请按如下格式在答题卡的相应位置作答。
+My blood turned to ice.
+_____________________________________
+There he was, just three people away.
+_____________________________________",读后续写,"Where is my father?I thought scared. I was so nervous that I couldn't move an inch. I took my hand back quickly, and I heared some words I couldn't understand. I observed the man I hold on, and he said again, ""Do you lost?"" I nodded my head and afraid of what I could do. And the man comforted me in English and suggested that he could hang me on to look for my parents. Surprised by hearing that, I twieked my eyes and decided to try it. As if by magic, I seemed like fly in the sky and I enlarged my eyes to look for my father. 
+""Dad! Dad! I'm here!"" I shouted to my father and he noticed me. Then he walked through the sea of people (to) apporach me. The man backed me to the ground slowly, I rushed to my father and hold on his hand tightly. I explained what happend to my father and we thanked to the man, we taking a photo together and having a meal together. Never in my wildest dream had I imaged that I could find my parents so quickly. It downed on me that Chinese history and people all perfect! And I will visit again.",陈铭慧,18分,"[
+    {
+        ""sentenceIndex"": 1,
+        ""beforeSentenceContext"": ""I took my hand back quickly, and I heared some words I couldn't understand."",
+        ""afterSentenceContext"": ""I took my hand back quickly, and I heard some words I couldn't understand."",
+        ""errorType"": null,
+        ""traceId"": null,
+        ""sentId"": 3,
+        ""comments"": {},
+        ""commentsAtomEngine"": [
+            {
+                ""errorName"": ""书写不规范"",
+                ""correctId"": ""0"",
+                ""sentFromIndex"": ""35,41"",
+                ""errorCode"": ""Spelling"",
+                ""from"": ""heared"",
+                ""to"": ""heard"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""16215b42-859a-42f1-bb83-8e38e53833b0"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR""
+            }
+        ],
+        ""pixelPositions"": [
+            {
+                ""ltY"": ""381.0"",
+                ""ltX"": ""1115.0"",
+                ""correctId"": ""0"",
+                ""imageId"": ""49ccb240-8828-4f15-b509-c09faf6df9e1"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_f5c04422-b49b-4d3b-9ef7-23b88db9c3abB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""151.0"",
+                ""height"": ""42.0""
+            }
+        ],
+        ""downgrade"": null,
+        ""fillSentence"": null,
+        ""explainComment"": ""动词\""hear\""是一个不规则动词，其过去式是\""heard\""，而不是\""heared\""。因此，应该将\""heared\""改为\""heard\""，以正确表达过去发生的动作。"",
+        ""uuid"": ""d5770321-71fb-42f4-9dd4-bbdc28656fa3""
+    },
+    {
+        ""sentenceIndex"": 2,
+        ""beforeSentenceContext"": ""I observed the man I hold on, and he said again, \""Do you lost?\"""",
+        ""afterSentenceContext"": ""I observed the man I held onto, and he said again, \""Are you lost?\"""",
+        ""errorType"": null,
+        ""traceId"": null,
+        ""sentId"": 4,
+        ""comments"": {},
+        ""commentsAtomEngine"": [
+            {
+                ""errorName"": ""时态错误,介词错误"",
+                ""correctId"": ""0"",
+                ""sentFromIndex"": ""21,28"",
+                ""errorCode"": ""Tense,Prep"",
+                ""from"": ""hold on"",
+                ""to"": ""held onto"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""bbf572e3-49b4-480a-b478-10d2cd46b356"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR""
+            },
+            {
+                ""errorName"": ""系动词错误"",
+                ""correctId"": ""1"",
+                ""sentFromIndex"": ""50,52"",
+                ""errorCode"": ""Be"",
+                ""from"": ""Do"",
+                ""to"": ""Are"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""2520b35e-73f0-4ea7-be6c-e9a1879d5558"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR""
+            }
+        ],
+        ""pixelPositions"": [
+            {
+                ""ltY"": ""518.0"",
+                ""ltX"": ""225.0"",
+                ""correctId"": ""0"",
+                ""imageId"": ""49ccb240-8828-4f15-b509-c09faf6df9e1"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_f5c04422-b49b-4d3b-9ef7-23b88db9c3abB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""97.0"",
+                ""height"": ""56.0""
+            },
+            {
+                ""ltY"": ""529.0"",
+                ""ltX"": ""326.0"",
+                ""correctId"": ""0"",
+                ""imageId"": ""49ccb240-8828-4f15-b509-c09faf6df9e1"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_f5c04422-b49b-4d3b-9ef7-23b88db9c3abB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""62.0"",
+                ""height"": ""47.0""
+            },
+            {
+                ""ltY"": ""520.0"",
+                ""ltX"": ""921.0"",
+                ""correctId"": ""1"",
+                ""imageId"": ""49ccb240-8828-4f15-b509-c09faf6df9e1"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_f5c04422-b49b-4d3b-9ef7-23b88db9c3abB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""61.0"",
+                ""height"": ""56.0""
+            }
+        ],
+        ""downgrade"": null,
+        ""fillSentence"": null,
+        ""explainComment"": ""动词\""hold\""应使用过去式\""held\""，以与叙述的过去时态保持一致。\n在动词\""hold\""后，表示\""紧紧抓住某人\""时，应使用介词\""onto\""，构成短语\""hold onto\""，表示\""紧紧抓住\""的意思。\n询问某人是否迷路时，应使用系动词\""be\""的过去式\""were\""，构成\""Are you lost?\""。原句中\""Do you lost?\""不符合英语语法，因为\""do\""后应接动词原形，而\""lost\""是过去式。"",
+        ""uuid"": ""d22c9790-3151-4756-9bd5-a9554e4b8b3f""
+    },
+    {
+        ""sentenceIndex"": 3,
+        ""beforeSentenceContext"": ""I nodded my head and afraid of what I could do."",
+        ""afterSentenceContext"": ""I nodded my head and was afraid of what I could do."",
+        ""errorType"": null,
+        ""traceId"": null,
+        ""sentId"": 5,
+        ""comments"": {},
+        ""commentsAtomEngine"": [
+            {
+                ""errorName"": ""系动词错误"",
+                ""correctId"": ""0"",
+                ""sentFromIndex"": ""21,21"",
+                ""errorCode"": ""Be"",
+                ""from"": """",
+                ""to"": ""was"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""b3eee1bc-1322-4356-a0af-e94da7a24d47"",
+                ""operation"": ""insert"",
+                ""errorLevel"": ""ERROR""
+            }
+        ],
+        ""pixelPositions"": [
+            {
+                ""ltY"": ""596.0"",
+                ""ltX"": ""491.0"",
+                ""correctId"": ""0"",
+                ""imageId"": ""49ccb240-8828-4f15-b509-c09faf6df9e1"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_f5c04422-b49b-4d3b-9ef7-23b88db9c3abB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""1.0"",
+                ""height"": ""53.0""
+            }
+        ],
+        ""downgrade"": null,
+        ""fillSentence"": null,
+        ""explainComment"": ""在原句中，\""afraid\""是形容词，需要与系动词\""was\""搭配，构成\""was afraid\""，表示\""感到害怕\""。原句缺少系动词\""was\""，导致句子结构不完整，应在\""afraid\""前添加\""was\""。"",
+        ""uuid"": ""826aa49f-0ae6-4945-9857-7131aafc27dd""
+    },
+    {
+        ""sentenceIndex"": 4,
+        ""beforeSentenceContext"": ""And the man comforted me in English and suggested that he could hang me on to look for my parents."",
+        ""afterSentenceContext"": ""And the man comforted me in English and suggested that he could hang on to me to look for my parents."",
+        ""errorType"": null,
+        ""traceId"": null,
+        ""sentId"": 6,
+        ""comments"": {},
+        ""commentsAtomEngine"": [
+            {
+                ""errorName"": ""动词错误"",
+                ""correctId"": ""0"",
+                ""sentFromIndex"": ""69,69"",
+                ""errorCode"": ""Trans"",
+                ""from"": """",
+                ""to"": ""on to"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""0a1b9da8-7e60-439e-8e5a-890adf1865a1"",
+                ""operation"": ""insert"",
+                ""errorLevel"": ""ERROR""
+            },
+            {
+                ""errorName"": ""动词错误"",
+                ""correctId"": ""1"",
+                ""sentFromIndex"": ""72,74"",
+                ""errorCode"": ""Trans"",
+                ""from"": ""on"",
+                ""to"": """",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""0e87de6a-381a-456d-af98-d6d09952c047"",
+                ""operation"": ""delete"",
+                ""errorLevel"": ""ERROR""
+            }
+        ],
+        ""pixelPositions"": [
+            {
+                ""ltY"": ""743.0"",
+                ""ltX"": ""285.0"",
+                ""correctId"": ""0"",
+                ""imageId"": ""49ccb240-8828-4f15-b509-c09faf6df9e1"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_f5c04422-b49b-4d3b-9ef7-23b88db9c3abB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""1.0"",
+                ""height"": ""67.0""
+            },
+            {
+                ""ltY"": ""749.0"",
+                ""ltX"": ""374.0"",
+                ""correctId"": ""1"",
+                ""imageId"": ""49ccb240-8828-4f15-b509-c09faf6df9e1"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_f5c04422-b49b-4d3b-9ef7-23b88db9c3abB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""63.0"",
+                ""height"": ""47.0""
+            }
+        ],
+        ""downgrade"": null,
+        ""fillSentence"": null,
+        ""explainComment"": ""原句中的短语\""hang me on\""使用不当。正确的表达是\""hang on to me\""，表示\""等我一下\""或\""陪伴我\""的意思。这里需要使用短语动词\""hang on to\""，表示\""紧紧抓住\""或\""坚持等待\""。因此，应将\""hang me on\""改为\""hang on to me\""，以准确表达作者想要的意思。"",
+        ""uuid"": ""1a2f9568-2677-4b8d-9d1c-7cd296286dca""
+    },
+    {
+        ""sentenceIndex"": 5,
+        ""beforeSentenceContext"": ""Surprised by hearing that, I twieked my eyes and decided to try it."",
+        ""afterSentenceContext"": ""Surprised by hearing that, I twisted my eyes and decided to try it."",
+        ""errorType"": null,
+        ""traceId"": null,
+        ""sentId"": 7,
+        ""comments"": {},
+        ""commentsAtomEngine"": [
+            {
+                ""errorName"": ""书写不规范"",
+                ""correctId"": ""0"",
+                ""sentFromIndex"": ""29,36"",
+                ""errorCode"": ""Spelling"",
+                ""from"": ""twieked"",
+                ""to"": ""twisted"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""22339ec3-f0fe-423a-a6d6-086563d038e1"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR""
+            }
+        ],
+        ""pixelPositions"": [
+            {
+                ""ltY"": ""820.0"",
+                ""ltX"": ""353.0"",
+                ""correctId"": ""0"",
+                ""imageId"": ""49ccb240-8828-4f15-b509-c09faf6df9e1"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_f5c04422-b49b-4d3b-9ef7-23b88db9c3abB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""157.0"",
+                ""height"": ""41.0""
+            }
+        ],
+        ""downgrade"": null,
+        ""fillSentence"": null,
+        ""explainComment"": """",
+        ""uuid"": ""00364da2-b8bd-44f9-9a4e-c9d041c40142""
+    },
+    {
+        ""sentenceIndex"": 6,
+        ""beforeSentenceContext"": ""As if by magic, I seemed like fly in the sky and I enlarged my eyes to look for my father."",
+        ""afterSentenceContext"": ""As if by magic, I seemed to fly in the sky and I enlarged my eyes to look for my father."",
+        ""errorType"": null,
+        ""traceId"": null,
+        ""sentId"": 8,
+        ""comments"": {},
+        ""commentsAtomEngine"": [
+            {
+                ""errorName"": ""用词建议"",
+                ""correctId"": ""0"",
+                ""sentFromIndex"": ""25,29"",
+                ""errorCode"": ""Wrord"",
+                ""from"": ""like"",
+                ""to"": ""to"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""8bbf1e7d-1071-46d3-96f1-93d739373068"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR""
+            }
+        ],
+        ""pixelPositions"": [
+            {
+                ""ltY"": ""887.0"",
+                ""ltX"": ""571.0"",
+                ""correctId"": ""0"",
+                ""imageId"": ""49ccb240-8828-4f15-b509-c09faf6df9e1"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_f5c04422-b49b-4d3b-9ef7-23b88db9c3abB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""85.0"",
+                ""height"": ""54.0""
+            }
+        ],
+        ""downgrade"": null,
+        ""fillSentence"": null,
+        ""explainComment"": ""在这里，动词\""seem\""后面应接不定式\""to fly\""，表示\""似乎在天空中飞翔\""。原句中使用了\""like fly\""，这是不正确的搭配。\""seem to do something\""是固定用法，表示\""似乎做某事\""，因此应将\""like fly\""改为\""to fly\""。"",
+        ""uuid"": ""c01768f3-03f0-4780-9e21-5d9570450596""
+    },
+    {
+        ""sentenceIndex"": 7,
+        ""beforeSentenceContext"": ""Then he walked through the sea of people (to) apporach me."",
+        ""afterSentenceContext"": ""Then he walked through the sea of people to approach me."",
+        ""errorType"": null,
+        ""traceId"": null,
+        ""sentId"": 1,
+        ""comments"": {},
+        ""commentsAtomEngine"": [
+            {
+                ""errorName"": ""书写不规范"",
+                ""correctId"": ""1"",
+                ""sentFromIndex"": ""44,54"",
+                ""errorCode"": ""Spelling"",
+                ""from"": "") apporach"",
+                ""to"": ""approach"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""d3c78579-7b4c-4c98-9496-6c25000d8179"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR""
+            }
+        ],
+        ""pixelPositions"": [
+            {
+                ""ltY"": ""1258.0"",
+                ""ltX"": ""594.0"",
+                ""correctId"": ""1"",
+                ""imageId"": ""49ccb240-8828-4f15-b509-c09faf6df9e1"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_f5c04422-b49b-4d3b-9ef7-23b88db9c3abB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""8.0"",
+                ""height"": ""39.0""
+            },
+            {
+                ""ltY"": ""1206.0"",
+                ""ltX"": ""594.0"",
+                ""correctId"": ""1"",
+                ""imageId"": ""49ccb240-8828-4f15-b509-c09faf6df9e1"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_f5c04422-b49b-4d3b-9ef7-23b88db9c3abB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""190.0"",
+                ""height"": ""47.0""
+            }
+        ],
+        ""downgrade"": null,
+        ""fillSentence"": null,
+        ""explainComment"": """",
+        ""uuid"": ""61e4240c-f01e-472d-ac8a-4483df440305""
+    },
+    {
+        ""sentenceIndex"": 8,
+        ""beforeSentenceContext"": ""The man backed me to the ground slowly, I rushed to my father and hold on his hand tightly."",
+        ""afterSentenceContext"": ""The man brought me back to the ground slowly, and I rushed to my father and held his hand tightly."",
+        ""errorType"": null,
+        ""traceId"": null,
+        ""sentId"": 2,
+        ""comments"": {},
+        ""commentsAtomEngine"": [
+            {
+                ""errorName"": ""动词错误"",
+                ""correctId"": ""0"",
+                ""sentFromIndex"": ""8,14"",
+                ""errorCode"": ""Trans"",
+                ""from"": ""backed"",
+                ""to"": ""brought"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""032975e6-e4e0-48c2-8208-d8436ae51adf"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR""
+            },
+            {
+                ""errorName"": ""动词错误"",
+                ""correctId"": ""1"",
+                ""sentFromIndex"": ""18,18"",
+                ""errorCode"": ""Trans"",
+                ""from"": """",
+                ""to"": ""back"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""f09a5054-e627-4786-996c-aa01956d0a84"",
+                ""operation"": ""insert"",
+                ""errorLevel"": ""ERROR""
+            },
+            {
+                ""errorName"": ""标点错误"",
+                ""correctId"": ""2"",
+                ""sentFromIndex"": ""40,40"",
+                ""errorCode"": ""Punc"",
+                ""from"": """",
+                ""to"": ""and"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""c3dda662-609f-4593-ab49-6c1e777a8af7"",
+                ""operation"": ""insert"",
+                ""errorLevel"": ""ERROR""
+            },
+            {
+                ""errorName"": ""动词形式错误,介词错误"",
+                ""correctId"": ""3"",
+                ""sentFromIndex"": ""66,73"",
+                ""errorCode"": ""Verror,Prep"",
+                ""from"": ""hold on"",
+                ""to"": ""held"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""70588e5f-f099-4003-8328-079f49d4f375"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR""
+            }
+        ],
+        ""pixelPositions"": [
+            {
+                ""ltY"": ""1197.0"",
+                ""ltX"": ""1131.0"",
+                ""correctId"": ""0"",
+                ""imageId"": ""49ccb240-8828-4f15-b509-c09faf6df9e1"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_f5c04422-b49b-4d3b-9ef7-23b88db9c3abB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""153.0"",
+                ""height"": ""48.0""
+            },
+            {
+                ""ltY"": ""1201.0"",
+                ""ltX"": ""1382.0"",
+                ""correctId"": ""1"",
+                ""imageId"": ""49ccb240-8828-4f15-b509-c09faf6df9e1"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_f5c04422-b49b-4d3b-9ef7-23b88db9c3abB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""1.0"",
+                ""height"": ""45.0""
+            },
+            {
+                ""ltY"": ""1267.0"",
+                ""ltX"": ""826.0"",
+                ""correctId"": ""2"",
+                ""imageId"": ""49ccb240-8828-4f15-b509-c09faf6df9e1"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_f5c04422-b49b-4d3b-9ef7-23b88db9c3abB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""1.0"",
+                ""height"": ""67.0""
+            },
+            {
+                ""ltY"": ""1339.0"",
+                ""ltX"": ""181.0"",
+                ""correctId"": ""3"",
+                ""imageId"": ""49ccb240-8828-4f15-b509-c09faf6df9e1"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_f5c04422-b49b-4d3b-9ef7-23b88db9c3abB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""102.0"",
+                ""height"": ""55.0""
+            },
+            {
+                ""ltY"": ""1348.0"",
+                ""ltX"": ""291.0"",
+                ""correctId"": ""3"",
+                ""imageId"": ""49ccb240-8828-4f15-b509-c09faf6df9e1"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_f5c04422-b49b-4d3b-9ef7-23b88db9c3abB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""61.0"",
+                ""height"": ""49.0""
+            }
+        ],
+        ""downgrade"": null,
+        ""fillSentence"": null,
+        ""explainComment"": ""原句中使用了动词\""backed\""，但\""back\""作为动词通常表示\""后退\""或\""支持\""，在这里不符合语境。正确的表达应该是\""brought me back to the ground\""，其中\""bring back\""表示\""带回\""，符合句子中\""那个人慢慢地把我带回地面\""的意思。\n首先，动词\""hold\""应改为过去式\""held\""，与前文的\""rushed\""保持时态一致。其次，短语\""hold on\""通常表示\""坚持\""或\""稍等\""，在这里不合适。正确的表达是\""held his hand tightly\""，表示\""紧紧握住他的手\""，符合句子的语境。"",
+        ""uuid"": ""248c1733-6d7f-4869-947c-1ded3c4ce837""
+    },
+    {
+        ""sentenceIndex"": 9,
+        ""beforeSentenceContext"": ""I explained what happend to my father and we thanked to the man, we taking a photo together and having a meal together."",
+        ""afterSentenceContext"": ""I explained what happened to my father and we thanked the man, and we took a photo together and had a meal together."",
+        ""errorType"": null,
+        ""traceId"": null,
+        ""sentId"": 3,
+        ""comments"": {},
+        ""commentsAtomEngine"": [
+            {
+                ""errorName"": ""书写不规范"",
+                ""correctId"": ""0"",
+                ""sentFromIndex"": ""17,24"",
+                ""errorCode"": ""Spelling"",
+                ""from"": ""happend"",
+                ""to"": ""happened"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""7d3bfa04-7c02-4692-81c9-e9e6a109dcd4"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR""
+            },
+            {
+                ""errorName"": ""介词错误"",
+                ""correctId"": ""1"",
+                ""sentFromIndex"": ""53,55"",
+                ""errorCode"": ""Prep"",
+                ""from"": ""to"",
+                ""to"": """",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""15064538-c413-487e-8c4e-4a5e9e1589cc"",
+                ""operation"": ""delete"",
+                ""errorLevel"": ""ERROR""
+            },
+            {
+                ""errorName"": ""标点错误"",
+                ""correctId"": ""2"",
+                ""sentFromIndex"": ""65,65"",
+                ""errorCode"": ""Punc"",
+                ""from"": """",
+                ""to"": ""and"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""87a6b4d0-7026-4077-bac2-f2538e97d4bc"",
+                ""operation"": ""insert"",
+                ""errorLevel"": ""ERROR""
+            },
+            {
+                ""errorName"": ""动词形式错误,时态错误"",
+                ""correctId"": ""3"",
+                ""sentFromIndex"": ""68,74"",
+                ""errorCode"": ""Verror,Tense"",
+                ""from"": ""taking"",
+                ""to"": ""took"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""2540979f-f713-4fdb-8554-36848f73a9da"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR""
+            },
+            {
+                ""errorName"": ""动词形式错误,时态错误"",
+                ""correctId"": ""4"",
+                ""sentFromIndex"": ""96,102"",
+                ""errorCode"": ""Verror,Tense"",
+                ""from"": ""having"",
+                ""to"": ""had"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""8e385130-5f15-44ea-a64d-154330b79cf9"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR""
+            }
+        ],
+        ""pixelPositions"": [
+            {
+                ""ltY"": ""1348.0"",
+                ""ltX"": ""1182.0"",
+                ""correctId"": ""0"",
+                ""imageId"": ""49ccb240-8828-4f15-b509-c09faf6df9e1"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_f5c04422-b49b-4d3b-9ef7-23b88db9c3abB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""184.0"",
+                ""height"": ""49.0""
+            },
+            {
+                ""ltY"": ""1419.0"",
+                ""ltX"": ""839.0"",
+                ""correctId"": ""1"",
+                ""imageId"": ""49ccb240-8828-4f15-b509-c09faf6df9e1"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_f5c04422-b49b-4d3b-9ef7-23b88db9c3abB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""62.0"",
+                ""height"": ""49.0""
+            },
+            {
+                ""ltY"": ""1423.0"",
+                ""ltX"": ""1127.0"",
+                ""correctId"": ""2"",
+                ""imageId"": ""49ccb240-8828-4f15-b509-c09faf6df9e1"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_f5c04422-b49b-4d3b-9ef7-23b88db9c3abB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""1.0"",
+                ""height"": ""44.0""
+            },
+            {
+                ""ltY"": ""1417.0"",
+                ""ltX"": ""1242.0"",
+                ""correctId"": ""3"",
+                ""imageId"": ""49ccb240-8828-4f15-b509-c09faf6df9e1"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_f5c04422-b49b-4d3b-9ef7-23b88db9c3abB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""142.0"",
+                ""height"": ""64.0""
+            },
+            {
+                ""ltY"": ""1492.0"",
+                ""ltX"": ""665.0"",
+                ""correctId"": ""4"",
+                ""imageId"": ""49ccb240-8828-4f15-b509-c09faf6df9e1"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_f5c04422-b49b-4d3b-9ef7-23b88db9c3abB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""151.0"",
+                ""height"": ""61.0""
+            }
+        ],
+        ""downgrade"": null,
+        ""fillSentence"": null,
+        ""explainComment"": ""动词\""thank\""是及物动词，直接跟宾语，不需要介词\""to\""。因此，应该说\""thanked the man\""，表示\""感谢那个人\""。\n全文叙述的是过去发生的事情，应该使用一般过去时。\""taking\""是现在分词形式，不符合时态要求，应改为过去式\""took\""，表示\""我们拍了一张合影\""。\n同样，为了保持时态一致，\""having\""应改为过去式\""had\""，表示\""一起吃了顿饭\""。"",
+        ""uuid"": ""9cb90ba0-5f11-42b1-8c7d-4d19565f9023""
+    },
+    {
+        ""sentenceIndex"": 10,
+        ""beforeSentenceContext"": ""Never in my wildest dream had I imaged that I could find my parents so quickly."",
+        ""afterSentenceContext"": ""Never in my wildest dreams had I imagined that I could find my parents so quickly."",
+        ""errorType"": null,
+        ""traceId"": null,
+        ""sentId"": 4,
+        ""comments"": {},
+        ""commentsAtomEngine"": [
+            {
+                ""errorName"": ""名词错误"",
+                ""correctId"": ""0"",
+                ""sentFromIndex"": ""20,25"",
+                ""errorCode"": ""Nn"",
+                ""from"": ""dream"",
+                ""to"": ""dreams"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""030cf04d-1ade-44ee-b7b2-9b713ac9961f"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR""
+            },
+            {
+                ""errorName"": ""书写不规范"",
+                ""correctId"": ""1"",
+                ""sentFromIndex"": ""32,38"",
+                ""errorCode"": ""Spelling"",
+                ""from"": ""imaged"",
+                ""to"": ""imagined"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""f9ed5342-0021-4562-8129-76eab8733d8d"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR""
+            }
+        ],
+        ""pixelPositions"": [
+            {
+                ""ltY"": ""1568.0"",
+                ""ltX"": ""449.0"",
+                ""correctId"": ""0"",
+                ""imageId"": ""49ccb240-8828-4f15-b509-c09faf6df9e1"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_f5c04422-b49b-4d3b-9ef7-23b88db9c3abB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""130.0"",
+                ""height"": ""42.0""
+            },
+            {
+                ""ltY"": ""1568.0"",
+                ""ltX"": ""754.0"",
+                ""correctId"": ""1"",
+                ""imageId"": ""49ccb240-8828-4f15-b509-c09faf6df9e1"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_f5c04422-b49b-4d3b-9ef7-23b88db9c3abB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""166.0"",
+                ""height"": ""56.0""
+            }
+        ],
+        ""downgrade"": null,
+        ""fillSentence"": null,
+        ""explainComment"": ""在固定表达\""Never in my wildest dreams\""中，\""dreams\""应使用复数形式，表示\""即使在我最疯狂的梦想中也未曾想到\""。因此，\""dream\""应改为\""dreams\""。"",
+        ""uuid"": ""2bde6122-36d6-4e55-8e37-bf40ff8f8474""
+    },
+    {
+        ""sentenceIndex"": 11,
+        ""beforeSentenceContext"": ""It downed on me that Chinese history and people all perfect!"",
+        ""afterSentenceContext"": ""It dawned on me that Chinese history and people were all perfect!"",
+        ""errorType"": null,
+        ""traceId"": null,
+        ""sentId"": 5,
+        ""comments"": {},
+        ""commentsAtomEngine"": [
+            {
+                ""errorName"": ""系动词错误"",
+                ""correctId"": ""1"",
+                ""sentFromIndex"": ""48,48"",
+                ""errorCode"": ""Be"",
+                ""from"": """",
+                ""to"": ""were"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""a07aca1f-c4c4-46f2-aee8-cda233f17e52"",
+                ""operation"": ""insert"",
+                ""errorLevel"": ""ERROR""
+            }
+        ],
+        ""pixelPositions"": [
+            {
+                ""ltY"": ""1714.0"",
+                ""ltX"": ""597.0"",
+                ""correctId"": ""1"",
+                ""imageId"": ""49ccb240-8828-4f15-b509-c09faf6df9e1"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_f5c04422-b49b-4d3b-9ef7-23b88db9c3abB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""1.0"",
+                ""height"": ""59.0""
+            }
+        ],
+        ""downgrade"": null,
+        ""fillSentence"": null,
+        ""explainComment"": ""句子中缺少系动词\""were\""来连接主语\""people\""和表语\""perfect\""。在英语中，系动词\""be\""的适当形式用于连接主语和表语，表示主语的状态或特征。这里需要在过去时态中使用\""were\""，因为主语\""people\""是复数形式，所以应使用\""were\""。"",
+        ""uuid"": ""587f0c95-ddd5-4ea6-be36-5df12ccc6ec2""
+    }
+]"
+"When I was ten, my parents told me we were going to China for our summer holiday. I was over the moon—I had only ever seen the Great Wall and the Forbidden City in books, and now I would actually get to walk through history!
+For weeks, I imagined the towering palaces, the red-and-gold gates, and the stories hidden in every corner. Finally, the day arrived, and there I was, standing in the heart of Beijing, staring up at the most magnificent buildings I had ever seen.
+The Forbidden City was even more incredible in real life. The golden roofs shone under the sun, the delicate carvings told silent tales of emperors and warriors, and the vast courtyards made me feel like I had stepped into a fairy tale. Every turn revealed something new—a dragon statue, a marble staircase, a hidden garden—and I couldn't stop taking pictures, desperate to capture every detail. My parents laughed as I dragged them from one spot to another, insisting on yet another photo.
+What struck me most were the colors. The imperial yellow of the rooftops against the deep red walls looked brighter than any picture could show. Even the stone pathways seemed to glow with centuries of footsteps. I remembered running my fingers along a carved marble railing, wondering how many hands had touched that same spot over six hundred years.
+The place was packed with tourists, all murmuring in different languages, their faces filled with the same amazement as mine. Some pointed at the architecture, others posed for pictures, and a few just stood quietly, taking it all in. The energy was infectious—everyone seemed to feel the magic of this ancient place.
+As the afternoon wore on, we followed the crowd toward the exit. The sea of people was overwhelming, and I, being small for my age, grasped my father's hand tightly, afraid to get lost in the rushing crowd. The noise, the heat, and the excitement made everything feel like a blur—until suddenly, I looked down at the large hand I was holding—the wrong watch, the wrong-colored ring.
+注意：续写词数应为 150 左右；请按如下格式在答题卡的相应位置作答。
+My blood turned to ice.
+_____________________________________
+There he was, just three people away.
+_____________________________________",读后续写,"I felt a wave of nervousness swept over me. I looked around immediately but failed to find my parents. I began to yell as loud as I could. However, there were too noise to hear my soft voice, so I gave up and tried to go somewhere they could find me. With every step, my anxiety grew. I felt my heart was beating widely and my palms sweating. With a butterfly in my stomach, I went to the visitor's helping centre and told to the staffs that I was missing with my parents. Luckily, they understood what I said and helped me, Just for a while, they told me my father came. 
+The warmth erupted at the bottom of my heart. Unable to control my excitment and afraid, I rushed to my father, hugging him tightly. My father touched my head softly and picked up my hand. After that, he took me to the staffs and we appreciated our gratitude to them. The wall of the forbidden City still huge and high but I felt a warth from it. The colors of it looked brighter than before and I could got a power which made me conforting from it. At that time, I actually touched the beaty of Beijing.",林欣妍,16分,"[
+    {
+        ""sentenceIndex"": 0,
+        ""beforeSentenceContext"": ""I felt a wave of nervousness swept over me."",
+        ""afterSentenceContext"": ""I felt a wave of nervousness sweep over me."",
+        ""errorType"": null,
+        ""traceId"": null,
+        ""sentId"": 0,
+        ""comments"": {},
+        ""commentsAtomEngine"": [
+            {
+                ""errorName"": ""动词形式错误"",
+                ""correctId"": ""0"",
+                ""sentFromIndex"": ""29,34"",
+                ""errorCode"": ""Verror"",
+                ""from"": ""swept"",
+                ""to"": ""sweep"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""c7305402-0d0d-4b10-bc17-1fad00f1cdbd"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR""
+            }
+        ],
+        ""pixelPositions"": [
+            {
+                ""ltY"": ""208.0"",
+                ""ltX"": ""1273.0"",
+                ""correctId"": ""0"",
+                ""imageId"": ""52a2ac09-eb3e-49f5-bd2d-1d596cb41ab6"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_e5eba546-5b1b-4a64-afb1-3f4fbefbdaabB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""100.0"",
+                ""height"": ""38.0""
+            }
+        ],
+        ""downgrade"": null,
+        ""fillSentence"": null,
+        ""explainComment"": ""在感官动词\""felt\""后，应使用省略\""to\""的不定式，即动词原形\""sweep\""，表示\""我感到一阵紧张涌上心头\""。原句中使用了过去式\""swept\""，不符合感官动词后的用法规则，需改为动词原形\""sweep\""。"",
+        ""uuid"": ""19d4cab0-7424-4f7a-bffb-fdd2a98f2d87""
+    },
+    {
+        ""sentenceIndex"": 1,
+        ""beforeSentenceContext"": ""However, there were too noise to hear my soft voice, so I gave up and tried to go somewhere they could find me."",
+        ""afterSentenceContext"": ""However, there was too much noise to hear my soft voice, so I gave up and tried to go somewhere they could find me."",
+        ""errorType"": null,
+        ""traceId"": null,
+        ""sentId"": 3,
+        ""comments"": {},
+        ""commentsAtomEngine"": [
+            {
+                ""errorName"": ""主谓不一致"",
+                ""correctId"": ""0"",
+                ""sentFromIndex"": ""15,19"",
+                ""errorCode"": ""SVA"",
+                ""from"": ""were"",
+                ""to"": ""was"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""f9d3f750-f080-4ab5-ac04-983f3b832606"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR""
+            },
+            {
+                ""errorName"": ""用词建议"",
+                ""correctId"": ""1"",
+                ""sentFromIndex"": ""24,24"",
+                ""errorCode"": ""Wrord"",
+                ""from"": """",
+                ""to"": ""much"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""5507e7d9-4ec3-4763-9f70-a32afd995ede"",
+                ""operation"": ""insert"",
+                ""errorLevel"": ""ERROR""
+            }
+        ],
+        ""pixelPositions"": [
+            {
+                ""ltY"": ""456.0"",
+                ""ltX"": ""332.0"",
+                ""correctId"": ""0"",
+                ""imageId"": ""52a2ac09-eb3e-49f5-bd2d-1d596cb41ab6"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_e5eba546-5b1b-4a64-afb1-3f4fbefbdaabB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""82.0"",
+                ""height"": ""43.0""
+            },
+            {
+                ""ltY"": ""451.0"",
+                ""ltX"": ""587.0"",
+                ""correctId"": ""1"",
+                ""imageId"": ""52a2ac09-eb3e-49f5-bd2d-1d596cb41ab6"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_e5eba546-5b1b-4a64-afb1-3f4fbefbdaabB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""1.0"",
+                ""height"": ""48.0""
+            }
+        ],
+        ""downgrade"": null,
+        ""fillSentence"": null,
+        ""explainComment"": ""这里的主语是\""noise\""，表示\""噪音\""，是不可数名词，属于单数形式，因此谓语动词应使用单数形式\""was\""。原句中使用了复数形式\""were\""，与主语不一致，需要改为\""was\""以保持主谓一致。\n\""noise\""是不可数名词，不能直接与\""too\""连用。要表示\""太多的噪音\""，需要在\""noise\""前加上\""much\""，构成\""too much noise\""。原句中缺少\""much\""，导致表达不准确。"",
+        ""uuid"": ""d8d4b7ed-6cd6-40ee-aec2-6c4a80d7825b""
+    },
+    {
+        ""sentenceIndex"": 2,
+        ""beforeSentenceContext"": ""I felt my heart was beating widely and my palms sweating."",
+        ""afterSentenceContext"": ""I felt my heart was beating wildly and my palms sweating."",
+        ""errorType"": null,
+        ""traceId"": null,
+        ""sentId"": 5,
+        ""comments"": {},
+        ""commentsAtomEngine"": [
+            {
+                ""errorName"": ""用词建议"",
+                ""correctId"": ""0"",
+                ""sentFromIndex"": ""28,34"",
+                ""errorCode"": ""Wrord"",
+                ""from"": ""widely"",
+                ""to"": ""wildly"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""6d9e80f9-be6b-4f9f-b2af-39f7c390e8d9"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR""
+            }
+        ],
+        ""pixelPositions"": [
+            {
+                ""ltY"": ""596.0"",
+                ""ltX"": ""1228.0"",
+                ""correctId"": ""0"",
+                ""imageId"": ""52a2ac09-eb3e-49f5-bd2d-1d596cb41ab6"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_e5eba546-5b1b-4a64-afb1-3f4fbefbdaabB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""117.0"",
+                ""height"": ""65.0""
+            }
+        ],
+        ""downgrade"": null,
+        ""fillSentence"": null,
+        ""explainComment"": ""这里应该使用副词\""wildly\""来修饰\""beating\""，表示心跳剧烈、疯狂地跳动。原句中的\""widely\""意思是\""广泛地\""，与\""心跳\""的语境不符，因此需要改为\""wildly\""。"",
+        ""uuid"": ""446e1796-06dd-4e5b-b5fc-b9d57ee42aac""
+    },
+    {
+        ""sentenceIndex"": 3,
+        ""beforeSentenceContext"": ""With a butterfly in my stomach, I went to the visitor's helping centre and told to the staffs that I was missing with my parents."",
+        ""afterSentenceContext"": ""With a butterfly in my stomach, I went to the visitor's help centre and told the staff that I was missing my parents."",
+        ""errorType"": null,
+        ""traceId"": null,
+        ""sentId"": 6,
+        ""comments"": {},
+        ""commentsAtomEngine"": [
+            {
+                ""errorName"": ""用词建议"",
+                ""correctId"": ""0"",
+                ""sentFromIndex"": ""56,63"",
+                ""errorCode"": ""Wrord"",
+                ""from"": ""helping"",
+                ""to"": ""help"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""6044335a-56be-4757-a3a6-fafb18e902ff"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR""
+            },
+            {
+                ""errorName"": ""介词错误"",
+                ""correctId"": ""1"",
+                ""sentFromIndex"": ""80,82"",
+                ""errorCode"": ""Prep"",
+                ""from"": ""to"",
+                ""to"": """",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""51f6693a-0d2c-4b5d-83a2-d2f5561b34cc"",
+                ""operation"": ""delete"",
+                ""errorLevel"": ""ERROR""
+            },
+            {
+                ""errorName"": ""名词错误"",
+                ""correctId"": ""2"",
+                ""sentFromIndex"": ""87,93"",
+                ""errorCode"": ""Nn"",
+                ""from"": ""staffs"",
+                ""to"": ""staff"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""559ba251-51c7-471e-9465-2551f5610d61"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR""
+            },
+            {
+                ""errorName"": ""介词错误"",
+                ""correctId"": ""3"",
+                ""sentFromIndex"": ""113,117"",
+                ""errorCode"": ""Prep"",
+                ""from"": ""with"",
+                ""to"": """",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""eeabf97e-1718-4433-bae3-cb1f82de48e8"",
+                ""operation"": ""delete"",
+                ""errorLevel"": ""ERROR""
+            }
+        ],
+        ""pixelPositions"": [
+            {
+                ""ltY"": ""738.0"",
+                ""ltX"": ""680.0"",
+                ""correctId"": ""0"",
+                ""imageId"": ""52a2ac09-eb3e-49f5-bd2d-1d596cb41ab6"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_e5eba546-5b1b-4a64-afb1-3f4fbefbdaabB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""127.0"",
+                ""height"": ""72.0""
+            },
+            {
+                ""ltY"": ""745.0"",
+                ""ltX"": ""1257.0"",
+                ""correctId"": ""1"",
+                ""imageId"": ""52a2ac09-eb3e-49f5-bd2d-1d596cb41ab6"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_e5eba546-5b1b-4a64-afb1-3f4fbefbdaabB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""54.0"",
+                ""height"": ""53.0""
+            },
+            {
+                ""ltY"": ""814.0"",
+                ""ltX"": ""225.0"",
+                ""correctId"": ""2"",
+                ""imageId"": ""52a2ac09-eb3e-49f5-bd2d-1d596cb41ab6"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_e5eba546-5b1b-4a64-afb1-3f4fbefbdaabB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""117.0"",
+                ""height"": ""69.0""
+            },
+            {
+                ""ltY"": ""813.0"",
+                ""ltX"": ""797.0"",
+                ""correctId"": ""3"",
+                ""imageId"": ""52a2ac09-eb3e-49f5-bd2d-1d596cb41ab6"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_e5eba546-5b1b-4a64-afb1-3f4fbefbdaabB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""86.0"",
+                ""height"": ""57.0""
+            }
+        ],
+        ""downgrade"": null,
+        ""fillSentence"": null,
+        ""explainComment"": ""这里应该使用固定搭配\""help centre\""，表示\""帮助中心\""。\""helping centre\""不符合英语习惯表达，\""help centre\""才是正确的表达方式。\n动词\""tell\""后直接跟宾语，不需要介词\""to\""。因此，\""told to the staffs\""应改为\""told the staffs\""。\n\""staff\""作为集合名词，表示全体员工，通常视为单数形式，不加\""s\""。因此，\""staffs\""应改为\""staff\""。\n动词\""miss\""表示\""想念\""或\""错过\""，直接跟宾语，不需要介词\""with\""。因此，\""missing with my parents\""应改为\""missing my parents\""。"",
+        ""uuid"": ""d60bf37a-3af3-4629-858f-6f54b77f02ce""
+    },
+    {
+        ""sentenceIndex"": 5,
+        ""beforeSentenceContext"": ""Just for a while, they told me my father came."",
+        ""afterSentenceContext"": ""After just a short while, they told me my father had come."",
+        ""errorType"": null,
+        ""traceId"": null,
+        ""sentId"": 8,
+        ""comments"": {},
+        ""commentsAtomEngine"": [
+            {
+                ""errorName"": ""介词错误,用词建议"",
+                ""correctId"": ""0"",
+                ""sentFromIndex"": ""0,8"",
+                ""errorCode"": ""Prep,Wrord"",
+                ""from"": ""Just for"",
+                ""to"": ""After just"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""332fff94-52bd-44cf-98c9-0eae5eefc5f1"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR""
+            },
+            {
+                ""errorName"": ""用词建议"",
+                ""correctId"": ""1"",
+                ""sentFromIndex"": ""11,11"",
+                ""errorCode"": ""Wrord"",
+                ""from"": """",
+                ""to"": ""short"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""6add4828-d6e2-49d3-8a1c-216b0bc9ef83"",
+                ""operation"": ""insert"",
+                ""errorLevel"": ""ERROR""
+            },
+            {
+                ""errorName"": ""时态错误"",
+                ""correctId"": ""2"",
+                ""sentFromIndex"": ""41,45"",
+                ""errorCode"": ""Tense"",
+                ""from"": ""came"",
+                ""to"": ""had come"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""b0f137c0-023a-42fd-a85c-322eb8a4cd3f"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR""
+            }
+        ],
+        ""pixelPositions"": [
+            {
+                ""ltY"": ""885.0"",
+                ""ltX"": ""1159.0"",
+                ""correctId"": ""0"",
+                ""imageId"": ""52a2ac09-eb3e-49f5-bd2d-1d596cb41ab6"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_e5eba546-5b1b-4a64-afb1-3f4fbefbdaabB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""95.0"",
+                ""height"": ""58.0""
+            },
+            {
+                ""ltY"": ""885.0"",
+                ""ltX"": ""1283.0"",
+                ""correctId"": ""0"",
+                ""imageId"": ""52a2ac09-eb3e-49f5-bd2d-1d596cb41ab6"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_e5eba546-5b1b-4a64-afb1-3f4fbefbdaabB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""70.0"",
+                ""height"": ""65.0""
+            },
+            {
+                ""ltY"": ""901.0"",
+                ""ltX"": ""1428.0"",
+                ""correctId"": ""1"",
+                ""imageId"": ""52a2ac09-eb3e-49f5-bd2d-1d596cb41ab6"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_e5eba546-5b1b-4a64-afb1-3f4fbefbdaabB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""1.0"",
+                ""height"": ""40.0""
+            },
+            {
+                ""ltY"": ""969.0"",
+                ""ltX"": ""955.0"",
+                ""correctId"": ""2"",
+                ""imageId"": ""52a2ac09-eb3e-49f5-bd2d-1d596cb41ab6"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_e5eba546-5b1b-4a64-afb1-3f4fbefbdaabB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""88.0"",
+                ""height"": ""45.0""
+            }
+        ],
+        ""downgrade"": null,
+        ""fillSentence"": null,
+        ""explainComment"": ""原句中的\""Just for a while\""表达不够准确，无法清晰地表示在经过短暂的时间后发生的事情。修改为\""After just a short while\""，使用介词\""After\""引导时间状语，更符合英语表达习惯，明确表示在短暂的时间之后，他们告诉了我这个消息。\n原句使用了一般过去时\""came\""，但此处描述的是\""他们告诉我\""这一动作发生时，\""我父亲已经来了\""这一先于过去的动作。为了表示过去的过去，应该使用过去完成时\""had come\""，以准确体现动作发生的先后顺序。"",
+        ""uuid"": ""f4dec29a-4914-4b62-98b0-62119ec4fab0""
+    },
+    {
+        ""sentenceIndex"": 6,
+        ""beforeSentenceContext"": ""The warmth erupted at the bottom of my heart."",
+        ""afterSentenceContext"": ""Warmth erupted at the bottom of my heart."",
+        ""errorType"": null,
+        ""traceId"": null,
+        ""sentId"": 0,
+        ""comments"": {},
+        ""commentsAtomEngine"": [
+            {
+                ""errorName"": ""冠词错误"",
+                ""correctId"": ""0"",
+                ""sentFromIndex"": ""0,10"",
+                ""errorCode"": ""Det"",
+                ""from"": ""The warmth"",
+                ""to"": ""Warmth"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""aef35b99-2ffd-4216-a5a6-7f21ef216429"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR""
+            }
+        ],
+        ""pixelPositions"": [
+            {
+                ""ltY"": ""1036.0"",
+                ""ltX"": ""715.0"",
+                ""correctId"": ""0"",
+                ""imageId"": ""52a2ac09-eb3e-49f5-bd2d-1d596cb41ab6"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_e5eba546-5b1b-4a64-afb1-3f4fbefbdaabB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""85.0"",
+                ""height"": ""65.0""
+            },
+            {
+                ""ltY"": ""1045.0"",
+                ""ltX"": ""827.0"",
+                ""correctId"": ""0"",
+                ""imageId"": ""52a2ac09-eb3e-49f5-bd2d-1d596cb41ab6"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_e5eba546-5b1b-4a64-afb1-3f4fbefbdaabB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""131.0"",
+                ""height"": ""51.0""
+            }
+        ],
+        ""downgrade"": null,
+        ""fillSentence"": null,
+        ""explainComment"": ""在这里，\""warmth\""表示一种抽象的情感，不特指某一特定的温暖，因此不需要使用定冠词\""the\""。去掉\""the\""后，句子表达更加自然流畅。"",
+        ""uuid"": ""abba1041-d42e-47e7-a658-ea7df0248b4b""
+    },
+    {
+        ""sentenceIndex"": 7,
+        ""beforeSentenceContext"": ""Unable to control my excitment and afraid, I rushed to my father, hugging him tightly."",
+        ""afterSentenceContext"": ""Unable to control my excitement and fear, I rushed to my father, hugging him tightly."",
+        ""errorType"": null,
+        ""traceId"": null,
+        ""sentId"": 1,
+        ""comments"": {},
+        ""commentsAtomEngine"": [
+            {
+                ""errorName"": ""书写不规范"",
+                ""correctId"": ""0"",
+                ""sentFromIndex"": ""21,30"",
+                ""errorCode"": ""Spelling"",
+                ""from"": ""excitment"",
+                ""to"": ""excitement"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""ab031040-7225-4446-b82f-3a23e11204b8"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR""
+            },
+            {
+                ""errorName"": ""词性错误"",
+                ""correctId"": ""1"",
+                ""sentFromIndex"": ""35,41"",
+                ""errorCode"": ""Speech"",
+                ""from"": ""afraid"",
+                ""to"": ""fear"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""9fd1f6a6-a844-4554-8229-eb9ba2188717"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR""
+            }
+        ],
+        ""pixelPositions"": [
+            {
+                ""ltY"": ""1134.0"",
+                ""ltX"": ""980.0"",
+                ""correctId"": ""0"",
+                ""imageId"": ""52a2ac09-eb3e-49f5-bd2d-1d596cb41ab6"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_e5eba546-5b1b-4a64-afb1-3f4fbefbdaabB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""189.0"",
+                ""height"": ""38.0""
+            },
+            {
+                ""ltY"": ""1119.0"",
+                ""ltX"": ""1328.0"",
+                ""correctId"": ""1"",
+                ""imageId"": ""52a2ac09-eb3e-49f5-bd2d-1d596cb41ab6"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_e5eba546-5b1b-4a64-afb1-3f4fbefbdaabB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""132.0"",
+                ""height"": ""62.0""
+            }
+        ],
+        ""downgrade"": null,
+        ""fillSentence"": null,
+        ""explainComment"": ""在短语\""Unable to control my excitement and afraid\""中，\""afraid\""是形容词，而前面的\""excitement\""是名词。为了保持并列结构的一致性，应该将\""afraid\""改为名词\""fear\""，这样两个名词\""excitement\""和\""fear\""并列，句子结构更加平衡，表达也更准确。"",
+        ""uuid"": ""d90cfee6-d2c6-43c5-bc0e-22f5840c8b0e""
+    },
+    {
+        ""sentenceIndex"": 8,
+        ""beforeSentenceContext"": ""After that, he took me to the staffs and we appreciated our gratitude to them."",
+        ""afterSentenceContext"": ""After that, he took me to the staff and we expressed our gratitude to them."",
+        ""errorType"": null,
+        ""traceId"": null,
+        ""sentId"": 3,
+        ""comments"": {},
+        ""commentsAtomEngine"": [
+            {
+                ""errorName"": ""名词错误"",
+                ""correctId"": ""0"",
+                ""sentFromIndex"": ""30,36"",
+                ""errorCode"": ""Nn"",
+                ""from"": ""staffs"",
+                ""to"": ""staff"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""8122a8ad-1cc4-4a26-a72f-3e88b703bd66"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR""
+            },
+            {
+                ""errorName"": ""用词建议"",
+                ""correctId"": ""1"",
+                ""sentFromIndex"": ""44,55"",
+                ""errorCode"": ""Wrord"",
+                ""from"": ""appreciated"",
+                ""to"": ""expressed"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""7a25ddd7-876f-4d0b-8efe-6ac38fec7e06"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR""
+            }
+        ],
+        ""pixelPositions"": [
+            {
+                ""ltY"": ""1350.0"",
+                ""ltX"": ""671.0"",
+                ""correctId"": ""0"",
+                ""imageId"": ""52a2ac09-eb3e-49f5-bd2d-1d596cb41ab6"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_e5eba546-5b1b-4a64-afb1-3f4fbefbdaabB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""111.0"",
+                ""height"": ""54.0""
+            },
+            {
+                ""ltY"": ""1354.0"",
+                ""ltX"": ""1242.0"",
+                ""correctId"": ""1"",
+                ""imageId"": ""52a2ac09-eb3e-49f5-bd2d-1d596cb41ab6"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_e5eba546-5b1b-4a64-afb1-3f4fbefbdaabB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""204.0"",
+                ""height"": ""45.0""
+            }
+        ],
+        ""downgrade"": null,
+        ""fillSentence"": null,
+        ""explainComment"": ""这里\""staff\""表示\""全体工作人员\""，是一个集合名词，通常不加复数形式。因此，\""staffs\""应改为\""staff\""。\n表达\""表达感激\""时，常用动词\""express\""，即\""express our gratitude\""。原句中的\""appreciated our gratitude\""不符合英语习惯用法，\""appreciate\""一般直接接名词或动名词，表示\""感激\""，而不是\""appreciate our gratitude\""。因此，应将\""appreciated\""改为\""expressed\""。"",
+        ""uuid"": ""4d2d31c8-9376-4dfd-ab08-893356768306""
+    },
+    {
+        ""sentenceIndex"": 9,
+        ""beforeSentenceContext"": ""The wall of the forbidden City still huge and high but I felt a warth from it."",
+        ""afterSentenceContext"": ""The wall of the Forbidden City was still huge and high but I felt warmth from it."",
+        ""errorType"": null,
+        ""traceId"": null,
+        ""sentId"": 4,
+        ""comments"": {},
+        ""commentsAtomEngine"": [
+            {
+                ""errorName"": ""系动词错误"",
+                ""correctId"": ""1"",
+                ""sentFromIndex"": ""31,31"",
+                ""errorCode"": ""Be"",
+                ""from"": """",
+                ""to"": ""was"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""38b374da-d734-4c40-bc9d-11ff7d1466a0"",
+                ""operation"": ""insert"",
+                ""errorLevel"": ""ERROR""
+            },
+            {
+                ""errorName"": ""冠词错误,书写不规范"",
+                ""correctId"": ""2"",
+                ""sentFromIndex"": ""62,69"",
+                ""errorCode"": ""Det,Spelling"",
+                ""from"": ""a warth"",
+                ""to"": ""warmth"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""2650840f-0d1d-4435-88e6-d3e6e5a4c36c"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR""
+            }
+        ],
+        ""pixelPositions"": [
+            {
+                ""ltY"": ""1417.0"",
+                ""ltX"": ""1428.0"",
+                ""correctId"": ""1"",
+                ""imageId"": ""52a2ac09-eb3e-49f5-bd2d-1d596cb41ab6"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_e5eba546-5b1b-4a64-afb1-3f4fbefbdaabB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""1.0"",
+                ""height"": ""72.0""
+            },
+            {
+                ""ltY"": ""1503.0"",
+                ""ltX"": ""1013.0"",
+                ""correctId"": ""2"",
+                ""imageId"": ""52a2ac09-eb3e-49f5-bd2d-1d596cb41ab6"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_e5eba546-5b1b-4a64-afb1-3f4fbefbdaabB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""42.0"",
+                ""height"": ""40.0""
+            },
+            {
+                ""ltY"": ""1487.0"",
+                ""ltX"": ""1091.0"",
+                ""correctId"": ""2"",
+                ""imageId"": ""52a2ac09-eb3e-49f5-bd2d-1d596cb41ab6"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_e5eba546-5b1b-4a64-afb1-3f4fbefbdaabB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""106.0"",
+                ""height"": ""54.0""
+            }
+        ],
+        ""downgrade"": null,
+        ""fillSentence"": null,
+        ""explainComment"": ""原句缺少系动词\""was\""，导致句子结构不完整。描述过去的状态时，需要在主语\""The wall of the Forbidden City\""后添加系动词\""was\""，使句子完整，表示\""它仍然高大而宏伟\""。\n首先，\""warmth\""是不可数名词，前面不应加不定冠词\""a\""，因此需要去掉\""a\""。其次，\""warth\""是\""warmth\""的拼写错误，应将\""warth\""改为正确的\""warmth\""，表示\""温暖\""的意思。"",
+        ""uuid"": ""f0c8fc2e-f17a-43ae-a353-19b324d59d3c""
+    },
+    {
+        ""sentenceIndex"": 10,
+        ""beforeSentenceContext"": ""The colors of it looked brighter than before and I could got a power which made me conforting from it."",
+        ""afterSentenceContext"": ""The colors of it looked brighter than before and I could get a power which made me comfortable from it."",
+        ""errorType"": null,
+        ""traceId"": null,
+        ""sentId"": 5,
+        ""comments"": {},
+        ""commentsAtomEngine"": [
+            {
+                ""errorName"": ""动词形式错误"",
+                ""correctId"": ""0"",
+                ""sentFromIndex"": ""57,60"",
+                ""errorCode"": ""Verror"",
+                ""from"": ""got"",
+                ""to"": ""get"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""27cba3a7-0808-4ff5-9bd5-b229db4c9946"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR""
+            },
+            {
+                ""errorName"": ""书写不规范"",
+                ""correctId"": ""1"",
+                ""sentFromIndex"": ""83,93"",
+                ""errorCode"": ""Spelling"",
+                ""from"": ""conforting"",
+                ""to"": ""comfortable"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""e244209d-f714-40df-9d6a-50b8f58ba2bf"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR""
+            }
+        ],
+        ""pixelPositions"": [
+            {
+                ""ltY"": ""1641.0"",
+                ""ltX"": ""332.0"",
+                ""correctId"": ""0"",
+                ""imageId"": ""52a2ac09-eb3e-49f5-bd2d-1d596cb41ab6"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_e5eba546-5b1b-4a64-afb1-3f4fbefbdaabB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""72.0"",
+                ""height"": ""61.0""
+            },
+            {
+                ""ltY"": ""1643.0"",
+                ""ltX"": ""1257.0"",
+                ""correctId"": ""1"",
+                ""imageId"": ""52a2ac09-eb3e-49f5-bd2d-1d596cb41ab6"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_e5eba546-5b1b-4a64-afb1-3f4fbefbdaabB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""162.0"",
+                ""height"": ""61.0""
+            }
+        ],
+        ""downgrade"": null,
+        ""fillSentence"": null,
+        ""explainComment"": ""在情态动词\""could\""后面，动词应使用原形\""get\""，而不是过去式\""got\""。因此，\""could got\""应改为\""could get\""。\n原词\""conforting\""拼写错误，且词性不当。正确的形容词是\""comfortable\""，表示\""舒适的\""，用来描述\""我\""的感受。因此，应将\""conforting\""改为\""comfortable\""。"",
+        ""uuid"": ""968d10ce-4bea-439a-a904-fe90e29bf814""
+    },
+    {
+        ""sentenceIndex"": 11,
+        ""beforeSentenceContext"": ""At that time, I actually touched the beaty of Beijing."",
+        ""afterSentenceContext"": ""At that time, I actually touched the beauty of Beijing."",
+        ""errorType"": null,
+        ""traceId"": null,
+        ""sentId"": 6,
+        ""comments"": {},
+        ""commentsAtomEngine"": [
+            {
+                ""errorName"": ""书写不规范"",
+                ""correctId"": ""0"",
+                ""sentFromIndex"": ""37,42"",
+                ""errorCode"": ""Spelling"",
+                ""from"": ""beaty"",
+                ""to"": ""beauty"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""d1abbe42-8698-4dd7-ac38-40212f8501bc"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR""
+            }
+        ],
+        ""pixelPositions"": [
+            {
+                ""ltY"": ""1778.0"",
+                ""ltX"": ""325.0"",
+                ""correctId"": ""0"",
+                ""imageId"": ""52a2ac09-eb3e-49f5-bd2d-1d596cb41ab6"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_e5eba546-5b1b-4a64-afb1-3f4fbefbdaabB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""112.0"",
+                ""height"": ""73.0""
+            }
+        ],
+        ""downgrade"": null,
+        ""fillSentence"": null,
+        ""explainComment"": """",
+        ""uuid"": ""a7923cce-7ac7-4c49-884e-c9dded45b7c5""
+    }
+]"
+"When I was ten, my parents told me we were going to China for our summer holiday. I was over the moon—I had only ever seen the Great Wall and the Forbidden City in books, and now I would actually get to walk through history!
+For weeks, I imagined the towering palaces, the red-and-gold gates, and the stories hidden in every corner. Finally, the day arrived, and there I was, standing in the heart of Beijing, staring up at the most magnificent buildings I had ever seen.
+The Forbidden City was even more incredible in real life. The golden roofs shone under the sun, the delicate carvings told silent tales of emperors and warriors, and the vast courtyards made me feel like I had stepped into a fairy tale. Every turn revealed something new—a dragon statue, a marble staircase, a hidden garden—and I couldn't stop taking pictures, desperate to capture every detail. My parents laughed as I dragged them from one spot to another, insisting on yet another photo.
+What struck me most were the colors. The imperial yellow of the rooftops against the deep red walls looked brighter than any picture could show. Even the stone pathways seemed to glow with centuries of footsteps. I remembered running my fingers along a carved marble railing, wondering how many hands had touched that same spot over six hundred years.
+The place was packed with tourists, all murmuring in different languages, their faces filled with the same amazement as mine. Some pointed at the architecture, others posed for pictures, and a few just stood quietly, taking it all in. The energy was infectious—everyone seemed to feel the magic of this ancient place.
+As the afternoon wore on, we followed the crowd toward the exit. The sea of people was overwhelming, and I, being small for my age, grasped my father's hand tightly, afraid to get lost in the rushing crowd. The noise, the heat, and the excitement made everything feel like a blur—until suddenly, I looked down at the large hand I was holding—the wrong watch, the wrong-colored ring.
+注意：续写词数应为 150 左右；请按如下格式在答题卡的相应位置作答。
+My blood turned to ice.
+_____________________________________
+There he was, just three people away.
+_____________________________________",读后续写,"The only thought full my brain was that I got lost. I hardly watched this man's face who I was holding the large hand. I stared at him in a gap meanwhile he watched me in confused.We stood in the sea of people in silence. After seemed a century, the man break the embarrassment,""Are you lost?""I nodded with tears rolling from face. The man adviced that he could help me to find my parents.""Thanks you.""I expressed my appreciate.However, it seemed an unachievable project to find my parents in crowded people By our strick, I looked an familiar person. It's my father. 
+I rushed towards him.Also,he found me and gave me an tightly hug.""Where you go!I worried about it.""My father's voice shaked.At this moment,the man approached us.""This uncle helped me.""I detailed told my father what happend.My parents thanked to him and they made a friend.What a kind person I met.During the several days,we traveled Beijing with the accompany of the man. This experience will never be forgetted in my memory.",陈林雅,15分,"[
+    {
+        ""sentenceIndex"": 0,
+        ""beforeSentenceContext"": ""The only thought full my brain was that I got lost."",
+        ""afterSentenceContext"": ""The only thought filling my brain was that I got lost."",
+        ""errorType"": null,
+        ""traceId"": null,
+        ""sentId"": 0,
+        ""comments"": {},
+        ""commentsAtomEngine"": [
+            {
+                ""errorName"": ""词性错误"",
+                ""correctId"": ""0"",
+                ""sentFromIndex"": ""17,21"",
+                ""errorCode"": ""Speech"",
+                ""from"": ""full"",
+                ""to"": ""filling"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""84e65c5f-bb20-4c51-89cd-e89cfbca9dda"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR""
+            }
+        ],
+        ""pixelPositions"": [
+            {
+                ""ltY"": ""213.0"",
+                ""ltX"": ""960.0"",
+                ""correctId"": ""0"",
+                ""imageId"": ""83fdc855-da82-44aa-b6ac-3ac7c0f1ae8a"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_c5ec296a-8148-4a98-a5f2-93c6f18849f9B.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""79.0"",
+                ""height"": ""81.0""
+            }
+        ],
+        ""downgrade"": null,
+        ""fillSentence"": null,
+        ""explainComment"": ""原句中使用了\""full\""，这是一个形容词，意思是\""满的\""，但在这里需要一个动词的现在分词形式来修饰名词\""thought\""，表示\""充满\""的动作。因此，应将\""full\""改为\""filling\""，使句子表达\""唯一充满我大脑的想法是……\""，使句子结构和意思都正确。"",
+        ""uuid"": ""611ba87b-3f66-489c-a098-1e79e2233d96""
+    },
+    {
+        ""sentenceIndex"": 1,
+        ""beforeSentenceContext"": ""I hardly watched this man's face who I was holding the large hand."",
+        ""afterSentenceContext"": ""I hardly looked at this man's face whom I was holding the large hand."",
+        ""errorType"": null,
+        ""traceId"": null,
+        ""sentId"": 1,
+        ""comments"": {},
+        ""commentsAtomEngine"": [
+            {
+                ""errorName"": ""用词建议"",
+                ""correctId"": ""0"",
+                ""sentFromIndex"": ""9,16"",
+                ""errorCode"": ""Wrord"",
+                ""from"": ""watched"",
+                ""to"": ""looked at"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""aef96228-d5b1-44d3-8430-1ed5cbc26011"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR""
+            },
+            {
+                ""errorName"": ""代词错误"",
+                ""correctId"": ""1"",
+                ""sentFromIndex"": ""33,36"",
+                ""errorCode"": ""Pro"",
+                ""from"": ""who"",
+                ""to"": ""whom"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""9b329838-50a0-45ad-8654-f4432a215c9a"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR""
+            }
+        ],
+        ""pixelPositions"": [
+            {
+                ""ltY"": ""298.0"",
+                ""ltX"": ""607.0"",
+                ""correctId"": ""0"",
+                ""imageId"": ""83fdc855-da82-44aa-b6ac-3ac7c0f1ae8a"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_c5ec296a-8148-4a98-a5f2-93c6f18849f9B.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""154.0"",
+                ""height"": ""56.0""
+            },
+            {
+                ""ltY"": ""296.0"",
+                ""ltX"": ""1123.0"",
+                ""correctId"": ""1"",
+                ""imageId"": ""83fdc855-da82-44aa-b6ac-3ac7c0f1ae8a"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_c5ec296a-8148-4a98-a5f2-93c6f18849f9B.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""78.0"",
+                ""height"": ""62.0""
+            }
+        ],
+        ""downgrade"": null,
+        ""fillSentence"": null,
+        ""explainComment"": ""在这里，应该使用短语\""looked at\""来表示\""看着某人的脸\""。\""watch\""通常表示长时间地观看某个动作或事件，而\""look at\""表示将目光投向某人或某物。因此，用\""looked at\""更符合语境。\n在定语从句中，关系代词\""whom\""指代\""this man\""，并在从句\""whom I was holding the large hand\""中作宾语。因为\""whom\""在从句中作宾语，所以应使用\""whom\""而不是\""who\""。"",
+        ""uuid"": ""2e4cf160-b066-4bd7-9047-2904e712f372""
+    },
+    {
+        ""sentenceIndex"": 2,
+        ""beforeSentenceContext"": ""I stared at him in a gap meanwhile he watched me in confused."",
+        ""afterSentenceContext"": ""I stared at him in a gap, meanwhile he watched me in confusion."",
+        ""errorType"": null,
+        ""traceId"": null,
+        ""sentId"": 2,
+        ""comments"": {},
+        ""commentsAtomEngine"": [
+            {
+                ""errorName"": ""词性错误"",
+                ""correctId"": ""1"",
+                ""sentFromIndex"": ""52,60"",
+                ""errorCode"": ""Speech"",
+                ""from"": ""confused"",
+                ""to"": ""confusion"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""d07467b2-c41d-4ae1-b8aa-6ffc2791ad09"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR""
+            }
+        ],
+        ""pixelPositions"": [
+            {
+                ""ltY"": ""447.0"",
+                ""ltX"": ""591.0"",
+                ""correctId"": ""1"",
+                ""imageId"": ""83fdc855-da82-44aa-b6ac-3ac7c0f1ae8a"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_c5ec296a-8148-4a98-a5f2-93c6f18849f9B.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""157.0"",
+                ""height"": ""67.0""
+            }
+        ],
+        ""downgrade"": null,
+        ""fillSentence"": null,
+        ""explainComment"": ""介词\""in\""后应接名词形式，\""confused\""是形容词，表示\""困惑的\""，而\""confusion\""是名词，表示\""困惑\""。因此，应将\""confused\""改为名词\""confusion\""，使表达正确。"",
+        ""uuid"": ""60fefa8c-091f-4994-a65c-2a384996ac5c""
+    },
+    {
+        ""sentenceIndex"": 3,
+        ""beforeSentenceContext"": ""After seemed a century, the man break the embarrassment,\""Are you lost?\"""",
+        ""afterSentenceContext"": ""After what seemed a century, the man broke the embarrassment, \""Are you lost?\"""",
+        ""errorType"": null,
+        ""traceId"": null,
+        ""sentId"": 4,
+        ""comments"": {},
+        ""commentsAtomEngine"": [
+            {
+                ""errorName"": ""从句连接词错误"",
+                ""correctId"": ""0"",
+                ""sentFromIndex"": ""6,6"",
+                ""errorCode"": ""Sub"",
+                ""from"": """",
+                ""to"": ""what"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""8b1f67f6-2ecc-46e9-9029-727525349646"",
+                ""operation"": ""insert"",
+                ""errorLevel"": ""ERROR""
+            },
+            {
+                ""errorName"": ""时态错误"",
+                ""correctId"": ""1"",
+                ""sentFromIndex"": ""32,37"",
+                ""errorCode"": ""Tense"",
+                ""from"": ""break"",
+                ""to"": ""broke"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""9f227a1c-a145-43f2-9205-2a4242ebddd4"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR""
+            }
+        ],
+        ""pixelPositions"": [
+            {
+                ""ltY"": ""514.0"",
+                ""ltX"": ""626.0"",
+                ""correctId"": ""0"",
+                ""imageId"": ""83fdc855-da82-44aa-b6ac-3ac7c0f1ae8a"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_c5ec296a-8148-4a98-a5f2-93c6f18849f9B.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""1.0"",
+                ""height"": ""83.0""
+            },
+            {
+                ""ltY"": ""520.0"",
+                ""ltX"": ""1257.0"",
+                ""correctId"": ""1"",
+                ""imageId"": ""83fdc855-da82-44aa-b6ac-3ac7c0f1ae8a"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_c5ec296a-8148-4a98-a5f2-93c6f18849f9B.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""111.0"",
+                ""height"": ""58.0""
+            }
+        ],
+        ""downgrade"": null,
+        ""fillSentence"": null,
+        ""explainComment"": ""原句缺少引导词\""what\""来引导名词性从句，表示\""似乎一个世纪之后\""的意思。添加\""what\""使句子结构完整，表达更加准确。\n故事发生在过去，动词应使用过去式。将\""break\""改为过去式\""broke\""，以符合过去时态的要求。"",
+        ""uuid"": ""ff3adf02-8e90-4382-8cba-b3d6d37133b2""
+    },
+    {
+        ""sentenceIndex"": 4,
+        ""beforeSentenceContext"": ""I nodded with tears rolling from face."",
+        ""afterSentenceContext"": ""I nodded with tears rolling down my face."",
+        ""errorType"": null,
+        ""traceId"": null,
+        ""sentId"": 5,
+        ""comments"": {},
+        ""commentsAtomEngine"": [
+            {
+                ""errorName"": ""介词错误,代词错误"",
+                ""correctId"": ""0"",
+                ""sentFromIndex"": ""28,32"",
+                ""errorCode"": ""Prep,Pro"",
+                ""from"": ""from"",
+                ""to"": ""down my"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""1a051560-3848-4b02-a020-92cc64a8fd8c"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR""
+            }
+        ],
+        ""pixelPositions"": [
+            {
+                ""ltY"": ""655.0"",
+                ""ltX"": ""170.0"",
+                ""correctId"": ""0"",
+                ""imageId"": ""83fdc855-da82-44aa-b6ac-3ac7c0f1ae8a"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_c5ec296a-8148-4a98-a5f2-93c6f18849f9B.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""108.0"",
+                ""height"": ""88.0""
+            }
+        ],
+        ""downgrade"": null,
+        ""fillSentence"": null,
+        ""explainComment"": ""在描述眼泪从脸上流下来时，英语中习惯使用介词\""down\""，表示眼泪沿着脸颊向下流淌。原句中的\""from\""不符合惯用表达，应改为\""down\""。\n名词\""face\""前需要加上物主代词\""my\""，以明确指出眼泪是从\""我\""的脸上流下，表示所有关系。"",
+        ""uuid"": ""ea8de5d0-f215-40e8-942b-233b387f60c2""
+    },
+    {
+        ""sentenceIndex"": 5,
+        ""beforeSentenceContext"": ""The man adviced that he could help me to find my parents."",
+        ""afterSentenceContext"": ""The man advised that he could help me to find my parents."",
+        ""errorType"": null,
+        ""traceId"": null,
+        ""sentId"": 6,
+        ""comments"": {},
+        ""commentsAtomEngine"": [
+            {
+                ""errorName"": ""书写不规范"",
+                ""correctId"": ""0"",
+                ""sentFromIndex"": ""8,15"",
+                ""errorCode"": ""Spelling"",
+                ""from"": ""adviced"",
+                ""to"": ""advised"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""f4bd4870-097e-4c6b-b2ae-8084f3a76ca8"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR""
+            }
+        ],
+        ""pixelPositions"": [
+            {
+                ""ltY"": ""667.0"",
+                ""ltX"": ""621.0"",
+                ""correctId"": ""0"",
+                ""imageId"": ""83fdc855-da82-44aa-b6ac-3ac7c0f1ae8a"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_c5ec296a-8148-4a98-a5f2-93c6f18849f9B.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""148.0"",
+                ""height"": ""52.0""
+            }
+        ],
+        ""downgrade"": null,
+        ""fillSentence"": null,
+        ""explainComment"": """",
+        ""uuid"": ""52c15f67-32a2-4dca-8459-b9b463d26ca4""
+    },
+    {
+        ""sentenceIndex"": 6,
+        ""beforeSentenceContext"": ""\""Thanks you.\"""",
+        ""afterSentenceContext"": ""\""Thank you,\"""",
+        ""errorType"": null,
+        ""traceId"": null,
+        ""sentId"": 7,
+        ""comments"": {},
+        ""commentsAtomEngine"": [
+            {
+                ""errorName"": ""词性错误"",
+                ""correctId"": ""0"",
+                ""sentFromIndex"": ""1,7"",
+                ""errorCode"": ""Speech"",
+                ""from"": ""Thanks"",
+                ""to"": ""Thank"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""675837cf-4cd0-4e93-a910-b677c0a49860"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR""
+            }
+        ],
+        ""pixelPositions"": [
+            {
+                ""ltY"": ""738.0"",
+                ""ltX"": ""428.0"",
+                ""correctId"": ""0"",
+                ""imageId"": ""83fdc855-da82-44aa-b6ac-3ac7c0f1ae8a"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_c5ec296a-8148-4a98-a5f2-93c6f18849f9B.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""128.0"",
+                ""height"": ""61.0""
+            }
+        ],
+        ""downgrade"": null,
+        ""fillSentence"": null,
+        ""explainComment"": ""原句中使用了\""Thanks you\""，其中\""Thanks\""是名词，不能直接用来表达感谢。正确的表达应是动词\""Thank\""，构成短语\""Thank you\""，表示\""谢谢你\""。因此，需要将\""Thanks\""改为动词形式\""Thank\""。"",
+        ""uuid"": ""fc37ae58-a314-4910-a4d6-8c192cd0bd18""
+    },
+    {
+        ""sentenceIndex"": 7,
+        ""beforeSentenceContext"": ""I expressed my appreciate."",
+        ""afterSentenceContext"": ""I expressed my appreciation."",
+        ""errorType"": null,
+        ""traceId"": null,
+        ""sentId"": 8,
+        ""comments"": {},
+        ""commentsAtomEngine"": [
+            {
+                ""errorName"": ""词性错误"",
+                ""correctId"": ""0"",
+                ""sentFromIndex"": ""15,25"",
+                ""errorCode"": ""Speech"",
+                ""from"": ""appreciate"",
+                ""to"": ""appreciation"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""304f90c8-3630-4911-b99f-6b5187267013"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR""
+            }
+        ],
+        ""pixelPositions"": [
+            {
+                ""ltY"": ""754.0"",
+                ""ltX"": ""967.0"",
+                ""correctId"": ""0"",
+                ""imageId"": ""83fdc855-da82-44aa-b6ac-3ac7c0f1ae8a"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_c5ec296a-8148-4a98-a5f2-93c6f18849f9B.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""180.0"",
+                ""height"": ""51.0""
+            }
+        ],
+        ""downgrade"": null,
+        ""fillSentence"": null,
+        ""explainComment"": ""在句子中，\""appreciate\""是动词，而前面的\""my\""是形容词性物主代词，后面应接名词来构成名词短语。因此，需要将动词\""appreciate\""改为其名词形式\""appreciation\""，使句子结构正确，表达\""我表达了我的感激之情\""。"",
+        ""uuid"": ""2b241aad-e7aa-43f9-ae17-4afa125d1c01""
+    },
+    {
+        ""sentenceIndex"": 8,
+        ""beforeSentenceContext"": ""However, it seemed an unachievable project to find my parents in crowded people"",
+        ""afterSentenceContext"": ""However, it seemed an unachievable project to find my parents in the crowded people."",
+        ""errorType"": null,
+        ""traceId"": null,
+        ""sentId"": 9,
+        ""comments"": {},
+        ""commentsAtomEngine"": [
+            {
+                ""errorName"": ""冠词错误"",
+                ""correctId"": ""0"",
+                ""sentFromIndex"": ""65,65"",
+                ""errorCode"": ""Det"",
+                ""from"": """",
+                ""to"": ""the"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""3041401f-99b4-4c01-8d79-007976250359"",
+                ""operation"": ""insert"",
+                ""errorLevel"": ""ERROR""
+            }
+        ],
+        ""pixelPositions"": [
+            {
+                ""ltY"": ""823.0"",
+                ""ltX"": ""1277.0"",
+                ""correctId"": ""0"",
+                ""imageId"": ""83fdc855-da82-44aa-b6ac-3ac7c0f1ae8a"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_c5ec296a-8148-4a98-a5f2-93c6f18849f9B.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""1.0"",
+                ""height"": ""47.0""
+            }
+        ],
+        ""downgrade"": null,
+        ""fillSentence"": null,
+        ""explainComment"": ""在英语中，当名词前需要特指时，应使用定冠词\""the\""。这里的\""people\""指的是特定的人群，即那些你可能找到父母的拥挤的人群，因此需要在\""crowded people\""前加上\""the\""，使表达更加准确。"",
+        ""uuid"": ""2b3bb987-501b-4012-84be-bc522372a5cc""
+    },
+    {
+        ""sentenceIndex"": 9,
+        ""beforeSentenceContext"": ""By our strick, I looked an familiar person."",
+        ""afterSentenceContext"": ""By our effort, I saw a familiar person."",
+        ""errorType"": null,
+        ""traceId"": null,
+        ""sentId"": 10,
+        ""comments"": {},
+        ""commentsAtomEngine"": [
+            {
+                ""errorName"": ""用词建议"",
+                ""correctId"": ""0"",
+                ""sentFromIndex"": ""7,13"",
+                ""errorCode"": ""Wrord"",
+                ""from"": ""strick"",
+                ""to"": ""effort"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""3f7a4cbf-9a01-48f1-8f05-716bdff24f4c"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR""
+            },
+            {
+                ""errorName"": ""动词错误,冠词错误"",
+                ""correctId"": ""1"",
+                ""sentFromIndex"": ""17,26"",
+                ""errorCode"": ""Trans,Det"",
+                ""from"": ""looked an"",
+                ""to"": ""saw a"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""43418652-a1e4-47ae-a6d2-005affb1f9b0"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR""
+            }
+        ],
+        ""pixelPositions"": [
+            {
+                ""ltY"": ""885.0"",
+                ""ltX"": ""445.0"",
+                ""correctId"": ""0"",
+                ""imageId"": ""83fdc855-da82-44aa-b6ac-3ac7c0f1ae8a"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_c5ec296a-8148-4a98-a5f2-93c6f18849f9B.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""108.0"",
+                ""height"": ""56.0""
+            },
+            {
+                ""ltY"": ""883.0"",
+                ""ltX"": ""649.0"",
+                ""correctId"": ""1"",
+                ""imageId"": ""83fdc855-da82-44aa-b6ac-3ac7c0f1ae8a"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_c5ec296a-8148-4a98-a5f2-93c6f18849f9B.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""122.0"",
+                ""height"": ""60.0""
+            },
+            {
+                ""ltY"": ""896.0"",
+                ""ltX"": ""784.0"",
+                ""correctId"": ""1"",
+                ""imageId"": ""83fdc855-da82-44aa-b6ac-3ac7c0f1ae8a"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_c5ec296a-8148-4a98-a5f2-93c6f18849f9B.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""63.0"",
+                ""height"": ""49.0""
+            }
+        ],
+        ""downgrade"": null,
+        ""fillSentence"": null,
+        ""explainComment"": ""原句中使用了\""strick\""，但\""strick\""在此处不符合语境。应改为\""effort\""，表示\""通过我们的努力\""，更符合句意。\n这里应使用动词\""saw\""表示\""看见\""，而\""looked\""通常需要搭配介词\""at\""构成\""looked at\""，表示\""看向\""。因此，将\""looked\""改为\""saw\""更为恰当。\n\""familiar\""的发音以辅音音素开头，前面应使用不定冠词\""a\""，所以将\""an\""改为\""a\""。"",
+        ""uuid"": ""86f7132a-fb78-43d2-9ab1-d04008ef4583""
+    },
+    {
+        ""sentenceIndex"": 10,
+        ""beforeSentenceContext"": ""It's my father."",
+        ""afterSentenceContext"": ""It was my father."",
+        ""errorType"": null,
+        ""traceId"": null,
+        ""sentId"": 11,
+        ""comments"": {},
+        ""commentsAtomEngine"": [
+            {
+                ""errorName"": ""时态错误"",
+                ""correctId"": ""0"",
+                ""sentFromIndex"": ""0,4"",
+                ""errorCode"": ""Tense"",
+                ""from"": ""It's"",
+                ""to"": ""It was"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""2cdc65e5-7391-4c82-8e79-d238244416cc"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR""
+            }
+        ],
+        ""pixelPositions"": [
+            {
+                ""ltY"": ""878.0"",
+                ""ltX"": ""1242.0"",
+                ""correctId"": ""0"",
+                ""imageId"": ""83fdc855-da82-44aa-b6ac-3ac7c0f1ae8a"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_c5ec296a-8148-4a98-a5f2-93c6f18849f9B.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""85.0"",
+                ""height"": ""69.0""
+            },
+            {
+                ""ltY"": ""878.0"",
+                ""ltX"": ""1242.0"",
+                ""correctId"": ""0"",
+                ""imageId"": ""83fdc855-da82-44aa-b6ac-3ac7c0f1ae8a"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_c5ec296a-8148-4a98-a5f2-93c6f18849f9B.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""85.0"",
+                ""height"": ""70.0""
+            },
+            {
+                ""ltY"": ""878.0"",
+                ""ltX"": ""1242.0"",
+                ""correctId"": ""0"",
+                ""imageId"": ""83fdc855-da82-44aa-b6ac-3ac7c0f1ae8a"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_c5ec296a-8148-4a98-a5f2-93c6f18849f9B.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""85.0"",
+                ""height"": ""69.0""
+            }
+        ],
+        ""downgrade"": null,
+        ""fillSentence"": null,
+        ""explainComment"": ""原句使用了现在时\""It's\""，但根据上下文，故事发生在过去，应该使用过去时\""It was\""来保持时态一致。"",
+        ""uuid"": ""24f52773-5b7f-439c-b7c5-72bb0faabfc3""
+    },
+    {
+        ""sentenceIndex"": 11,
+        ""beforeSentenceContext"": ""Also,he found me and gave me an tightly hug."",
+        ""afterSentenceContext"": ""Also, he found me and gave me a tight hug."",
+        ""errorType"": null,
+        ""traceId"": null,
+        ""sentId"": 1,
+        ""comments"": {},
+        ""commentsAtomEngine"": [
+            {
+                ""errorName"": ""冠词错误,形容词副词错误"",
+                ""correctId"": ""0"",
+                ""sentFromIndex"": ""29,39"",
+                ""errorCode"": ""Det,Rb"",
+                ""from"": ""an tightly"",
+                ""to"": ""a tight"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""38574130-2741-40a1-8335-ab8e959adae8"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR""
+            }
+        ],
+        ""pixelPositions"": [
+            {
+                ""ltY"": ""1130.0"",
+                ""ltX"": ""562.0"",
+                ""correctId"": ""0"",
+                ""imageId"": ""83fdc855-da82-44aa-b6ac-3ac7c0f1ae8a"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_c5ec296a-8148-4a98-a5f2-93c6f18849f9B.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""71.0"",
+                ""height"": ""49.0""
+            },
+            {
+                ""ltY"": ""1114.0"",
+                ""ltX"": ""651.0"",
+                ""correctId"": ""0"",
+                ""imageId"": ""83fdc855-da82-44aa-b6ac-3ac7c0f1ae8a"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_c5ec296a-8148-4a98-a5f2-93c6f18849f9B.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""138.0"",
+                ""height"": ""81.0""
+            }
+        ],
+        ""downgrade"": null,
+        ""fillSentence"": null,
+        ""explainComment"": ""由于\""tight\""的首字母发音是辅音音素/t/，所以应使用不定冠词\""a\""而不是\""an\""。\""An\""用于元音音素开头的词前，\""a\""用于辅音音素开头的词前。\n这里需要用形容词\""tight\""来修饰名词\""hug\""，表示\""一个紧紧的拥抱\""。原句中使用了副词\""tightly\""，副词不能直接修饰名词，因此应将\""tightly\""改为形容词\""tight\""。"",
+        ""uuid"": ""2b09bfba-2a92-44b6-ae42-e4e6c5480bac""
+    },
+    {
+        ""sentenceIndex"": 12,
+        ""beforeSentenceContext"": ""\""Where you go!I worried about it.\"""",
+        ""afterSentenceContext"": ""\""Where did you go! I was worried about it,\"""",
+        ""errorType"": null,
+        ""traceId"": null,
+        ""sentId"": 2,
+        ""comments"": {},
+        ""commentsAtomEngine"": [
+            {
+                ""errorName"": ""助动词错误"",
+                ""correctId"": ""0"",
+                ""sentFromIndex"": ""7,7"",
+                ""errorCode"": ""Auxverb"",
+                ""from"": """",
+                ""to"": ""did"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""fcee91d4-6f65-4c8e-8a4c-b8c18d743e90"",
+                ""operation"": ""insert"",
+                ""errorLevel"": ""ERROR""
+            },
+            {
+                ""errorName"": ""系动词错误"",
+                ""correctId"": ""1"",
+                ""sentFromIndex"": ""16,16"",
+                ""errorCode"": ""Be"",
+                ""from"": """",
+                ""to"": ""was"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""c3d774bf-f6d9-4b53-9034-b72f8de18632"",
+                ""operation"": ""insert"",
+                ""errorLevel"": ""ERROR""
+            }
+        ],
+        ""pixelPositions"": [
+            {
+                ""ltY"": ""1114.0"",
+                ""ltX"": ""1082.0"",
+                ""correctId"": ""0"",
+                ""imageId"": ""83fdc855-da82-44aa-b6ac-3ac7c0f1ae8a"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_c5ec296a-8148-4a98-a5f2-93c6f18849f9B.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""1.0"",
+                ""height"": ""67.0""
+            },
+            {
+                ""ltY"": ""1118.0"",
+                ""ltX"": ""1321.0"",
+                ""correctId"": ""1"",
+                ""imageId"": ""83fdc855-da82-44aa-b6ac-3ac7c0f1ae8a"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_c5ec296a-8148-4a98-a5f2-93c6f18849f9B.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""1.0"",
+                ""height"": ""57.0""
+            }
+        ],
+        ""downgrade"": null,
+        ""fillSentence"": null,
+        ""explainComment"": ""在一般过去时的疑问句中，需要使用助动词\""did\""，并将主语\""you\""与动词\""go\""倒装。原句缺少助动词\""did\""，应改为\""Where did you go!\""，表示\""你去哪儿了！\""\n\""worried\""在这里作形容词，表示\""担心的\""，需要与系动词\""was\""连用，构成\""I was worried\""，表示\""我很担心\""。原句缺少系动词\""was\""，需要补充。"",
+        ""uuid"": ""aa1a2b5a-c4ad-4c2c-9349-77dc20c29458""
+    },
+    {
+        ""sentenceIndex"": 13,
+        ""beforeSentenceContext"": ""My father's voice shaked."",
+        ""afterSentenceContext"": ""my father's voice shook."",
+        ""errorType"": null,
+        ""traceId"": null,
+        ""sentId"": 3,
+        ""comments"": {},
+        ""commentsAtomEngine"": [
+            {
+                ""errorName"": ""动词形式错误"",
+                ""correctId"": ""1"",
+                ""sentFromIndex"": ""18,24"",
+                ""errorCode"": ""Verror"",
+                ""from"": ""shaked"",
+                ""to"": ""shook"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""675e1ede-b9e6-4fbe-b528-89d162a2cd67"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR""
+            }
+        ],
+        ""pixelPositions"": [
+            {
+                ""ltY"": ""1196.0"",
+                ""ltX"": ""820.0"",
+                ""correctId"": ""1"",
+                ""imageId"": ""83fdc855-da82-44aa-b6ac-3ac7c0f1ae8a"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_c5ec296a-8148-4a98-a5f2-93c6f18849f9B.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""141.0"",
+                ""height"": ""52.0""
+            }
+        ],
+        ""downgrade"": null,
+        ""fillSentence"": null,
+        ""explainComment"": ""动词\""shake\""是不规则动词，其过去式应为\""shook\""，而不是\""shaked\""。因此，需要将\""shaked\""改为\""shook\""，以正确表达过去发生的动作。"",
+        ""uuid"": ""e2b50ef2-04cf-44b8-a4aa-565d69943e4d""
+    },
+    {
+        ""sentenceIndex"": 14,
+        ""beforeSentenceContext"": ""I detailed told my father what happend."",
+        ""afterSentenceContext"": ""I told my father what happened in detail."",
+        ""errorType"": null,
+        ""traceId"": null,
+        ""sentId"": 6,
+        ""comments"": {},
+        ""commentsAtomEngine"": [
+            {
+                ""errorName"": ""形容词副词错误"",
+                ""correctId"": ""0"",
+                ""sentFromIndex"": ""2,10"",
+                ""errorCode"": ""Rb"",
+                ""from"": ""detailed"",
+                ""to"": """",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""34bdb506-ed20-4cbb-890d-ae79e3c60432"",
+                ""operation"": ""delete"",
+                ""errorLevel"": ""ERROR""
+            },
+            {
+                ""errorName"": ""书写不规范"",
+                ""correctId"": ""1"",
+                ""sentFromIndex"": ""31,38"",
+                ""errorCode"": ""Spelling"",
+                ""from"": ""happend"",
+                ""to"": ""happened in detail"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""3cd00523-f2cf-4d56-b7b2-8d227589ac63"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR""
+            }
+        ],
+        ""pixelPositions"": [
+            {
+                ""ltY"": ""1258.0"",
+                ""ltX"": ""1170.0"",
+                ""correctId"": ""0"",
+                ""imageId"": ""83fdc855-da82-44aa-b6ac-3ac7c0f1ae8a"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_c5ec296a-8148-4a98-a5f2-93c6f18849f9B.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""157.0"",
+                ""height"": ""66.0""
+            },
+            {
+                ""ltY"": ""1336.0"",
+                ""ltX"": ""619.0"",
+                ""correctId"": ""1"",
+                ""imageId"": ""83fdc855-da82-44aa-b6ac-3ac7c0f1ae8a"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_c5ec296a-8148-4a98-a5f2-93c6f18849f9B.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""163.0"",
+                ""height"": ""72.0""
+            }
+        ],
+        ""downgrade"": null,
+        ""fillSentence"": null,
+        ""explainComment"": ""原句中\""detailed told\""的用法不正确。\""detailed\""是形容词，不能用来修饰动词\""told\""。要表达\""详细地告诉\""，应使用副词\""in detail\""放在句末，或者使用副词\""detailedly\""修饰动词。因此，这里应去掉\""detailed\""，在句末添加\""in detail\""。\n为了表达\""详细地告诉\""的意思，需要在句末添加\""in detail\""。这样可以使句子表达更加完整，符合英语的表达习惯。"",
+        ""uuid"": ""4513b1a5-e429-4d66-80cc-ff8ac91e33bd""
+    },
+    {
+        ""sentenceIndex"": 15,
+        ""beforeSentenceContext"": ""My parents thanked to him and they made a friend."",
+        ""afterSentenceContext"": ""My parents thanked him and they made friends."",
+        ""errorType"": null,
+        ""traceId"": null,
+        ""sentId"": 7,
+        ""comments"": {},
+        ""commentsAtomEngine"": [
+            {
+                ""errorName"": ""介词错误"",
+                ""correctId"": ""0"",
+                ""sentFromIndex"": ""19,21"",
+                ""errorCode"": ""Prep"",
+                ""from"": ""to"",
+                ""to"": """",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""7f30171d-8ff3-4ea8-8eb1-a2e55cf82d1f"",
+                ""operation"": ""delete"",
+                ""errorLevel"": ""ERROR""
+            },
+            {
+                ""errorName"": ""名词错误"",
+                ""correctId"": ""1"",
+                ""sentFromIndex"": ""40,48"",
+                ""errorCode"": ""Nn"",
+                ""from"": ""a friend"",
+                ""to"": ""friends"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""86efe5bb-8559-4844-91a7-b770"
+"When I was ten, my parents told me we were going to China for our summer holiday. I was over the moon—I had only ever seen the Great Wall and the Forbidden City in books, and now I would actually get to walk through history!
+For weeks, I imagined the towering palaces, the red-and-gold gates, and the stories hidden in every corner. Finally, the day arrived, and there I was, standing in the heart of Beijing, staring up at the most magnificent buildings I had ever seen.
+The Forbidden City was even more incredible in real life. The golden roofs shone under the sun, the delicate carvings told silent tales of emperors and warriors, and the vast courtyards made me feel like I had stepped into a fairy tale. Every turn revealed something new—a dragon statue, a marble staircase, a hidden garden—and I couldn't stop taking pictures, desperate to capture every detail. My parents laughed as I dragged them from one spot to another, insisting on yet another photo.
+What struck me most were the colors. The imperial yellow of the rooftops against the deep red walls looked brighter than any picture could show. Even the stone pathways seemed to glow with centuries of footsteps. I remembered running my fingers along a carved marble railing, wondering how many hands had touched that same spot over six hundred years.
+The place was packed with tourists, all murmuring in different languages, their faces filled with the same amazement as mine. Some pointed at the architecture, others posed for pictures, and a few just stood quietly, taking it all in. The energy was infectious—everyone seemed to feel the magic of this ancient place.
+As the afternoon wore on, we followed the crowd toward the exit. The sea of people was overwhelming, and I, being small for my age, grasped my father's hand tightly, afraid to get lost in the rushing crowd. The noise, the heat, and the excitement made everything feel like a blur—until suddenly, I looked down at the large hand I was holding—the wrong watch, the wrong-colored ring.
+注意：续写词数应为 150 左右；请按如下格式在答题卡的相应位置作答。
+My blood turned to ice.
+_____________________________________
+There he was, just three people away.
+_____________________________________",读后续写,"""I grasped the wrong people! This man isn't my father!""A frightened voice echoed in my mind. My heart pound and my plams sweating, a wave of terrified tightly seized me.""Where's my mom?Where's my dad? I got lost!""Couldn't thought anymore,I was going to cry. ""No!You can't cry.Crying can't solve anything!""I calmed myself down, clenching my teeth and enhancing my courage, shouting for help:""Could you help me?""I shaking the hand which I held.The man lowed his head, saw this helpless boy and decided to help me From my description and his efforts, we finally found my family. 
+""Dad! Dad! I'm here! Here!"" I couldn't help to yell out, wandering to rush to my dad and nearly to cry. My dad turned around and found the way where the sound comes. Seconds late he saw me.""Oh!My boy!I found you for a long time!But why're you here?""He confused looked at me because I standed with the stranger who I grasped wrong. So the stranger explained the thing.""Thank you,gentlema I thanked him for three time.""That's nothing!""He grinned ""Helping others is our Chinese great tradion!""",沈子冉,15分,"[
+    {
+        ""sentenceIndex"": 0,
+        ""beforeSentenceContext"": ""\""I grasped the wrong people! This man isn't my father!\"""",
+        ""afterSentenceContext"": ""\""I grasped the wrong person! This man isn't my father!\"""",
+        ""errorType"": null,
+        ""traceId"": null,
+        ""sentId"": 0,
+        ""comments"": {},
+        ""commentsAtomEngine"": [
+            {
+                ""errorName"": ""名词错误"",
+                ""correctId"": ""0"",
+                ""sentFromIndex"": ""21,27"",
+                ""errorCode"": ""Nn"",
+                ""from"": ""people"",
+                ""to"": ""person"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""1d80f19d-7718-4bb2-8989-4bcc409ef4d2"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR""
+            }
+        ],
+        ""pixelPositions"": [
+            {
+                ""ltY"": ""229.0"",
+                ""ltX"": ""1093.0"",
+                ""correctId"": ""0"",
+                ""imageId"": ""66282ace-bfdd-45b0-972f-a437537db213"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_8c547998-580f-459c-9d8a-fa3f7f06146bB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""133.0"",
+                ""height"": ""63.0""
+            }
+        ],
+        ""downgrade"": null,
+        ""fillSentence"": null,
+        ""explainComment"": ""这里应该使用单数名词\""person\""，因为\""I grasped the wrong person\""表示我 grasp 错了一个人。\""people\""是复数形式，表示多人，不符合此处语境。"",
+        ""uuid"": ""91a8d7fb-53a8-4fbf-8988-487c6f9d7e27""
+    },
+    {
+        ""sentenceIndex"": 1,
+        ""beforeSentenceContext"": ""My heart pound and my plams sweating,"",
+        ""afterSentenceContext"": ""My heart pounded and my palms were sweating."",
+        ""errorType"": null,
+        ""traceId"": null,
+        ""sentId"": 2,
+        ""comments"": {},
+        ""commentsAtomEngine"": [
+            {
+                ""errorName"": ""时态错误"",
+                ""correctId"": ""0"",
+                ""sentFromIndex"": ""9,14"",
+                ""errorCode"": ""Tense"",
+                ""from"": ""pound"",
+                ""to"": ""pounded"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""6e321bae-e0da-4ffd-a1f0-2c9b90cf4847"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR""
+            },
+            {
+                ""errorName"": ""书写不规范,系动词错误"",
+                ""correctId"": ""1"",
+                ""sentFromIndex"": ""22,27"",
+                ""errorCode"": ""Spelling,Be"",
+                ""from"": ""plams"",
+                ""to"": ""palms were"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""4bac8004-75bb-426a-a4be-c466b3aeec9f"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR""
+            }
+        ],
+        ""pixelPositions"": [
+            {
+                ""ltY"": ""385.0"",
+                ""ltX"": ""374.0"",
+                ""correctId"": ""0"",
+                ""imageId"": ""66282ace-bfdd-45b0-972f-a437537db213"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_8c547998-580f-459c-9d8a-fa3f7f06146bB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""134.0"",
+                ""height"": ""56.0""
+            },
+            {
+                ""ltY"": ""381.0"",
+                ""ltX"": ""720.0"",
+                ""correctId"": ""1"",
+                ""imageId"": ""66282ace-bfdd-45b0-972f-a437537db213"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_8c547998-580f-459c-9d8a-fa3f7f06146bB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""131.0"",
+                ""height"": ""58.0""
+            }
+        ],
+        ""downgrade"": null,
+        ""fillSentence"": null,
+        ""explainComment"": ""动词\""pound\""应使用过去式\""pounded\""，以符合叙述过去发生的动作，保持时态一致。\n在\""sweating\""前需要添加系动词\""were\""，构成过去进行时\""were sweating\""，表示过去正在进行的动作，完善句子结构。"",
+        ""uuid"": ""727835e7-d9b8-4ead-994d-22023477d1d1""
+    },
+    {
+        ""sentenceIndex"": 2,
+        ""beforeSentenceContext"": ""a wave of terrified tightly seized me."",
+        ""afterSentenceContext"": ""A wave of terror tightly seized me."",
+        ""errorType"": null,
+        ""traceId"": null,
+        ""sentId"": 3,
+        ""comments"": {},
+        ""commentsAtomEngine"": [
+            {
+                ""errorName"": ""词性错误"",
+                ""correctId"": ""1"",
+                ""sentFromIndex"": ""10,19"",
+                ""errorCode"": ""Speech"",
+                ""from"": ""terrified"",
+                ""to"": ""terror"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""2f51db9a-c9fb-4e62-82f8-1b8b91c36058"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR""
+            }
+        ],
+        ""pixelPositions"": [
+            {
+                ""ltY"": ""381.0"",
+                ""ltX"": ""1358.0"",
+                ""correctId"": ""1"",
+                ""imageId"": ""66282ace-bfdd-45b0-972f-a437537db213"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_8c547998-580f-459c-9d8a-fa3f7f06146bB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""159.0"",
+                ""height"": ""62.0""
+            }
+        ],
+        ""downgrade"": null,
+        ""fillSentence"": null,
+        ""explainComment"": ""在短语\""a wave of terror\""中，\""of\""后应接名词，表示\""一阵恐惧\""。原句中的\""terrified\""是形容词，意思是\""感到恐惧的\""，不能作为\""of\""的宾语。应将其改为名词\""terror\""，表示\""恐惧\""，使短语结构正确。"",
+        ""uuid"": ""992a0f2b-7b10-42e0-809f-da4cdca41221""
+    },
+    {
+        ""sentenceIndex"": 3,
+        ""beforeSentenceContext"": ""Couldn't thought anymore,"",
+        ""afterSentenceContext"": ""I couldn't think anymore."",
+        ""errorType"": null,
+        ""traceId"": null,
+        ""sentId"": 5,
+        ""comments"": {},
+        ""commentsAtomEngine"": [
+            {
+                ""errorName"": ""句子成分残缺,动词形式错误"",
+                ""correctId"": ""0"",
+                ""sentFromIndex"": ""0,16"",
+                ""errorCode"": ""Sfrag,Verror"",
+                ""from"": ""Couldn't thought"",
+                ""to"": ""I couldn't think"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""1df9c427-9139-45b7-998f-7e427832a2f2"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR""
+            }
+        ],
+        ""pixelPositions"": [
+            {
+                ""ltY"": ""525.0"",
+                ""ltX"": ""477.0"",
+                ""correctId"": ""0"",
+                ""imageId"": ""66282ace-bfdd-45b0-972f-a437537db213"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_8c547998-580f-459c-9d8a-fa3f7f06146bB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""195.0"",
+                ""height"": ""44.0""
+            },
+            {
+                ""ltY"": ""525.0"",
+                ""ltX"": ""477.0"",
+                ""correctId"": ""0"",
+                ""imageId"": ""66282ace-bfdd-45b0-972f-a437537db213"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_8c547998-580f-459c-9d8a-fa3f7f06146bB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""195.0"",
+                ""height"": ""45.0""
+            },
+            {
+                ""ltY"": ""525.0"",
+                ""ltX"": ""477.0"",
+                ""correctId"": ""0"",
+                ""imageId"": ""66282ace-bfdd-45b0-972f-a437537db213"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_8c547998-580f-459c-9d8a-fa3f7f06146bB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""195.0"",
+                ""height"": ""44.0""
+            },
+            {
+                ""ltY"": ""529.0"",
+                ""ltX"": ""697.0"",
+                ""correctId"": ""0"",
+                ""imageId"": ""66282ace-bfdd-45b0-972f-a437537db213"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_8c547998-580f-459c-9d8a-fa3f7f06146bB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""154.0"",
+                ""height"": ""63.0""
+            }
+        ],
+        ""downgrade"": null,
+        ""fillSentence"": null,
+        ""explainComment"": ""原句缺少主语\""I\""，导致句子结构不完整。英语句子通常需要明确的主语，添加\""I\""使句子完整，表达\""我无法再思考\""的意思。\n情态动词\""couldn't\""后应接动词原形。原句中使用了过去式\""thought\""，应改为动词原形\""think\""，构成正确的动词短语\""couldn't think\""。"",
+        ""uuid"": ""35a04ac7-9735-4fcf-b548-79fb53b410a2""
+    },
+    {
+        ""sentenceIndex"": 4,
+        ""beforeSentenceContext"": ""I shaking the hand which I held."",
+        ""afterSentenceContext"": ""I shook the hand which I held."",
+        ""errorType"": null,
+        ""traceId"": null,
+        ""sentId"": 9,
+        ""comments"": {},
+        ""commentsAtomEngine"": [
+            {
+                ""errorName"": ""动词形式错误"",
+                ""correctId"": ""0"",
+                ""sentFromIndex"": ""2,9"",
+                ""errorCode"": ""Verror"",
+                ""from"": ""shaking"",
+                ""to"": ""shook"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""06322769-3827-4cec-9782-72d023190d50"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR""
+            }
+        ],
+        ""pixelPositions"": [
+            {
+                ""ltY"": ""821.0"",
+                ""ltX"": ""362.0"",
+                ""correctId"": ""0"",
+                ""imageId"": ""66282ace-bfdd-45b0-972f-a437537db213"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_8c547998-580f-459c-9d8a-fa3f7f06146bB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""168.0"",
+                ""height"": ""56.0""
+            }
+        ],
+        ""downgrade"": null,
+        ""fillSentence"": null,
+        ""explainComment"": ""原句中使用了现在分词\""shaking\""，但在这里需要一个过去式动词来表示已经完成的动作。正确的表达应该是\""shook\""，即动词\""shake\""的过去式，表示\""我握住了那只手\""。因此，将\""shaking\""改为\""shook\""，使句子时态和动词形式正确。"",
+        ""uuid"": ""382b3fc1-5ab1-49a3-bdc9-6342f38fd336""
+    },
+    {
+        ""sentenceIndex"": 5,
+        ""beforeSentenceContext"": ""The man lowed his head, saw this helpless boy and decided to help me"",
+        ""afterSentenceContext"": ""The man lowered his head, saw this helpless boy and decided to help me."",
+        ""errorType"": null,
+        ""traceId"": null,
+        ""sentId"": 10,
+        ""comments"": {},
+        ""commentsAtomEngine"": [
+            {
+                ""errorName"": ""书写不规范"",
+                ""correctId"": ""0"",
+                ""sentFromIndex"": ""8,13"",
+                ""errorCode"": ""Spelling"",
+                ""from"": ""lowed"",
+                ""to"": ""lowered"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""cad4ed2a-6c27-4f7b-9933-89ac4a873595"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR""
+            }
+        ],
+        ""pixelPositions"": [
+            {
+                ""ltY"": ""821.0"",
+                ""ltX"": ""1377.0"",
+                ""correctId"": ""0"",
+                ""imageId"": ""66282ace-bfdd-45b0-972f-a437537db213"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_8c547998-580f-459c-9d8a-fa3f7f06146bB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""129.0"",
+                ""height"": ""51.0""
+            }
+        ],
+        ""downgrade"": null,
+        ""fillSentence"": null,
+        ""explainComment"": ""原句中使用了动词\""lowed\""，但\""low\""作为动词时意思是\""（牛）低鸣\""，不符合句意。这里需要表达\""低下（头）\""的意思，正确的动词是\""lower\""，其过去式为\""lowered\""。因此，应将\""lowed\""改为\""lowered\""，表示\""他低下了头\""。"",
+        ""uuid"": ""7e3842e3-37e6-4915-af0a-ede82d6bcfa8""
+    },
+    {
+        ""sentenceIndex"": 6,
+        ""beforeSentenceContext"": ""I couldn't help to yell out, wandering to rush to my dad and nearly to cry."",
+        ""afterSentenceContext"": ""I couldn't help but yell out, wanting to rush to my dad and nearly cry."",
+        ""errorType"": null,
+        ""traceId"": null,
+        ""sentId"": 1,
+        ""comments"": {},
+        ""commentsAtomEngine"": [
+            {
+                ""errorName"": ""动词错误"",
+                ""correctId"": ""0"",
+                ""sentFromIndex"": ""16,18"",
+                ""errorCode"": ""Trans"",
+                ""from"": ""to"",
+                ""to"": ""but"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""8dc6d88a-ffca-473d-a2b6-0f18fcee8623"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR""
+            },
+            {
+                ""errorName"": ""书写不规范"",
+                ""correctId"": ""1"",
+                ""sentFromIndex"": ""29,38"",
+                ""errorCode"": ""Spelling"",
+                ""from"": ""wandering"",
+                ""to"": ""wanting"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""5b3c4343-81b9-4b6d-82fb-1d6c4b654c17"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR""
+            },
+            {
+                ""errorName"": ""动词形式错误"",
+                ""correctId"": ""2"",
+                ""sentFromIndex"": ""68,70"",
+                ""errorCode"": ""Verror"",
+                ""from"": ""to"",
+                ""to"": """",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""d3cc580a-180b-4473-9216-97dc4efc1b28"",
+                ""operation"": ""delete"",
+                ""errorLevel"": ""ERROR""
+            }
+        ],
+        ""pixelPositions"": [
+            {
+                ""ltY"": ""1128.0"",
+                ""ltX"": ""562.0"",
+                ""correctId"": ""0"",
+                ""imageId"": ""66282ace-bfdd-45b0-972f-a437537db213"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_8c547998-580f-459c-9d8a-fa3f7f06146bB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""60.0"",
+                ""height"": ""53.0""
+            },
+            {
+                ""ltY"": ""1134.0"",
+                ""ltX"": ""846.0"",
+                ""correctId"": ""1"",
+                ""imageId"": ""66282ace-bfdd-45b0-972f-a437537db213"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_8c547998-580f-459c-9d8a-fa3f7f06146bB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""238.0"",
+                ""height"": ""64.0""
+            },
+            {
+                ""ltY"": ""1201.0"",
+                ""ltX"": ""568.0"",
+                ""correctId"": ""2"",
+                ""imageId"": ""66282ace-bfdd-45b0-972f-a437537db213"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_8c547998-580f-459c-9d8a-fa3f7f06146bB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""56.0"",
+                ""height"": ""51.0""
+            }
+        ],
+        ""downgrade"": null,
+        ""fillSentence"": null,
+        ""explainComment"": ""在短语\""couldn't help but\""中，\""but\""后应直接跟动词原形，不需要\""to\""。因此，\""to yell out\""应改为\""yell out\""。\n在\""nearly\""后面，动词应使用原形，不需要\""to\""。因此，\""to cry\""应改为\""cry\""。"",
+        ""uuid"": ""241062e3-dcb5-4480-88ad-c59f460a6963""
+    },
+    {
+        ""sentenceIndex"": 7,
+        ""beforeSentenceContext"": ""My dad turned around and found the way where the sound comes."",
+        ""afterSentenceContext"": ""My dad turned around and found the direction from which the sound came."",
+        ""errorType"": null,
+        ""traceId"": null,
+        ""sentId"": 2,
+        ""comments"": {},
+        ""commentsAtomEngine"": [
+            {
+                ""errorName"": ""用词建议,从句连接词错误"",
+                ""correctId"": ""0"",
+                ""sentFromIndex"": ""35,44"",
+                ""errorCode"": ""Wrord,Sub"",
+                ""from"": ""way where"",
+                ""to"": ""direction from which"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""2c5513fb-ef8c-49c8-9169-4ab882372b88"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR""
+            },
+            {
+                ""errorName"": ""时态错误"",
+                ""correctId"": ""1"",
+                ""sentFromIndex"": ""55,60"",
+                ""errorCode"": ""Tense"",
+                ""from"": ""comes"",
+                ""to"": ""came"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""dcd5eb08-e4eb-4984-bbc8-240df744736a"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR""
+            }
+        ],
+        ""pixelPositions"": [
+            {
+                ""ltY"": ""1281.0"",
+                ""ltX"": ""538.0"",
+                ""correctId"": ""0"",
+                ""imageId"": ""66282ace-bfdd-45b0-972f-a437537db213"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_8c547998-580f-459c-9d8a-fa3f7f06146bB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""100.0"",
+                ""height"": ""68.0""
+            },
+            {
+                ""ltY"": ""1279.0"",
+                ""ltX"": ""674.0"",
+                ""correctId"": ""0"",
+                ""imageId"": ""66282ace-bfdd-45b0-972f-a437537db213"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_8c547998-580f-459c-9d8a-fa3f7f06146bB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""126.0"",
+                ""height"": ""44.0""
+            },
+            {
+                ""ltY"": ""1286.0"",
+                ""ltX"": ""1106.0"",
+                ""correctId"": ""1"",
+                ""imageId"": ""66282ace-bfdd-45b0-972f-a437537db213"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_8c547998-580f-459c-9d8a-fa3f7f06146bB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""128.0"",
+                ""height"": ""35.0""
+            }
+        ],
+        ""downgrade"": null,
+        ""fillSentence"": null,
+        ""explainComment"": ""在这里，\""the way\""并不是最恰当的表达。\""way\""通常指道路、路径或方法，而父亲是根据声音寻找传来的方向，用\""direction\""（方向）更为准确，能够清晰地表达出他找到声音传来的方向。\n原句中使用了\""where\""来引导从句，但\""where\""通常表示地点，不能准确表达来源。为了表示声音传来的方向，应该使用\""from which\""，表示\""来自哪里\""，使句子表达更加准确。\n全文叙述的是过去发生的事情，时态应保持一致。原句中的\""comes\""是一般现在时，与上下文的过去时态不一致，应该改为过去式\""came\""，以保持时态一致性。"",
+        ""uuid"": ""996dd15b-7de9-4ae0-8f90-6b5161bb1e9e""
+    },
+    {
+        ""sentenceIndex"": 8,
+        ""beforeSentenceContext"": ""Seconds late he saw me."",
+        ""afterSentenceContext"": ""Seconds later he saw me."",
+        ""errorType"": null,
+        ""traceId"": null,
+        ""sentId"": 3,
+        ""comments"": {},
+        ""commentsAtomEngine"": [
+            {
+                ""errorName"": ""形容词副词错误"",
+                ""correctId"": ""0"",
+                ""sentFromIndex"": ""8,12"",
+                ""errorCode"": ""Rb"",
+                ""from"": ""late"",
+                ""to"": ""later"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""5e213caa-e6f2-4390-8df5-0178f0fa68cf"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR""
+            }
+        ],
+        ""pixelPositions"": [
+            {
+                ""ltY"": ""1274.0"",
+                ""ltX"": ""1454.0"",
+                ""correctId"": ""0"",
+                ""imageId"": ""66282ace-bfdd-45b0-972f-a437537db213"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_8c547998-580f-459c-9d8a-fa3f7f06146bB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""66.0"",
+                ""height"": ""50.0""
+            }
+        ],
+        ""downgrade"": null,
+        ""fillSentence"": null,
+        ""explainComment"": ""此处应使用副词\""later\""表示时间的推移，意思是\""几秒钟之后\""。原句中的\""late\""通常表示\""迟到的\""或\""晚的\""，不符合句意。因此，将\""late\""改为\""later\""更符合语境。"",
+        ""uuid"": ""527b20fc-4533-41fb-a5a0-28445af0ebc1""
+    },
+    {
+        ""sentenceIndex"": 9,
+        ""beforeSentenceContext"": ""\""Oh!My boy!I found you for a long time!But why're you here?\"""",
+        ""afterSentenceContext"": ""\""Oh! My boy! I've been looking for you for so long! But why're you here?\"""",
+        ""errorType"": null,
+        ""traceId"": null,
+        ""sentId"": 4,
+        ""comments"": {},
+        ""commentsAtomEngine"": [
+            {
+                ""errorName"": ""时态错误"",
+                ""correctId"": ""0"",
+                ""sentFromIndex"": ""11,18"",
+                ""errorCode"": ""Tense"",
+                ""from"": ""I found"",
+                ""to"": ""I've been looking for"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""ffa86540-a8d5-4451-8360-b7d478f35fe9"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR""
+            },
+            {
+                ""errorName"": ""用词建议"",
+                ""correctId"": ""1"",
+                ""sentFromIndex"": ""27,28"",
+                ""errorCode"": ""Wrord"",
+                ""from"": ""a"",
+                ""to"": ""so"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""8ba9fde9-15cd-4395-b787-ad39abbb4827"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR""
+            },
+            {
+                ""errorName"": ""用词建议"",
+                ""correctId"": ""2"",
+                ""sentFromIndex"": ""34,38"",
+                ""errorCode"": ""Wrord"",
+                ""from"": ""time"",
+                ""to"": """",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""68f44fb9-aa35-416d-8f52-42e82d1e9d26"",
+                ""operation"": ""delete"",
+                ""errorLevel"": ""ERROR""
+            }
+        ],
+        ""pixelPositions"": [
+            {
+                ""ltY"": ""1343.0"",
+                ""ltX"": ""756.0"",
+                ""correctId"": ""0"",
+                ""imageId"": ""66282ace-bfdd-45b0-972f-a437537db213"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_8c547998-580f-459c-9d8a-fa3f7f06146bB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""36.0"",
+                ""height"": ""56.0""
+            },
+            {
+                ""ltY"": ""1343.0"",
+                ""ltX"": ""797.0"",
+                ""correctId"": ""0"",
+                ""imageId"": ""66282ace-bfdd-45b0-972f-a437537db213"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_8c547998-580f-459c-9d8a-fa3f7f06146bB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""132.0"",
+                ""height"": ""63.0""
+            },
+            {
+                ""ltY"": ""1357.0"",
+                ""ltX"": ""1099.0"",
+                ""correctId"": ""1"",
+                ""imageId"": ""66282ace-bfdd-45b0-972f-a437537db213"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_8c547998-580f-459c-9d8a-fa3f7f06146bB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""41.0"",
+                ""height"": ""40.0""
+            },
+            {
+                ""ltY"": ""1354.0"",
+                ""ltX"": ""1260.0"",
+                ""correctId"": ""2"",
+                ""imageId"": ""66282ace-bfdd-45b0-972f-a437537db213"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_8c547998-580f-459c-9d8a-fa3f7f06146bB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""113.0"",
+                ""height"": ""41.0""
+            }
+        ],
+        ""downgrade"": null,
+        ""fillSentence"": null,
+        ""explainComment"": ""原句\""I found you\""表示\""我找到了你\""，但根据上下文，父亲想表达的是\""我一直在找你\""。因此，需要使用现在完成进行时\""I've been looking for you\""，表示从过去一直持续到现在的动作。\n将\""for a long time\""改为\""for so long\""，使表达更加地道和符合英语习惯。\""for so long\""强调时间之长，情感表达更强烈。"",
+        ""uuid"": ""ef73ac92-60f8-4921-af4d-29b9e0075253""
+    },
+    {
+        ""sentenceIndex"": 10,
+        ""beforeSentenceContext"": ""He confused looked at me because I standed with the stranger who I grasped wrong."",
+        ""afterSentenceContext"": ""He looked at me confusedly because I stood with the stranger whom I had grasped."",
+        ""errorType"": null,
+        ""traceId"": null,
+        ""sentId"": 5,
+        ""comments"": {},
+        ""commentsAtomEngine"": [
+            {
+                ""errorName"": ""形容词副词错误"",
+                ""correctId"": ""0"",
+                ""sentFromIndex"": ""3,11"",
+                ""errorCode"": ""Rb"",
+                ""from"": ""confused"",
+                ""to"": """",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""434526a9-f83c-4894-965f-faa6bd9df245"",
+                ""operation"": ""delete"",
+                ""errorLevel"": ""ERROR""
+            },
+            {
+                ""errorName"": ""形容词副词错误"",
+                ""correctId"": ""1"",
+                ""sentFromIndex"": ""25,25"",
+                ""errorCode"": ""Rb"",
+                ""from"": """",
+                ""to"": ""confusedly"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""c06cfcb7-1290-4c2b-bbcc-de98185284f4"",
+                ""operation"": ""insert"",
+                ""errorLevel"": ""ERROR""
+            },
+            {
+                ""errorName"": ""动词形式错误"",
+                ""correctId"": ""2"",
+                ""sentFromIndex"": ""35,42"",
+                ""errorCode"": ""Verror"",
+                ""from"": ""standed"",
+                ""to"": ""stood"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""0740ddb0-04f8-4e55-89cf-8fecfabbcfe1"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR""
+            },
+            {
+                ""errorName"": ""代词错误"",
+                ""correctId"": ""3"",
+                ""sentFromIndex"": ""61,64"",
+                ""errorCode"": ""Pro"",
+                ""from"": ""who"",
+                ""to"": ""whom"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""8d1459c8-f2ad-4d0e-ae53-bee7cb430775"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR""
+            },
+            {
+                ""errorName"": ""时态错误"",
+                ""correctId"": ""4"",
+                ""sentFromIndex"": ""67,67"",
+                ""errorCode"": ""Tense"",
+                ""from"": """",
+                ""to"": ""had"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""562a9f8b-2413-4548-bbf3-7353a832d68a"",
+                ""operation"": ""insert"",
+                ""errorLevel"": ""ERROR""
+            },
+            {
+                ""errorName"": ""用词建议"",
+                ""correctId"": ""5"",
+                ""sentFromIndex"": ""75,80"",
+                ""errorCode"": ""Wrord"",
+                ""from"": ""wrong"",
+                ""to"": """",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""46eda249-e85c-4694-bc09-783b97130a07"",
+                ""operation"": ""delete"",
+                ""errorLevel"": ""ERROR""
+            }
+        ],
+        ""pixelPositions"": [
+            {
+                ""ltY"": ""1426.0"",
+                ""ltX"": ""687.0"",
+                ""correctId"": ""0"",
+                ""imageId"": ""66282ace-bfdd-45b0-972f-a437537db213"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_8c547998-580f-459c-9d8a-fa3f7f06146bB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""184.0"",
+                ""height"": ""53.0""
+            },
+            {
+                ""ltY"": ""1428.0"",
+                ""ltX"": ""1210.0"",
+                ""correctId"": ""1"",
+                ""imageId"": ""66282ace-bfdd-45b0-972f-a437537db213"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_8c547998-580f-459c-9d8a-fa3f7f06146bB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""1.0"",
+                ""height"": ""44.0""
+            },
+            {
+                ""ltY"": ""1501.0"",
+                ""ltX"": ""181.0"",
+                ""correctId"": ""2"",
+                ""imageId"": ""66282ace-bfdd-45b0-972f-a437537db213"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_8c547998-580f-459c-9d8a-fa3f7f06146bB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""180.0"",
+                ""height"": ""40.0""
+            },
+            {
+                ""ltY"": ""1471.0"",
+                ""ltX"": ""866.0"",
+                ""correctId"": ""3"",
+                ""imageId"": ""66282ace-bfdd-45b0-972f-a437537db213"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_8c547998-580f-459c-9d8a-fa3f7f06146bB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""88.0"",
+                ""height"": ""36.0""
+            },
+            {
+                ""ltY"": ""1488.0"",
+                ""ltX"": ""1025.0"",
+                ""correctId"": ""4"",
+                ""imageId"": ""66282ace-bfdd-45b0-972f-a437537db213"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_8c547998-580f-459c-9d8a-fa3f7f06146bB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""1.0"",
+                ""height"": ""53.0""
+            },
+            {
+                ""ltY"": ""1497.0"",
+                ""ltX"": ""1248.0"",
+                ""correctId"": ""5"",
+                ""imageId"": ""66282ace-bfdd-45b0-972f-a437537db213"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_8c547998-580f-459c-9d8a-fa3f7f06146bB.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""127.0"",
+                ""height"": ""65.0""
+            }
+        ],
+        ""downgrade"": null,
+        ""fillSentence"": null,
+        ""explainComment"": ""原句中\""confused\""是形容词，不能直接修饰动词\""looked\""。应使用副词\""confusedly\""来修饰动词，表示\""他困惑地看着我\""。此外，英语中副词通常放在动词之后，因此需要将\""confused looked at me\""改为\""looked at me confusedly\""。\n动词\""stand\""的过去式是\""stood\""，原句中\""standed\""是错误的动词形式，应将其改为正确的过去式\""stood\""。\n在定语从句中，关系代词作宾语时应使用\""whom\""。这里\""whom\""在从句\""whom I had grasped\""中作动词\""grasped\""的宾语，因此应将\""who\""改为\""whom\""。\n此处描述的是过去的过去发生的动作，应使用过去完成时\""had grasped\""，表示\""我之前已经 grasped 过\""，以体现动作的先后顺序。"",
+        ""uuid"": ""d453b6db-a3b4-44a4-a8b4-98dd035684ee""
+    },
+    {
+        ""sentenceIndex"": 11,
+        ""beforeSentenceContext"": ""\""Thank you,gentlema"",
+        ""afterSentenceContext"": ""\""Thank you, gentleman.\"""",
+        ""errorType"": null,
+        ""traceId"": null,
+        ""sentId"": 7,
+        ""comments"": {},
+        ""commentsAtomEngine"": [
+            {
+                ""errorName"": ""书写不规范,标点错误"",
+                ""correctId"": ""0"",
+                ""sentFromIndex"": ""11,19"",
+                ""errorCode"": ""Spelling,Punc"",
+                ""from"": ""gentlema"",
+                ""to"": ""gentleman.\"""",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""2c77de25-6f97-46ba-9e68-e517a7560ccb"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR"""
+"When I was ten, my parents told me we were going to China for our summer holiday. I was over the moon—I had only ever seen the Great Wall and the Forbidden City in books, and now I would actually get to walk through history!
+For weeks, I imagined the towering palaces, the red-and-gold gates, and the stories hidden in every corner. Finally, the day arrived, and there I was, standing in the heart of Beijing, staring up at the most magnificent buildings I had ever seen.
+The Forbidden City was even more incredible in real life. The golden roofs shone under the sun, the delicate carvings told silent tales of emperors and warriors, and the vast courtyards made me feel like I had stepped into a fairy tale. Every turn revealed something new—a dragon statue, a marble staircase, a hidden garden—and I couldn't stop taking pictures, desperate to capture every detail. My parents laughed as I dragged them from one spot to another, insisting on yet another photo.
+What struck me most were the colors. The imperial yellow of the rooftops against the deep red walls looked brighter than any picture could show. Even the stone pathways seemed to glow with centuries of footsteps. I remembered running my fingers along a carved marble railing, wondering how many hands had touched that same spot over six hundred years.
+The place was packed with tourists, all murmuring in different languages, their faces filled with the same amazement as mine. Some pointed at the architecture, others posed for pictures, and a few just stood quietly, taking it all in. The energy was infectious—everyone seemed to feel the magic of this ancient place.
+As the afternoon wore on, we followed the crowd toward the exit. The sea of people was overwhelming, and I, being small for my age, grasped my father's hand tightly, afraid to get lost in the rushing crowd. The noise, the heat, and the excitement made everything feel like a blur—until suddenly, I looked down at the large hand I was holding—the wrong watch, the wrong-colored ring.
+注意：续写词数应为 150 左右；请按如下格式在答题卡的相应位置作答。
+My blood turned to ice.
+_____________________________________
+There he was, just three people away.
+_____________________________________",读后续写,"I was totally at a loss so that I couldn't urterred any single word. I continued to grasped the stranger's hand, pretending nothing happened. I cast a glance a him , who was a middle-ages man just like my father. Maybe he also had a kid so that he didn't notice me , I thought . I called him and he was so surprised that even wanted to yell. I explained the situation to him, and he said his kids also got lost in the rushing crowd. I called my father and he said he waited me beside the exit. We followed the crowd and finally reached the exit. 
+And I found there was a little boy standed aside. I brought out a long sign and felt I was overwhelmed by the sense of relief. The boy was the kind man's son and they hugged each other strengthfully. What a amazing day!",郑羽菲,15分,"[
+    {
+        ""sentenceIndex"": 0,
+        ""beforeSentenceContext"": ""I was totally at a loss so that I couldn't urterred any single word."",
+        ""afterSentenceContext"": ""I was totally at a loss so that I couldn't utter a single word."",
+        ""errorType"": null,
+        ""traceId"": null,
+        ""sentId"": 0,
+        ""comments"": {},
+        ""commentsAtomEngine"": [
+            {
+                ""errorName"": ""书写不规范,冠词错误"",
+                ""correctId"": ""0"",
+                ""sentFromIndex"": ""43,55"",
+                ""errorCode"": ""Spelling,Det"",
+                ""from"": ""urterred any"",
+                ""to"": ""utter a"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""4037c949-b058-4180-b26c-c6cc7e0e4b9b"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR""
+            }
+        ],
+        ""pixelPositions"": [
+            {
+                ""ltY"": ""314.0"",
+                ""ltX"": ""399.0"",
+                ""correctId"": ""0"",
+                ""imageId"": ""cc553c11-5bef-4e30-ac16-5eee441dc02c"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_4887c2d0-05f9-4fa0-865e-cda2b1a6a2c5B.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""152.0"",
+                ""height"": ""44.0""
+            },
+            {
+                ""ltY"": ""309.0"",
+                ""ltX"": ""573.0"",
+                ""correctId"": ""0"",
+                ""imageId"": ""cc553c11-5bef-4e30-ac16-5eee441dc02c"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_4887c2d0-05f9-4fa0-865e-cda2b1a6a2c5B.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""93.0"",
+                ""height"": ""63.0""
+            }
+        ],
+        ""downgrade"": null,
+        ""fillSentence"": null,
+        ""explainComment"": ""在否定句中，通常使用\""a single word\""而非\""any single word\""。\""Couldn't utter a single word\""是更地道的表达方式，表示一句话也说不出来。"",
+        ""uuid"": ""81b1c1c6-f4e5-472a-a66e-cd8fb59a4d1c""
+    },
+    {
+        ""sentenceIndex"": 1,
+        ""beforeSentenceContext"": ""I continued to grasped the stranger's hand, pretending nothing happened."",
+        ""afterSentenceContext"": ""I continued to grasp the stranger's hand, pretending nothing happened."",
+        ""errorType"": null,
+        ""traceId"": null,
+        ""sentId"": 1,
+        ""comments"": {},
+        ""commentsAtomEngine"": [
+            {
+                ""errorName"": ""动词形式错误"",
+                ""correctId"": ""0"",
+                ""sentFromIndex"": ""15,22"",
+                ""errorCode"": ""Verror"",
+                ""from"": ""grasped"",
+                ""to"": ""grasp"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""c6b4bed3-4e09-4518-88a9-dadb50a4d852"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR""
+            }
+        ],
+        ""pixelPositions"": [
+            {
+                ""ltY"": ""310.0"",
+                ""ltX"": ""1324.0"",
+                ""correctId"": ""0"",
+                ""imageId"": ""cc553c11-5bef-4e30-ac16-5eee441dc02c"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_4887c2d0-05f9-4fa0-865e-cda2b1a6a2c5B.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""145.0"",
+                ""height"": ""51.0""
+            }
+        ],
+        ""downgrade"": null,
+        ""fillSentence"": null,
+        ""explainComment"": ""在动词短语\""continue to do\""中，\""to\""是动词不定式符号，后面应接动词原形。因此，\""grasped\""应改为动词原形\""grasp\""，表示继续做某事。"",
+        ""uuid"": ""c281e4f5-f88c-4038-8f87-14305e442850""
+    },
+    {
+        ""sentenceIndex"": 2,
+        ""beforeSentenceContext"": ""I cast a glance a him , who was a middle-ages man just like my father."",
+        ""afterSentenceContext"": ""I cast a glance at him, who was a middle-aged man just like my father."",
+        ""errorType"": null,
+        ""traceId"": null,
+        ""sentId"": 2,
+        ""comments"": {},
+        ""commentsAtomEngine"": [
+            {
+                ""errorName"": ""介词错误"",
+                ""correctId"": ""0"",
+                ""sentFromIndex"": ""16,17"",
+                ""errorCode"": ""Prep"",
+                ""from"": ""a"",
+                ""to"": ""at"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""e7fec6c1-d3cf-47ae-a2a6-816d9dc53f31"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR""
+            },
+            {
+                ""errorName"": ""词性错误"",
+                ""correctId"": ""1"",
+                ""sentFromIndex"": ""41,45"",
+                ""errorCode"": ""Speech"",
+                ""from"": ""ages"",
+                ""to"": ""aged"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""5d44f097-cf72-49c1-9bbf-c977f5a2362e"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR""
+            }
+        ],
+        ""pixelPositions"": [
+            {
+                ""ltY"": ""461.0"",
+                ""ltX"": ""381.0"",
+                ""correctId"": ""0"",
+                ""imageId"": ""cc553c11-5bef-4e30-ac16-5eee441dc02c"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_4887c2d0-05f9-4fa0-865e-cda2b1a6a2c5B.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""46.0"",
+                ""height"": ""44.0""
+            },
+            {
+                ""ltY"": ""459.0"",
+                ""ltX"": ""809.0"",
+                ""correctId"": ""1"",
+                ""imageId"": ""cc553c11-5bef-4e30-ac16-5eee441dc02c"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_4887c2d0-05f9-4fa0-865e-cda2b1a6a2c5B.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""236.0"",
+                ""height"": ""51.0""
+            }
+        ],
+        ""downgrade"": null,
+        ""fillSentence"": null,
+        ""explainComment"": ""在短语\""cast a glance\""中，应使用介词\""at\""来表示\""看向某人\""的意思。原句中误用了\""a\""，应将其改为\""at\""，构成正确的短语\""cast a glance at him\""。\n描述\""中年的\""人时，应使用形容词\""middle-aged\""。原句中\""middle-ages\""使用了名词\""ages\""，应改为形容词\""aged\""，构成正确的表达\""middle-aged man\""。"",
+        ""uuid"": ""dec8bf3c-6fd2-44ae-a1bd-fa0e2504ff91""
+    },
+    {
+        ""sentenceIndex"": 3,
+        ""beforeSentenceContext"": ""I called him and he was so surprised that even wanted to yell."",
+        ""afterSentenceContext"": ""I called him and he was so surprised that he even wanted to yell."",
+        ""errorType"": null,
+        ""traceId"": null,
+        ""sentId"": 4,
+        ""comments"": {},
+        ""commentsAtomEngine"": [
+            {
+                ""errorName"": ""句子成分残缺"",
+                ""correctId"": ""0"",
+                ""sentFromIndex"": ""42,42"",
+                ""errorCode"": ""Sfrag"",
+                ""from"": """",
+                ""to"": ""he"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""d16cfaf7-d782-4959-8f91-6b91ca4de61c"",
+                ""operation"": ""insert"",
+                ""errorLevel"": ""ERROR""
+            }
+        ],
+        ""pixelPositions"": [
+            {
+                ""ltY"": ""598.0"",
+                ""ltX"": ""1508.0"",
+                ""correctId"": ""0"",
+                ""imageId"": ""cc553c11-5bef-4e30-ac16-5eee441dc02c"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_4887c2d0-05f9-4fa0-865e-cda2b1a6a2c5B.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""1.0"",
+                ""height"": ""54.0""
+            }
+        ],
+        ""downgrade"": null,
+        ""fillSentence"": null,
+        ""explainComment"": ""在从句\""that even wanted to yell\""中，缺少主语\""he\""，导致句子结构不完整。应在\""even\""前添加主语\""he\""，使从句完整，表达\""他甚至想要大喊\""的意思。"",
+        ""uuid"": ""8a21b293-c8d4-4c0e-a934-faa24cc8a7c2""
+    },
+    {
+        ""sentenceIndex"": 4,
+        ""beforeSentenceContext"": ""I explained the situation to him, and he said his kids also got lost in the rushing crowd."",
+        ""afterSentenceContext"": ""I explained the situation to him, and he said his kid also got lost in the rushing crowd."",
+        ""errorType"": null,
+        ""traceId"": null,
+        ""sentId"": 5,
+        ""comments"": {},
+        ""commentsAtomEngine"": [
+            {
+                ""errorName"": ""名词错误"",
+                ""correctId"": ""0"",
+                ""sentFromIndex"": ""50,54"",
+                ""errorCode"": ""Nn"",
+                ""from"": ""kids"",
+                ""to"": ""kid"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""5084d524-85c3-4baa-babb-13429cd4b217"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR""
+            }
+        ],
+        ""pixelPositions"": [
+            {
+                ""ltY"": ""745.0"",
+                ""ltX"": ""570.0"",
+                ""correctId"": ""0"",
+                ""imageId"": ""cc553c11-5bef-4e30-ac16-5eee441dc02c"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_4887c2d0-05f9-4fa0-865e-cda2b1a6a2c5B.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""91.0"",
+                ""height"": ""54.0""
+            }
+        ],
+        ""downgrade"": null,
+        ""fillSentence"": null,
+        ""explainComment"": ""这里应使用单数名词\""kid\""，因为父亲提到的是他的一个孩子（他的儿子）走失了。使用复数形式\""kids\""会让人误以为他有多个孩子走失，这与上下文不符。因此，将\""kids\""改为\""kid\""以准确表达意思。"",
+        ""uuid"": ""3247d426-bb44-4ad9-a061-b564036b3562""
+    },
+    {
+        ""sentenceIndex"": 5,
+        ""beforeSentenceContext"": ""I called my father and he said he waited me beside the exit."",
+        ""afterSentenceContext"": ""I called my father and he said he was waiting for me beside the exit."",
+        ""errorType"": null,
+        ""traceId"": null,
+        ""sentId"": 6,
+        ""comments"": {},
+        ""commentsAtomEngine"": [
+            {
+                ""errorName"": ""时态错误,介词错误"",
+                ""correctId"": ""0"",
+                ""sentFromIndex"": ""34,40"",
+                ""errorCode"": ""Tense,Prep"",
+                ""from"": ""waited"",
+                ""to"": ""was waiting for"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""4011bb66-faca-48a2-84fe-d6ed14005817"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR""
+            }
+        ],
+        ""pixelPositions"": [
+            {
+                ""ltY"": ""823.0"",
+                ""ltX"": ""1045.0"",
+                ""correctId"": ""0"",
+                ""imageId"": ""cc553c11-5bef-4e30-ac16-5eee441dc02c"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_4887c2d0-05f9-4fa0-865e-cda2b1a6a2c5B.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""138.0"",
+                ""height"": ""44.0""
+            }
+        ],
+        ""downgrade"": null,
+        ""fillSentence"": null,
+        ""explainComment"": ""这里需要使用过去进行时\""was waiting\""来表示在过去某一时刻正在进行的动作。原句中的\""waited\""是一般过去时，表示动作已完成，但根据上下文，父亲正在等待，因此应改为\""was waiting\""。\n动词\""wait\""后接人或物时，需要加介词\""for\""，构成短语\""wait for someone\""，表示\""等待某人\""。原句缺少介词\""for\""，应改为\""waiting for me\""。"",
+        ""uuid"": ""0df79418-089d-4482-af0e-16f4a977737d""
+    },
+    {
+        ""sentenceIndex"": 6,
+        ""beforeSentenceContext"": ""And I found there was a little boy standed aside."",
+        ""afterSentenceContext"": ""And I found there was a little boy standing aside."",
+        ""errorType"": null,
+        ""traceId"": null,
+        ""sentId"": 0,
+        ""comments"": {},
+        ""commentsAtomEngine"": [
+            {
+                ""errorName"": ""动词形式错误"",
+                ""correctId"": ""0"",
+                ""sentFromIndex"": ""35,42"",
+                ""errorCode"": ""Verror"",
+                ""from"": ""standed"",
+                ""to"": ""standing"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""96855520-c2f0-47fc-9358-c887a9a1e8ba"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR""
+            }
+        ],
+        ""pixelPositions"": [
+            {
+                ""ltY"": ""1132.0"",
+                ""ltX"": ""321.0"",
+                ""correctId"": ""0"",
+                ""imageId"": ""cc553c11-5bef-4e30-ac16-5eee441dc02c"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_4887c2d0-05f9-4fa0-865e-cda2b1a6a2c5B.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""157.0"",
+                ""height"": ""42.0""
+            }
+        ],
+        ""downgrade"": null,
+        ""fillSentence"": null,
+        ""explainComment"": ""原句中使用了\""standed\""，这是不正确的动词形式。动词\""stand\""的过去式和过去分词都是\""stood\""，但在这里需要用现在分词\""standing\""来构成分词短语，修饰名词\""little boy\""，表示\""一个站在旁边的小男孩\""。因此，应将\""standed\""改为\""standing\""。"",
+        ""uuid"": ""34b409ff-80d1-427b-9384-2b7a19be37a6""
+    },
+    {
+        ""sentenceIndex"": 7,
+        ""beforeSentenceContext"": ""I brought out a long sign and felt I was overwhelmed by the sense of relief."",
+        ""afterSentenceContext"": ""I breathed a long sigh and felt I was overwhelmed by a sense of relief."",
+        ""errorType"": null,
+        ""traceId"": null,
+        ""sentId"": 1,
+        ""comments"": {},
+        ""commentsAtomEngine"": [
+            {
+                ""errorName"": ""动词错误"",
+                ""correctId"": ""0"",
+                ""sentFromIndex"": ""2,13"",
+                ""errorCode"": ""Trans"",
+                ""from"": ""brought out"",
+                ""to"": ""breathed"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""3780546e-0b32-443c-9630-10bfae1a71a8"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR""
+            },
+            {
+                ""errorName"": ""名词错误"",
+                ""correctId"": ""1"",
+                ""sentFromIndex"": ""21,25"",
+                ""errorCode"": ""Nn"",
+                ""from"": ""sign"",
+                ""to"": ""sigh"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""eec50727-0097-414e-a4f4-1191f1e7ff4f"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR""
+            },
+            {
+                ""errorName"": ""冠词错误"",
+                ""correctId"": ""2"",
+                ""sentFromIndex"": ""56,59"",
+                ""errorCode"": ""Det"",
+                ""from"": ""the"",
+                ""to"": ""a"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""92a6039a-395b-426c-9f22-b7cafc846bfc"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR""
+            }
+        ],
+        ""pixelPositions"": [
+            {
+                ""ltY"": ""1127.0"",
+                ""ltX"": ""756.0"",
+                ""correctId"": ""0"",
+                ""imageId"": ""cc553c11-5bef-4e30-ac16-5eee441dc02c"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_4887c2d0-05f9-4fa0-865e-cda2b1a6a2c5B.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""152.0"",
+                ""height"": ""59.0""
+            },
+            {
+                ""ltY"": ""1132.0"",
+                ""ltX"": ""939.0"",
+                ""correctId"": ""0"",
+                ""imageId"": ""cc553c11-5bef-4e30-ac16-5eee441dc02c"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_4887c2d0-05f9-4fa0-865e-cda2b1a6a2c5B.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""84.0"",
+                ""height"": ""45.0""
+            },
+            {
+                ""ltY"": ""1132.0"",
+                ""ltX"": ""1226.0"",
+                ""correctId"": ""1"",
+                ""imageId"": ""cc553c11-5bef-4e30-ac16-5eee441dc02c"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_4887c2d0-05f9-4fa0-865e-cda2b1a6a2c5B.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""103.0"",
+                ""height"": ""61.0""
+            },
+            {
+                ""ltY"": ""1197.0"",
+                ""ltX"": ""774.0"",
+                ""correctId"": ""2"",
+                ""imageId"": ""cc553c11-5bef-4e30-ac16-5eee441dc02c"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_4887c2d0-05f9-4fa0-865e-cda2b1a6a2c5B.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""81.0"",
+                ""height"": ""56.0""
+            }
+        ],
+        ""downgrade"": null,
+        ""fillSentence"": null,
+        ""explainComment"": ""原句中使用了动词短语\""brought out\""，但在表达\""长舒一口气\""时，正确的动词是\""breathe\""，表示\""呼吸\""。因此，应将\""brought out\""改为\""breathed\""，以准确表达放松或释然的感觉。\n此处应使用不定冠词\""a\""，表示泛指\""一种\""感觉。使用\""a sense of relief\""更符合英语表达习惯，表示被一种 relief（宽慰、解脱）的感觉所淹没。"",
+        ""uuid"": ""1260aa06-616a-4c5a-8ccb-99e12a2b53e4""
+    },
+    {
+        ""sentenceIndex"": 8,
+        ""beforeSentenceContext"": ""The boy was the kind man's son and they hugged each other strengthfully."",
+        ""afterSentenceContext"": ""The boy was the kind man's son and they hugged each other tightly."",
+        ""errorType"": null,
+        ""traceId"": null,
+        ""sentId"": 2,
+        ""comments"": {},
+        ""commentsAtomEngine"": [
+            {
+                ""errorName"": ""用词建议"",
+                ""correctId"": ""0"",
+                ""sentFromIndex"": ""58,71"",
+                ""errorCode"": ""Wrord"",
+                ""from"": ""strengthfully"",
+                ""to"": ""tightly"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""41adc1a2-3836-44a8-9f34-032371944b7a"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR""
+            }
+        ],
+        ""pixelPositions"": [
+            {
+                ""ltY"": ""1355.0"",
+                ""ltX"": ""199.0"",
+                ""correctId"": ""0"",
+                ""imageId"": ""cc553c11-5bef-4e30-ac16-5eee441dc02c"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_4887c2d0-05f9-4fa0-865e-cda2b1a6a2c5B.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""267.0"",
+                ""height"": ""48.0""
+            }
+        ],
+        ""downgrade"": null,
+        ""fillSentence"": null,
+        ""explainComment"": ""原句中的\""strengthfully\""不是标准的英语单词，无法准确表达作者想要的意思。为了表达他们拥抱得很紧，应该使用副词\""tightly\""，表示\""紧紧地\""。因此，将\""strengthfully\""改为\""tightly\""更为恰当。"",
+        ""uuid"": ""2ca47c40-b4c1-4641-83d9-03557cde9833""
+    },
+    {
+        ""sentenceIndex"": 9,
+        ""beforeSentenceContext"": ""What a amazing day!"",
+        ""afterSentenceContext"": ""What an amazing day!"",
+        ""errorType"": null,
+        ""traceId"": null,
+        ""sentId"": 3,
+        ""comments"": {},
+        ""commentsAtomEngine"": [
+            {
+                ""errorName"": ""冠词错误"",
+                ""correctId"": ""0"",
+                ""sentFromIndex"": ""5,6"",
+                ""errorCode"": ""Det"",
+                ""from"": ""a"",
+                ""to"": ""an"",
+                ""explainComment"": """",
+                ""sentToIndex"": null,
+                ""uuid"": ""b4bc1696-6bb2-48e3-9533-1e09f74f19da"",
+                ""operation"": ""replace"",
+                ""errorLevel"": ""ERROR""
+            }
+        ],
+        ""pixelPositions"": [
+            {
+                ""ltY"": ""1354.0"",
+                ""ltX"": ""674.0"",
+                ""correctId"": ""0"",
+                ""imageId"": ""cc553c11-5bef-4e30-ac16-5eee441dc02c"",
+                ""pageIndex"": ""1"",
+                ""imageUrl"": ""https://zhixue-gc-bj.oss-cn-beijing.aliyuncs.com/school-book/scanPicture/2025/11/02/AfterCorrect_4887c2d0-05f9-4fa0-865e-cda2b1a6a2c5B.jpg?x-oss-process=image/crop,x_101,y_188,w_1419,h_1688"",
+                ""width"": ""42.0"",
+                ""height"": ""43.0""
+            }
+        ],
+        ""downgrade"": null,
+        ""fillSentence"": null,
+        ""explainComment"": ""在以元音音素开头的单词前，应使用不定冠词\""an\""而不是\""a\""。单词\""amazing\""的首字母\""a\""发元音音素，因此应将\""a\""改为\""an\""，正确表达为\""an amazing day\""。"",
+        ""uuid"": ""aec5b353-93ab-46ee-93bb-de4740a198bf""
+    }
+]"

@@ -1,0 +1,1019 @@
+[252/787] 后不现来者 X 出自《登幽州台歌》，OCR‘现’应为‘见’
+  [usage] [265/787] main attempt=0 effort=medium prompt=1303 completion=389 reasoning=345 cost_cny=0.001143 4066ms
+  [265/787] 落红不是无情物 OK 出自龚自珍《己亥杂诗》，整句比对正确
+  [usage] [269/787] main attempt=0 effort=medium prompt=1305 completion=407 reasoning=351 cost_cny=0.001181 3321ms
+  [269/787] 可怜野半虚前席 X 李商隐《贾生》，OCR‘野’误，应为‘夜’
+  [usage] [274/787] main attempt=0 effort=medium prompt=1303 completion=376 reasoning=332 cost_cny=0.001115 2647ms
+  [274/787] 青草池塘处处蛙 OK 出自宋赵师秀《约客》，片段比对一致
+  [usage] [268/787] main attempt=0 effort=medium prompt=1306 completion=517 reasoning=460 cost_cny=0.001412 4400ms
+  [268/787] 隔姜犹唱后庭花 X 杜牧《泊秦淮》，OCR误‘江’为‘姜’
+  [usage] [264/787] main attempt=0 effort=medium prompt=1306 completion=770 reasoning=713 cost_cny=0.001943 5179ms
+  [264/787] 柳暗花明又壹村 X 出自陆游《游山西村》，OCR‘壹’应为‘一’
+  [usage] [273/787] main attempt=0 effort=medium prompt=1303 completion=354 reasoning=299 cost_cny=0.001069 3472ms
+  [273/787] 黄梅时节家家宇 X 《约客》原句，OCR误‘雨’为‘宇’
+  [usage] [278/787] main attempt=0 effort=medium prompt=1304 completion=429 reasoning=374 cost_cny=0.001227 2537ms
+  [278/787] 雌兔眼离迷 X 《木兰诗》句，OCR误‘迷离’为‘离迷’
+  [usage] [275/787] main attempt=0 effort=medium prompt=1303 completion=305 reasoning=261 cost_cny=0.000966 3286ms
+  [275/787] 有约不来过夜半 OK 出自宋赵师秀《约客》，整句比对正确
+  [usage] [262/787] main attempt=0 effort=medium prompt=1305 completion=743 reasoning=688 cost_cny=0.001887 6365ms
+  [262/787] 自缘身再最高层 X 王安石《登飞来峰》，OCR误‘在’为‘再’
+  [usage] [272/787] main attempt=0 effort=medium prompt=1304 completion=573 reasoning=513 cost_cny=0.001529 4391ms
+  [272/787] 一山放出壹山拦 X 杨万里《过松源晨炊漆公店》，OCR误‘过’为‘出’
+  [usage] [215/787] main attempt=0 effort=medium prompt=1305 completion=2956 reasoning=2907 cost_cny=0.006534 20970ms
+  [215/787] 貌恭而不心服 X 出自《论语》，OCR语序有误
+  [usage] [279/787] main attempt=0 effort=medium prompt=1304 completion=447 reasoning=392 cost_cny=0.001265 3489ms
+  [279/787] 双兔傍的走 X 出自《木兰诗》，OCR误‘地’为‘的’
+  [usage] [271/787] main attempt=0 effort=medium prompt=1304 completion=432 reasoning=388 cost_cny=0.001233 4975ms
+  [271/787] 政入万山围子里 OK 杨万里《过松源晨炊漆公店》片段一致
+  [usage] [267/787] main attempt=0 effort=medium prompt=1306 completion=631 reasoning=580 cost_cny=0.001652 6449ms
+  [267/787] 商女不亡知国恨 X 杜牧《泊秦淮》，OCR与原句不符
+  [usage] [284/787] main attempt=0 effort=medium prompt=1305 completion=415 reasoning=355 cost_cny=0.001198 3117ms
+  [284/787] 濯情涟而不妖 X 出自《爱莲说》，OCR误‘清’为‘情’
+  [usage] [281/787] main attempt=0 effort=medium prompt=1303 completion=392 reasoning=340 cost_cny=0.001149 3425ms
+  [281/787] 斯是室陋 X 出自《陋室铭》，OCR语序错误，应为陋室
+  [usage] [234/787] main attempt=0 effort=medium prompt=1306 completion=1831 reasoning=1779 cost_cny=0.004172 16277ms
+  [234/787] 为篱下黄华开遍 X OCR多识‘为’，通行本无此字
+  [usage] [221/787] main attempt=0 effort=medium prompt=1303 completion=1849 reasoning=1784 cost_cny=0.004209 20045ms
+  [221/787] 所深宜慎 X OCR字序颠倒，应为《谏太宗十思疏》‘所宜深慎’
+  [usage] [292/787] main attempt=0 effort=medium prompt=1303 completion=244 reasoning=205 cost_cny=0.000838 2193ms
+  [292/787] 一曲新词酒一杯 OK 晏殊《浣溪沙》整句比对正确
+  [usage] [280/787] main attempt=0 effort=medium prompt=1305 completion=593 reasoning=534 cost_cny=0.001572 4340ms
+  [280/787] 安能辨我是雌雄 X 出自《木兰诗》，OCR‘雌’误，应为‘雄雌’
+  [usage] [285/787] main attempt=0 effort=medium prompt=1303 completion=461 reasoning=405 cost_cny=0.001294 3908ms
+  [285/787] 随意椿芳歇 X 王维《山居秋暝》片段，OCR误‘春’为‘椿’
+  [usage] [287/787] main attempt=0 effort=medium prompt=1304 completion=386 reasoning=326 cost_cny=0.001137 3730ms
+  [287/787] 喧竹归浣女 X 出自《山居秋暝》，OCR语序错，原句为‘竹喧归浣女’
+  [usage] [282/787] main attempt=0 effort=medium prompt=1303 completion=360 reasoning=306 cost_cny=0.001082 4674ms
+  [282/787] 帷吾德馨 X 《陋室铭》句，OCR误‘惟’为‘帷’
+  [usage] [293/787] main attempt=0 effort=medium prompt=1303 completion=355 reasoning=302 cost_cny=0.001071 3131ms
+  [293/787] 大可奈何花落去 X 晏殊《浣溪沙》，OCR误‘无’为‘大’
+  [usage] [289/787] main attempt=0 effort=medium prompt=1304 completion=380 reasoning=324 cost_cny=0.001124 3898ms
+  [289/787] 明越松间照 X 出自王维《山居秋暝》，OCR误‘月’为‘越’
+  [usage] [298/787] main attempt=0 effort=medium prompt=1304 completion=278 reasoning=238 cost_cny=0.000910 2938ms
+  [298/787] 隐隐笙歌处处随 OK 欧阳修《采桑子》整句比对一致
+  [usage] [290/787] main attempt=0 effort=medium prompt=1302 completion=287 reasoning=246 cost_cny=0.000928 4509ms
+  [290/787] 清泉石上流 OK 王维《山居秋暝》，片段比对一致
+  [usage] [277/787] main attempt=0 effort=medium prompt=1304 completion=636 reasoning=579 cost_cny=0.001662 7193ms
+  [277/787] 雄脚兔扑朔 X 《木兰诗》原句‘雄兔脚扑朔’，OCR误识
+  [usage] [296/787] main attempt=0 effort=medium prompt=1305 completion=359 reasoning=318 cost_cny=0.001080 3564ms
+  [296/787] 似曾相识燕归来。 OK 出自晏殊《浣溪沙》，整句比对正确
+  [usage] [294/787] main attempt=0 effort=medium prompt=1304 completion=321 reasoning=267 cost_cny=0.001000 4011ms
+  [294/787] 似曾相识雁归来 X 晏殊《浣溪沙》，OCR误‘燕’为‘雁’
+  [usage] [276/787] main attempt=0 effort=medium prompt=1305 completion=705 reasoning=646 cost_cny=0.001807 7612ms
+  [276/787] 闲敲棋子落灯华 X 宋赵师秀《约客》，OCR误‘花’为‘华’
+  [usage] [301/787] main attempt=0 effort=medium prompt=1306 completion=511 reasoning=454 cost_cny=0.001400 3954ms
+  [301/787] 轻舟短棹西蝴好 X 欧阳修《采桑子》，OCR误‘湖’为‘蝴’
+  [usage] [295/787] main attempt=0 effort=medium prompt=1302 completion=410 reasoning=369 cost_cny=0.001187 5009ms
+  [295/787] 无可奈何花落去 OK 出自晏殊《浣溪沙》，整句比对正确
+  [usage] [288/787] main attempt=0 effort=medium prompt=1304 completion=730 reasoning=674 cost_cny=0.001859 6524ms
+  [288/787] 莲动下鱼舟 X 王维《山居秋暝》，OCR误‘渔’为‘鱼’
+  [usage] [306/787] main attempt=0 effort=medium prompt=1302 completion=384 reasoning=344 cost_cny=0.001132 4527ms
+  [306/787] 原中乱 X 不成句，无法溯源，无法确定文本类型
+  [usage] [299/787] main attempt=0 effort=medium prompt=1304 completion=555 reasoning=499 cost_cny=0.001491 5807ms
+  [299/787] 夫风水面琉璃滑 X 欧阳修《采桑子》，OCR误‘无’为‘夫’
+  [usage] [303/787] main attempt=0 effort=medium prompt=1303 completion=565 reasoning=510 cost_cny=0.001512 6019ms
+  [303/787] 金陵诚上西楼 X 李清照《相见欢》片段，OCR‘诚’误为‘城’
+  [usage] [305/787] main attempt=0 effort=medium prompt=1305 completion=516 reasoning=474 cost_cny=0.001410 5855ms
+  [305/787] 万里夕阳垂地大江流 OK 朱敦儒《相见欢》对应语句比对一致
+  [usage] [304/787] main attempt=0 effort=medium prompt=1302 completion=647 reasoning=608 cost_cny=0.001684 6313ms
+  [304/787] 倚请邱 X 无法溯源，不成句，无法确定类型
+  [usage] [316/787] main attempt=0 effort=medium prompt=1304 completion=437 reasoning=381 cost_cny=0.001244 3951ms
+  [316/787] 君字好逑 X 《诗经·关雎》片段，OCR误‘子’为‘字’
+  [usage] [310/787] main attempt=0 effort=medium prompt=1305 completion=485 reasoning=430 cost_cny=0.001345 5108ms
+  [310/787] 常记溪亭百暮 X 李清照《如梦令》，OCR误‘日’为‘百’
+  [usage] [283/787] main attempt=0 effort=medium prompt=1308 completion=1026 reasoning=963 cost_cny=0.002482 10398ms
+  [283/787] 予独爱莲止出淤泥而不染 X 《爱莲说》片段，OCR‘止’误为‘之’
+  [usage] [291/787] main attempt=0 effort=medium prompt=1305 completion=776 reasoning=721 cost_cny=0.001956 8794ms
+  [291/787] 去年无气旧亭台 X 晏殊《浣溪沙》：OCR‘无气’误为‘天气’
+  [usage] [307/787] main attempt=0 effort=medium prompt=1302 completion=539 reasoning=500 cost_cny=0.001457 6427ms
+  [307/787] 簪散缨 X 无法溯源，不成句，无法判定正误
+  [usage] [313/787] main attempt=0 effort=medium prompt=1303 completion=393 reasoning=354 cost_cny=0.001151 4493ms
+  [313/787] 误入藕花深处 OK 李清照《如梦令》片段比对正确
+  [usage] [318/787] main attempt=0 effort=medium prompt=1303 completion=305 reasoning=266 cost_cny=0.000966 3167ms
+  [318/787] 在河之洲 OK 《诗经·关雎》片段比对正确
+  [usage] [309/787] main attempt=0 effort=medium prompt=1305 completion=551 reasoning=493 cost_cny=0.001483 5815ms
+  [309/787] 万里夕阳垂地大江刘 X 朱敦儒《相见欢》，OCR误‘流’为‘刘’
+  [usage] [314/787] main attempt=0 effort=medium prompt=1305 completion=435 reasoning=395 cost_cny=0.001240 4713ms
+  [314/787] 惊起一滩鸥鹭 OK 李清照《如梦令》片段，通行本一致
+  [usage] [286/787] main attempt=0 effort=medium prompt=1303 completion=1016 reasoning=974 cost_cny=0.002459 10585ms
+  [286/787] 王孙子可留 X 无法溯源，疑非通行文言原文
+  [usage] [297/787] main attempt=0 effort=medium prompt=1302 completion=736 reasoning=697 cost_cny=0.001871 8416ms
+  [297/787] 芳草长堤 OK 欧阳修《采桑子》片段比对一致
+  [usage] [312/787] main attempt=0 effort=medium prompt=1304 completion=429 reasoning=374 cost_cny=0.001227 5190ms
+  [312/787] 兴烬晚回舟 X 李清照《如梦令》，OCR‘烬’误为‘尽’
+  [usage] [300/787] main attempt=0 effort=medium prompt=1302 completion=773 reasoning=725 cost_cny=0.001949 8179ms
+  [300/787] 动微涟漪 X 出自欧阳修《采桑子》，OCR字序有误
+  [usage] [315/787] main attempt=0 effort=medium prompt=1302 completion=552 reasoning=504 cost_cny=0.001485 5201ms
+  [315/787] 窕窈淑女 X 《诗经·关雎》，OCR字序颠倒
+  [usage] [317/787] main attempt=0 effort=medium prompt=1303 completion=544 reasoning=500 cost_cny=0.001468 5024ms
+  [317/787] 关关雎鸠 OK 出自《诗经·周南·关雎》，片段比对一致
+  [usage] [320/787] main attempt=0 effort=medium prompt=1304 completion=369 reasoning=324 cost_cny=0.001101 3598ms
+  [320/787] 寤寐思服 OK 出自《诗经·周南·关雎》，片段比对正确
+  [usage] [308/787] main attempt=0 effort=medium prompt=1301 completion=764 reasoning=725 cost_cny=0.001930 7817ms
+  [308/787] 儿时收 X 三字不成完整文言，无明确通行出处
+  [usage] [332/787] main attempt=0 effort=medium prompt=1303 completion=309 reasoning=264 cost_cny=0.000975 2608ms
+  [332/787] 微君之故 OK 《诗经·邶风·式微》片段，逐字一致
+  [usage] [323/787] main attempt=0 effort=medium prompt=1302 completion=495 reasoning=438 cost_cny=0.001365 3950ms
+  [323/787] 所谓伊入 X 出自《诗经·秦风·蒹葭》，OCR误‘人’为‘入’
+  [usage] [322/787] main attempt=0 effort=medium prompt=1303 completion=440 reasoning=385 cost_cny=0.001250 4621ms
+  [322/787] 转辗反侧 X 《诗经·关雎》，OCR误‘辗转’为‘转辗’
+  [usage] [319/787] main attempt=0 effort=medium prompt=1302 completion=516 reasoning=472 cost_cny=0.001409 6742ms
+  [319/787] 求之不得 OK 出自《诗经·周南·关雎》，片段比对一致
+  [usage] [311/787] main attempt=0 effort=medium prompt=1303 completion=1044 reasoning=989 cost_cny=0.002518 8618ms
+  [311/787] 沉醉知不归路 X 出自李清照《如梦令》，OCR将‘不’误为‘知’
+  [usage] [326/787] main attempt=0 effort=medium prompt=1303 completion=495 reasoning=449 cost_cny=0.001365 5026ms
+  [326/787] 道阻且跻 OK 出自《诗经·秦风·蒹葭》，整句比对一致
+  [usage] [335/787] main attempt=0 effort=medium prompt=1304 completion=507 reasoning=446 cost_cny=0.001391 4580ms
+  [335/787] 湖为乎泥中 X 出自《诗经·邶风·式微》，OCR误‘胡’为‘湖’
+  [usage] [334/787] main attempt=0 effort=medium prompt=1303 completion=472 reasoning=413 cost_cny=0.001317 5531ms
+  [334/787] 微君止躬 X 《诗经·邶风·式微》，OCR误‘之’为‘止’
+  [usage] [341/787] main attempt=0 effort=medium prompt=1309 completion=534 reasoning=468 cost_cny=0.001449 4351ms
+  [341/787] 将有作则思知乏以安人 X 出自《谏太宗十思疏》，OCR误‘止’为‘乏’
+  [usage] [340/787] main attempt=0 effort=medium prompt=1309 completion=351 reasoning=304 cost_cny=0.001064 4690ms
+  [340/787] 诚能见可欲则思知足以自戒 OK 出自《谏太宗十思疏》，整句比对正确
+  [usage] [328/787] main attempt=0 effort=medium prompt=1302 completion=775 reasoning=718 cost_cny=0.001953 6566ms
+  [328/787] 所谓伊入 X 出自《诗经·秦风·蒹葭》，OCR误‘人’为‘入’
+  [usage] [331/787] main attempt=0 effort=medium prompt=1301 completion=456 reasoning=421 cost_cny=0.001283 6382ms
+  [331/787] 蝴不归 X 不成句，无法溯源
+  [usage] [329/787] main attempt=0 effort=medium prompt=1303 completion=498 reasoning=442 cost_cny=0.001372 6530ms
+  [329/787] 在水壹方 X 出自《诗经·蒹葭》，OCR误‘一’为‘壹’
+  [usage] [333/787] main attempt=0 effort=medium prompt=1304 completion=745 reasoning=685 cost_cny=0.001891 6448ms
+  [333/787] 湖为乎中露 X 《诗经·邶风·式微》，OCR误‘胡’为‘湖’
+  [usage] [302/787] main attempt=0 effort=medium prompt=1304 completion=1393 reasoning=1333 cost_cny=0.003251 14314ms
+  [302/787] 绿逶水迤 X OCR误将"逶迤"拆为"逶水"，属硬错误
+  [usage] [339/787] main attempt=0 effort=medium prompt=1303 completion=683 reasoning=632 cost_cny=0.001760 5391ms
+  [339/787] 悠我悠心 X 出自《诗经·郑风·子衿》，OCR识别错误
+  [usage] [330/787] main attempt=0 effort=medium prompt=1303 completion=512 reasoning=467 cost_cny=0.001401 7270ms
+  [330/787] 式微式微 OK 《诗经·邶风·式微》，片段比对一致
+  [usage] [325/787] main attempt=0 effort=medium prompt=1303 completion=826 reasoning=786 cost_cny=0.002060 7678ms
+  [325/787] 倒阻且常 X 无法溯源，不成句，非有效文言内容
+  [usage] [338/787] main attempt=0 effort=medium prompt=1302 completion=478 reasoning=421 cost_cny=0.001329 6568ms
+  [338/787] 青青自衿 X 《诗经·郑风·子衿》，OCR误‘子’为‘自’
+  [usage] [327/787] main attempt=0 effort=medium prompt=1303 completion=684 reasoning=625 cost_cny=0.001762 7726ms
+  [327/787] 道阻且古 X 出自《诗经·秦风·蒹葭》，OCR误‘右’为‘古’
+  [usage] [324/787] main attempt=0 effort=medium prompt=1302 completion=759 reasoning=703 cost_cny=0.001919 7934ms
+  [324/787] 在水乙方 X 《诗经·蒹葭》片段，OCR误‘一’为‘乙’
+  [usage] [344/787] main attempt=0 effort=medium prompt=1303 completion=832 reasoning=777 cost_cny=0.002073 5929ms
+  [344/787] 不念居安危思 X 出自《谏太宗十思疏》，OCR语序有误
+  [usage] [353/787] main attempt=0 effort=medium prompt=1309 completion=370 reasoning=325 cost_cny=0.001104 3079ms
+  [353/787] 为国者无使为积威之所劫哉 OK 出自苏洵《六国论》，整句比对一致
+  [usage] [343/787] main attempt=0 effort=medium prompt=1302 completion=590 reasoning=550 cost_cny=0.001564 6754ms
+  [343/787] 不而言化 X 不成句，无法溯源，非有效文言内容
+  [usage] [337/787] main attempt=0 effort=medium prompt=1303 completion=794 reasoning=737 cost_cny=0.001993 9568ms
+  [337/787] 如叁月兮 X 出自《诗经·王风·采葛》，OCR误‘三’为‘叁’
+  [usage] [346/787] main attempt=0 effort=medium prompt=1304 completion=634 reasoning=592 cost_cny=0.001657 6505ms
+  [346/787] 廊腰缦回 OK 出自《阿房宫赋》，整句比对正确
+  [usage] [361/787] main attempt=0 effort=medium prompt=1303 completion=391 reasoning=337 cost_cny=0.001147 3011ms
+  [361/787] 一览众删小 X 出自杜甫《望岳》，OCR误‘山’为‘删’
+  [usage] [347/787] main attempt=0 effort=medium prompt=1303 completion=549 reasoning=506 cost_cny=0.001479 5918ms
+  [347/787] 檐牙高啄 OK 出自杜牧《阿房宫赋》，片段比对正确
+  [usage] [336/787] main attempt=0 effort=medium prompt=1301 completion=816 reasoning=776 cost_cny=0.002039 10374ms
+  [336/787] 一白不见 X 不成句，无法溯源，非通行文言原文
+  [usage] [351/787] main attempt=0 effort=medium prompt=1305 completion=461 reasoning=400 cost_cny=0.001294 4752ms
+  [351/787] 多于在臾之粟粒 X 出自《阿房宫赋》，OCR误‘庾’为‘臾’
+  [usage] [358/787] main attempt=0 effort=medium prompt=1303 completion=513 reasoning=471 cost_cny=0.001403 5434ms
+  [358/787] 舞榭歌台 OK 出自辛弃疾《永遇乐》，片段比对正确
+  [usage] [354/787] main attempt=0 effort=medium prompt=1306 completion=907 reasoning=849 cost_cny=0.002231 6668ms
+  [354/787] 至丹以荆为卿计 X 出自苏洵《六国论》，OCR漏‘卿’字
+  [usage] [369/787] main attempt=0 effort=medium prompt=1305 completion=312 reasoning=266 cost_cny=0.000981 2570ms
+  [369/787] 傲物则骨肉为行路 OK 出自《谏太宗十思疏》，整句比对一致
+  [usage] [349/787] main attempt=0 effort=medium prompt=1304 completion=796 reasoning=739 cost_cny=0.001998 7515ms
+  [349/787] 多于巿人之言语 X 出自杜牧《阿房宫赋》，OCR误‘市’为‘巿’
+  [usage] [321/787] main attempt=0 effort=medium prompt=1302 completion=1276 reasoning=1222 cost_cny=0.003005 15274ms
+  [321/787] 悠悠哉哉 X 《诗经》通行本为优哉游哉，OCR误作悠悠
+  [usage] [367/787] main attempt=0 effort=medium prompt=1302 completion=312 reasoning=272 cost_cny=0.000981 3263ms
+  [367/787] 不而言化 X 不成句，无法溯源，非有效文言内容
+  [usage] [359/787] main attempt=0 effort=medium prompt=1302 completion=553 reasoning=513 cost_cny=0.001487 6427ms
+  [359/787] 风流总被 OK 辛弃疾《永遇乐》片段比对一致
+  [usage] [352/787] main attempt=0 effort=medium prompt=1305 completion=1141 reasoning=1082 cost_cny=0.002722 7790ms
+  [352/787] 卒秦者,秦也 X 《阿房宫赋》整句，OCR误‘族’为‘卒’
+  [usage] [350/787] main attempt=0 effort=medium prompt=1303 completion=994 reasoning=939 cost_cny=0.002413 8838ms
+  [350/787] 头钉磷磷 X 《阿房宫赋》片段，OCR次序错，应为钉头磷磷
+  [usage] [366/787] main attempt=0 effort=medium prompt=1303 completion=628 reasoning=588 cost_cny=0.001645 5020ms
+  [366/787] 鸣垂琴拱 X 无法溯源，不成句，非有效文言内容
+  [usage] [370/787] main attempt=0 effort=medium prompt=1306 completion=759 reasoning=696 cost_cny=0.001920 5114ms
+  [370/787] 斯亦伐根以求米茂 X 出自《谏太宗十思疏》，OCR‘米’误为‘木’
+  [usage] [342/787] main attempt=0 effort=medium prompt=1303 completion=1165 reasoning=1121 cost_cny=0.002772 13176ms
+  [342/787] 琴鸣垂拱 X 未找到对应通行原文，疑OCR误识
+  [usage] [363/787] main attempt=0 effort=medium prompt=1304 completion=846 reasoning=799 cost_cny=0.002103 7187ms
+  [363/787] 必积其德义 OK 出自《谏太宗十思疏》，整句比对一致
+  [usage] [368/787] main attempt=0 effort=medium prompt=1306 completion=730 reasoning=662 cost_cny=0.001860 6177ms
+  [368/787] 竭诚则胡越为乙体 X 出自《谏太宗十思疏》，OCR误‘吴’为‘胡’、‘一’为‘乙’
+  [usage] [356/787] main attempt=0 effort=medium prompt=1303 completion=950 reasoning=893 cost_cny=0.002321 10017ms
+  [356/787] 奉止弥繁 X 《六国论》片段，OCR‘止’误，应为‘之’
+  [usage] [380/787] main attempt=0 effort=medium prompt=1308 completion=284 reasoning=237 cost_cny=0.000923 2317ms
+  [380/787] 虑壅蔽则思虚心以纳下 OK 出自《谏太宗十思疏》，整句比对无误
+  [usage] [378/787] main attempt=0 effort=medium prompt=1308 completion=300 reasoning=254 cost_cny=0.000957 3556ms
+  [378/787] 念高危则思谦冲而自牧 OK 出自《谏太宗十思疏》，整句比对一致
+  [usage] [360/787] main attempt=0 effort=medium prompt=1304 completion=926 reasoning=868 cost_cny=0.002271 10481ms
+  [360/787] 会当凌顶绝 X 出自杜甫《望岳》，OCR字序误，应为‘会当凌绝顶’
+  [usage] [374/787] main attempt=0 effort=medium prompt=1305 completion=551 reasoning=505 cost_cny=0.001483 4780ms
+  [374/787] 可以尽豫游之乐 OK 出自《谏太宗十思疏》，整句比对一致
+  [usage] [371/787] main attempt=0 effort=medium prompt=1307 completion=825 reasoning=761 cost_cny=0.002059 8268ms
+  [371/787] 塞源而欲留常者也 X 出自《谏太宗十思疏》，OCR误‘流长’为‘留常’
+  [usage] [379/787] main attempt=0 effort=medium prompt=1308 completion=566 reasoning=501 cost_cny=0.001516 5437ms
+  [379/787] 乐盘游则思三驱以为渡 X 出自《谏太宗十思疏》，OCR误‘度’为‘渡’
+  [usage] [362/787] main attempt=0 effort=medium prompt=1304 completion=1493 reasoning=1433 cost_cny=0.003461 12221ms
+  [362/787] 思国乏安者 X 出自《谏太宗十思疏》，OCR‘之’误为‘乏’
+  [usage] [382/787] main attempt=0 effort=medium prompt=1303 completion=368 reasoning=322 cost_cny=0.001099 4072ms
+  [382/787] 虽董之以严刑 OK 出自《谏太宗十思疏》，片段比对一致
+  [usage] [383/787] main attempt=0 effort=medium prompt=1303 completion=416 reasoning=369 cost_cny=0.001199 4129ms
+  [383/787] 振之以威怒 OK 出自《谏太宗十思疏》，整句比对一致
+  [usage] [376/787] main attempt=0 effort=medium prompt=1306 completion=847 reasoning=784 cost_cny=0.002105 7762ms
+  [376/787] 钟苟免而不怀仁 X 出自《谏太宗十思疏》，OCR误‘终’为‘钟’
+  [usage] [365/787] main attempt=0 effort=medium prompt=1303 completion=1130 reasoning=1085 cost_cny=0.002699 11721ms
+  [365/787] 情不胜其欲 OK 出自《近思录》，整句比对一致
+  [usage] [381/787] main attempt=0 effort=medium prompt=1309 completion=696 reasoning=636 cost_cny=0.001789 6292ms
+  [381/787] 想谗邪则思正身黜以恶 X 出自《谏太宗十思疏》，OCR字序错误
+  [usage] [387/787] main attempt=0 effort=medium prompt=1304 completion=424 reasoning=370 cost_cny=0.001216 4704ms
+  [387/787] 万李赴戎机 X 出自《木兰诗》，OCR误‘里’为‘李’
+  [usage] [385/787] main attempt=0 effort=medium prompt=1310 completion=505 reasoning=439 cost_cny=0.001388 5402ms
+  [385/787] 罚所及则思夭因怒而滥刑 X 出自《谏太宗十思疏》，OCR误‘无’为‘夭’
+  [usage] [345/787] main attempt=0 effort=medium prompt=1303 completion=1774 reasoning=1721 cost_cny=0.004051 18585ms
+  [345/787] 奢戒以俭 X 出自《谏太宗十思疏》，OCR语序错误
+  [usage] [384/787] main attempt=0 effort=medium prompt=1310 completion=641 reasoning=574 cost_cny=0.001674 5938ms
+  [384/787] 思所加则思无因喜以谬赏 X 出自《谏太宗十思疏》，OCR‘恩’误为‘思’
+  [usage] [386/787] main attempt=0 effort=medium prompt=1303 completion=583 reasoning=530 cost_cny=0.001550 5909ms
+  [386/787] 维闻女叹息 X 《木兰诗》片段，OCR‘维’应为‘唯’
+  [usage] [389/787] main attempt=0 effort=medium prompt=1303 completion=608 reasoning=556 cost_cny=0.001603 5944ms
+  [389/787] 壮土十年归 X 《木兰诗》，OCR误‘士’为‘土’
+  [usage] [357/787] main attempt=0 effort=medium prompt=1303 completion=1579 reasoning=1520 cost_cny=0.003642 16858ms
+  [357/787] 侵乏愈急 X OCR误识‘伐’为‘乏’，应为‘侵伐愈急’
+  [usage] [395/787] main attempt=0 effort=medium prompt=1303 completion=309 reasoning=262 cost_cny=0.000975 3816ms
+  [395/787] 与君离别意 OK 出自王勃《送杜少府之任蜀州》，片段比对一致
+  [usage] [390/787] main attempt=0 effort=medium prompt=1303 completion=555 reasoning=516 cost_cny=0.001491 6817ms
+  [390/787] 策勋十二转 OK 出自《木兰诗》，片段比对一致
+  [usage] [393/787] main attempt=0 effort=medium prompt=1304 completion=430 reasoning=385 cost_cny=0.001229 5332ms
+  [393/787] 城阙辅三秦 OK 王勃《送杜少府之任蜀州》整句正确
+  [usage] [403/787] main attempt=0 effort=medium prompt=1304 completion=424 reasoning=362 cost_cny=0.001216 2732ms
+  [403/787] 诚阙辅三秦 X 出自王勃《送杜少府之任蜀州》，OCR误‘城’为‘诚’
+  [usage] [397/787] main attempt=0 effort=medium prompt=1303 completion=461 reasoning=401 cost_cny=0.001294 4022ms
+  [397/787] 海内存知巴 X 出自王勃《送杜少府之任蜀州》，OCR误‘己’为‘巴’
+  [usage] [372/787] main attempt=0 effort=medium prompt=1305 completion=1496 reasoning=1439 cost_cny=0.003468 12958ms
+  [372/787] 将崇极太之峻 X 王延寿《鲁灵光殿赋》，OCR误‘天’为‘太’
+  [usage] [373/787] main attempt=0 effort=medium prompt=1304 completion=1554 reasoning=1500 cost_cny=0.003589 13128ms
+  [373/787] 永保无疆止休 X 疑OCR多识‘止休’，原句疑为《诗经》句
+  [usage] [375/787] main attempt=0 effort=medium prompt=1305 completion=1680 reasoning=1619 cost_cny=0.003854 13096ms
+  [375/787] 可以养松乔止寿 X OCR‘止’误，出自《谏太宗十思疏》整句比对
+  [usage] [392/787] main attempt=0 effort=medium prompt=1304 completion=686 reasoning=632 cost_cny=0.001767 7251ms
+  [392/787] 对镜帖华黄 X 《木兰诗》片段，OCR‘华’应为‘花’
+  [usage] [364/787] main attempt=0 effort=medium prompt=1304 completion=1564 reasoning=1505 cost_cny=0.003610 17439ms
+  [364/787] 德不处其厚 X 出自《老子》，OCR误识，原句为‘大丈夫处其厚’
+  [usage] [396/787] main attempt=0 effort=medium prompt=1304 completion=558 reasoning=502 cost_cny=0.001498 6028ms
+  [396/787] 同是宦游八 X 王勃《送杜少府》，OCR“八”误，应为“人”
+  [usage] [355/787] main attempt=0 effort=medium prompt=1303 completion=1852 reasoning=1808 cost_cny=0.004215 20605ms
+  [355/787] 速始祸焉 X 无对应通行原文，疑为OCR错误
+  [usage] [394/787] main attempt=0 effort=medium prompt=1304 completion=789 reasoning=730 cost_cny=0.001983 8171ms
+  [394/787] 风望烟五津 X 王勃《送杜少府》，OCR错‘风烟’为‘风望烟’
+  [usage] [388/787] main attempt=0 effort=medium prompt=1304 completion=1102 reasoning=1048 cost_cny=0.002640 11191ms
+  [388/787] 寒照光铁衣 X 出自《木兰诗》，OCR语序错，应为寒光照铁衣
+  [usage] [405/787] main attempt=0 effort=medium prompt=1303 completion=391 reasoning=331 cost_cny=0.001147 4924ms
+  [405/787] 海内存知已 X 出自王勃《送杜少府之任蜀州》，OCR误‘己’为‘已’
+  [usage] [398/787] main attempt=0 effort=medium prompt=1304 completion=671 reasoning=610 cost_cny=0.001735 7479ms
+  [398/787] 天厓若比邻 X 出自王勃《送杜少府之任蜀州》，OCR误‘涯’为‘厓’
+  [usage] [401/787] main attempt=0 effort=medium prompt=1303 completion=622 reasoning=582 cost_cny=0.001632 7165ms
+  [401/787] 亥内存知巴 X 不成句，无法溯源，非有效文言内容
+  [usage] [400/787] main attempt=0 effort=medium prompt=1304 completion=800 reasoning=738 cost_cny=0.002006 7478ms
+  [400/787] 几女共沾巾 X 出自王勃《送杜少府之任蜀州》，OCR误‘儿女’为‘几女’
+  [usage] [391/787] main attempt=0 effort=medium prompt=1304 completion=1110 reasoning=1069 cost_cny=0.002657 10423ms
+  [391/787] 送几还故香 X 无法溯源，语义不通，疑OCR识别错误
+  [usage] [413/787] main attempt=0 effort=medium prompt=1303 completion=388 reasoning=344 cost_cny=0.001141 3492ms
+  [413/787] 气蒸云梦泽 OK 出自《望洞庭湖赠张丞相》，整句比对正确
+  [usage] [377/787] main attempt=0 effort=medium prompt=1305 completion=1778 reasoning=1721 cost_cny=0.004060 16626ms
+  [377/787] 貌而恭不心服 X OCR字序错误，应为“貌恭而不心服”
+  [usage] [404/787] main attempt=0 effort=medium prompt=1304 completion=556 reasoning=499 cost_cny=0.001494 6499ms
+  [404/787] 风烟五望津 X 出自王勃《送杜少府之任蜀州》，OCR字序错
+  [usage] [402/787] main attempt=0 effort=medium prompt=1302 completion=658 reasoning=599 cost_cny=0.001707 8244ms
+  [402/787] 无涯若比邻 X 出自王勃《送杜少府之任蜀州》，OCR误‘天’为‘无’
+  [usage] [408/787] main attempt=0 effort=medium prompt=1303 completion=414 reasoning=367 cost_cny=0.001195 5839ms
+  [408/787] 同是宦游人 OK 出自王勃《送杜少府之任蜀州》，片段比对正确
+  [usage] [399/787] main attempt=0 effort=medium prompt=1303 completion=997 reasoning=936 cost_cny=0.002419 9772ms
+  [399/787] 无为再歧路 X 出自王勃《送杜少府之任蜀州》，OCR误‘在’为‘再’
+  [usage] [406/787] main attempt=0 effort=medium prompt=1303 completion=851 reasoning=790 cost_cny=0.002113 7855ms
+  [406/787] 太崖若比邻 X 出自王勃《送杜少府之任蜀州》，OCR‘太崖’误为‘天涯’
+  [usage] [411/787] main attempt=0 effort=medium prompt=1303 completion=509 reasoning=471 cost_cny=0.001395 6274ms
+  [411/787] 八越蝴水平 X 内容不成句乱码，无法溯源
+  [usage] [420/787] main attempt=0 effort=medium prompt=1303 completion=285 reasoning=228 cost_cny=0.000924 3214ms
+  [420/787] 波撼岳阳诚 X 孟浩然《望洞庭湖赠张丞相》，OCR误‘城’为‘诚’
+  [usage] [410/787] main attempt=0 effort=medium prompt=1304 completion=574 reasoning=512 cost_cny=0.001531 6630ms
+  [410/787] 九女共沾巾 X 出自王勃《送杜少府之任蜀州》，OCR误‘儿女’为‘九女’
+  [usage] [415/787] main attempt=0 effort=medium prompt=1304 completion=659 reasoning=601 cost_cny=0.001710 5537ms
+  [415/787] 欲济太舟楫 X 孟浩然《望洞庭湖赠张丞相》，OCR误‘无’为‘太’
+  [usage] [416/787] main attempt=0 effort=medium prompt=1304 completion=730 reasoning=671 cost_cny=0.001859 6239ms
+  [416/787] 居端耻圣明 X OCR误将《望洞庭湖赠张丞相》“端居”作“居端”
+  [usage] [414/787] main attempt=0 effort=medium prompt=1303 completion=693 reasoning=636 cost_cny=0.001781 6936ms
+  [414/787] 波撼岳阳成 X 孟浩然《望洞庭湖赠张丞相》，OCR误‘城’为‘成’
+  [usage] [419/787] main attempt=0 effort=medium prompt=1304 completion=502 reasoning=445 cost_cny=0.001380 5523ms
+  [419/787] 气蒸运梦泽 X 孟浩然《望洞庭湖赠张丞相》，OCR误‘云’为‘运’
+  [usage] [412/787] main attempt=0 effort=medium prompt=1304 completion=950 reasoning=892 cost_cny=0.002321 8013ms
+  [412/787] 涵虚混太青 X 出自孟浩然《望洞庭湖赠张丞相》，OCR‘青’误作‘清’
+  [usage] [425/787] main attempt=0 effort=medium prompt=1303 completion=515 reasoning=459 cost_cny=0.001407 4372ms
+  [425/787] 入月湖水平 X 孟浩然《望洞庭湖赠张丞相》，OCR误‘八’为‘入’
+  [usage] [426/787] main attempt=0 effort=medium prompt=1304 completion=551 reasoning=493 cost_cny=0.001483 4229ms
+  [426/787] 涵虚混太晴 X 孟浩然《望洞庭湖赠张丞相》，OCR误‘太清’为‘太晴’
+  [usage] [424/787] main attempt=0 effort=medium prompt=1304 completion=685 reasoning=628 cost_cny=0.001765 5121ms
+  [424/787] 徒有羡鱼清 X 孟浩然《望洞庭湖赠张丞相》，OCR‘清’应为‘情’
+  [usage] [422/787] main attempt=0 effort=medium prompt=1304 completion=862 reasoning=822 cost_cny=0.002136 5843ms
+  [422/787] 居端耻圣明 X 不成句，无法溯源，非有效文言文本
+  [usage] [430/787] main attempt=0 effort=medium prompt=1303 completion=297 reasoning=253 cost_cny=0.000949 3715ms
+  [430/787] 何日遣冯唐 OK 苏轼《江城子·密州出猎》整句比对正确
+  [usage] [434/787] main attempt=0 effort=medium prompt=1303 completion=287 reasoning=245 cost_cny=0.000928 3629ms
+  [434/787] 赢得生前身后名 OK 出自辛弃疾《破阵子》，整句比对无误
+  [usage] [417/787] main attempt=0 effort=medium prompt=1304 completion=618 reasoning=560 cost_cny=0.001624 8751ms
+  [417/787] 坐观钓垂者 X 孟浩然《望洞庭湖赠张丞相》，OCR误‘垂钓’为‘钓垂’
+  [usage] [421/787] main attempt=0 effort=medium prompt=1304 completion=622 reasoning=564 cost_cny=0.001632 7171ms
+  [421/787] 欲济大舟楫 X 孟浩然《望洞庭湖赠张丞相》，OCR误‘无’为‘大’
+  [usage] [418/787] main attempt=0 effort=medium prompt=1304 completion=607 reasoning=568 cost_cny=0.001601 8101ms
+  [418/787] 徒有羡鱼情 OK 出自孟浩然《望洞庭湖赠张丞相》
+  [usage] [423/787] main attempt=0 effort=medium prompt=1304 completion=907 reasoning=855 cost_cny=0.002231 6904ms
+  [423/787] 坐观垂者钓 X 孟浩然《望洞庭湖赠张丞相》，OCR字序错误
+  [usage] [429/787] main attempt=0 effort=medium prompt=1302 completion=361 reasoning=316 cost_cny=0.001084 5588ms
+  [429/787] 持节云中 OK 苏轼《江城子·密州出猎》，片段比对正确
+  [usage] [409/787] main attempt=0 effort=medium prompt=1304 completion=1459 reasoning=1405 cost_cny=0.003390 11770ms
+  [409/787] 夫为再歧路 X 出自王勃《送杜少府之任蜀州》，OCR识别错误
+  [usage] [435/787] main attempt=0 effort=medium prompt=1304 completion=420 reasoning=365 cost_cny=0.001208 4874ms
+  [435/787] 八百里分麾下灸 X 出自《破阵子》，OCR误‘炙’为‘灸’
+  [usage] [428/787] main attempt=0 effort=medium prompt=1304 completion=672 reasoning=619 cost_cny=0.001737 7376ms
+  [428/787] 荷日遣冯唐 X 出自苏轼《江城子》，OCR‘荷’应为‘何’
+  [usage] [443/787] main attempt=0 effort=medium prompt=1303 completion=322 reasoning=281 cost_cny=0.001002 3227ms
+  [443/787] 二者不可得兼 OK 出自《孟子》，整句比对一致
+  [usage] [433/787] main attempt=0 effort=medium prompt=1305 completion=479 reasoning=422 cost_cny=0.001332 6888ms
+  [433/787] 了却君王大下事 X 辛弃疾《破阵子》，OCR‘大下’误，应为‘天下’
+  [usage] [432/787] main attempt=0 effort=medium prompt=1305 completion=524 reasoning=473 cost_cny=0.001427 7218ms
+  [432/787] 弓如霹弦雳惊 X 出自苏轼《江城子》，OCR错序错字
+  [usage] [431/787] main attempt=0 effort=medium prompt=1304 completion=468 reasoning=413 cost_cny=0.001309 7412ms
+  [431/787] 马作得卢飞快 X 辛弃疾《破阵子》，OCR误‘的’为‘得’
+  [usage] [440/787] main attempt=0 effort=medium prompt=1305 completion=454 reasoning=411 cost_cny=0.001280 5268ms
+  [440/787] 留取丹心照汗青 OK 出自文天祥《过零丁洋》，整句比对正确
+  [usage] [441/787] main attempt=0 effort=medium prompt=1304 completion=487 reasoning=429 cost_cny=0.001349 6204ms
+  [441/787] 贰者不可得兼 X 《孟子·告子上》，OCR误‘二’为‘贰’
+  [usage] [439/787] main attempt=0 effort=medium prompt=1305 completion=523 reasoning=465 cost_cny=0.001425 7168ms
+  [439/787] 人生目古谁无死 X 出自文天祥《过零丁洋》，OCR误‘自’为‘目’
+  [usage] [444/787] main attempt=0 effort=medium prompt=1306 completion=797 reasoning=740 cost_cny=0.002000 6107ms
+  [444/787] 舍生而取者义也 X 出自《孟子·告子上》，OCR字序颠倒
+  [usage] [436/787] main attempt=0 effort=medium prompt=1305 completion=662 reasoning=605 cost_cny=0.001716 8445ms
+  [436/787] 五什弦翻塞外声 X 出自辛弃疾《破阵子》，OCR‘五十’误为‘五什’
+  [usage] [446/787] main attempt=0 effort=medium prompt=1308 completion=530 reasoning=466 cost_cny=0.001440 5932ms
+  [446/787] 不知口体之奉不若入也 X 《送东阳马生序》：OCR误‘人’为‘入’
+  [usage] [407/787] main attempt=0 effort=medium prompt=1303 completion=1443 reasoning=1391 cost_cny=0.003356 17491ms
+  [407/787] 与君别离意 X 出自王勃《送杜少府之任蜀州》，比对片段
+  [usage] [447/787] main attempt=0 effort=medium prompt=1304 completion=525 reasoning=469 cost_cny=0.001429 6093ms
+  [447/787] 以中有足者乐 X 出自《送东阳马生序》，OCR字序错位
+  [usage] [456/787] main attempt=0 effort=medium prompt=1305 completion=408 reasoning=350 cost_cny=0.001183 3880ms
+  [456/787] 不求闻达于诸候 X 《出师表》片段，OCR误‘侯’为‘候’
+  [usage] [452/787] main attempt=0 effort=medium prompt=1304 completion=348 reasoning=287 cost_cny=0.001057 5680ms
+  [452/787] 登轼而望止 X 出自《左传·曹刿论战》，OCR误‘之’为‘止’
+  [usage] [455/787] main attempt=0 effort=medium prompt=1304 completion=414 reasoning=356 cost_cny=0.001195 5055ms
+  [455/787] 苟全性命十乱世 X 出自《出师表》，OCR误‘于’为‘十’
+  [usage] [457/787] main attempt=0 effort=medium prompt=1303 completion=692 reasoning=635 cost_cny=0.001779 5508ms
+  [457/787] 陟罚否臧 X 出自《出师表》，OCR语序颠倒，应为陟罚臧否
+  [usage] [448/787] main attempt=0 effort=medium prompt=1308 completion=559 reasoning=495 cost_cny=0.001501 8815ms
+  [448/787] 不知口体之奉不若八也 X 《送东阳马生序》：OCR误‘人’为‘八’
+  [usage] [460/787] main attempt=0 effort=medium prompt=1306 completion=314 reasoning=253 cost_cny=0.000986 3762ms
+  [460/787] 此夜曲中闻拆柳 X 李白《春夜洛城闻笛》，OCR误‘折’为‘拆’
+  [usage] [463/787] main attempt=0 effort=medium prompt=1305 completion=497 reasoning=439 cost_cny=0.001370 3368ms
+  [463/787] 流取丹心照汗青 X 文天祥《过零丁洋》，OCR误‘留’为‘流’
+  [usage] [427/787] main attempt=0 effort=medium prompt=1303 completion=1130 reasoning=1080 cost_cny=0.002699 15886ms
+  [427/787] 恃节运中 X OCR错字，出自苏轼《江城子》，比对片段
+  [473/787] 王戌 NA [纯OCR·过短·不质检]
+  [474/787] 即望 NA [纯OCR·过短·不质检]
+  [usage] [466/787] main attempt=0 effort=medium prompt=1304 completion=287 reasoning=244 cost_cny=0.000929 3486ms
+  [466/787] 身世浮沉雨打萍 OK 出自文天祥《过零丁洋》，整句比对正确
+  [usage] [461/787] main attempt=0 effort=medium prompt=1305 completion=344 reasoning=286 cost_cny=0.001049 5101ms
+  [461/787] 凭君传宇报平安 X 出自岑参《逢入京使》，OCR‘宇’误作‘语’
+  [usage] [348/787] main attempt=0 effort=medium prompt=1306 completion=3918 reasoning=3855 cost_cny=0.008554 41871ms
+  [348/787] 多十机上之工女 X OCR误识‘士’为‘十’，‘女’为‘机’
+  [usage] [467/787] main attempt=0 effort=medium prompt=1305 completion=307 reasoning=262 cost_cny=0.000971 4131ms
+  [467/787] 泉香而酒洌 OK 出自《醉翁亭记》，整句比对一致
+  [usage] [437/787] main attempt=0 effort=medium prompt=1305 completion=819 reasoning=761 cost_cny=0.002046 13466ms
+  [437/787] 删河破碎风飘絮 X 出自文天祥《过零丁洋》，OCR误‘山’为‘删’
+  [usage] [438/787] main attempt=0 effort=medium prompt=1304 completion=1176 reasoning=1118 cost_cny=0.002796 13477ms
+  [438/787] 身世沉浮雨打萍 X 出自文天祥《过零丁洋》，OCR"沉浮"误为"浮沉"
+  [usage] [449/787] main attempt=0 effort=medium prompt=1302 completion=801 reasoning=749 cost_cny=0.002008 11283ms
+  [449/787] 肉食鄙者 X 出自《左传·曹刿论战》，OCR用字错误
+  [usage] [453/787] main attempt=0 effort=medium prompt=1306 completion=567 reasoning=503 cost_cny=0.001517 9668ms
+  [453/787] 受任干败军乏际 X 出自《出师表》，OCR误‘于’‘之’为‘干’‘乏’
+  [usage] [462/787] main attempt=0 effort=medium prompt=1305 completion=510 reasoning=451 cost_cny=0.001397 5803ms
+  [462/787] 杨华榆荚无才思 X 韩愈《晚春》整句，OCR误‘花’为‘华’
+  [usage] [468/787] main attempt=0 effort=medium prompt=1304 completion=439 reasoning=397 cost_cny=0.001248 4352ms
+  [468/787] 马作的卢飞快 OK 出自辛弃疾《破阵子》，整句比对无误
+  [usage] [458/787] main attempt=0 effort=medium prompt=1301 completion=443 reasoning=401 cost_cny=0.001256 8679ms
+  [458/787] 不宜异同 OK 出自《出师表》，片段比对一致
+  [usage] [459/787] main attempt=0 effort=medium prompt=1303 completion=412 reasoning=370 cost_cny=0.001191 8618ms
+  [459/787] 明月来相照 OK 出自王维《竹里馆》，整句比对一致
+  [usage] [464/787] main attempt=0 effort=medium prompt=1306 completion=826 reasoning=761 cost_cny=0.002061 7026ms
+  [464/787] 舍生而义取者也 X 出自《孟子》，OCR字序误，正确为‘舍生而取义者也’
+  [usage] [442/787] main attempt=0 effort=medium prompt=1306 completion=1268 reasoning=1211 cost_cny=0.002989 14566ms
+  [442/787] 舍生而取者义也 X 出自《孟子·告子上》，OCR语序颠倒
+  [usage] [445/787] main attempt=0 effort=medium prompt=1305 completion=1317 reasoning=1263 cost_cny=0.003092 14203ms
+  [445/787] 以中足有乐者 X 疑OCR误，应为“以中自有乐者”
+  [usage] [451/787] main attempt=0 effort=medium prompt=1303 completion=897 reasoning=843 cost_cny=0.002209 13332ms
+  [451/787] 下其视辙 X 出自《左传·曹刿论战》，OCR字序错误
+  [usage] [479/787] main attempt=0 effort=medium prompt=1304 completion=520 reasoning=462 cost_cny=0.001418 4028ms
+  [479/787] 徘徊于斗牛止间 X 出自《赤壁赋》，OCR‘止’误，应为‘之’
+  [usage] [465/787] main attempt=0 effort=medium prompt=1305 completion=613 reasoning=555 cost_cny=0.001614 8838ms
+  [465/787] 恐惶滩头说惶恐 X 文天祥《过零丁洋》，OCR误‘惶恐’为‘恐惶’
+  [usage] [472/787] main attempt=0 effort=medium prompt=1304 completion=944 reasoning=882 cost_cny=0.002308 6845ms
+  [472/787] 向为身死而不受 X 出自《孟子·告子上》，OCR“向”误，应为“乡”
+  [usage] [484/787] main attempt=0 effort=medium prompt=1305 completion=370 reasoning=329 cost_cny=0.001103 4795ms
+  [484/787] 飘飘乎如遗世独立 OK 出自苏轼《赤壁赋》，片段比对一致
+  [usage] [475/787] main attempt=0 effort=medium prompt=1303 completion=498 reasoning=443 cost_cny=0.001372 6467ms
+  [475/787] 举酒属课 X 出自苏轼《赤壁赋》，OCR误‘客’为‘课’
+  [496/787] 千 NA [纯OCR·过短·不质检]
+  [usage] [471/787] main attempt=0 effort=medium prompt=1305 completion=670 reasoning=608 cost_cny=0.001733 7679ms
+  [471/787] 是亦不可以己乎 X 出自《孟子·告子上》，OCR误‘已’为‘己’
+  [usage] [488/787] main attempt=0 effort=medium prompt=1306 completion=369 reasoning=314 cost_cny=0.001101 3888ms
+  [488/787] 击空明兮溯刘光 X 苏轼《赤壁赋》，OCR误‘流’为‘刘’
+  [usage] [486/787] main attempt=0 effort=medium prompt=1304 completion=639 reasoning=581 cost_cny=0.001668 4948ms
+  [486/787] 扣舷而歌乏 X 出自《赤壁赋》，OCR误‘之’为‘乏’
+  [500/787] 日 NA [纯OCR·过短·不质检]
+  [usage] [470/787] main attempt=0 effort=medium prompt=1302 completion=576 reasoning=536 cost_cny=0.001535 8167ms
+  [470/787] 又荷妨 X 不成句，无法溯源，非有效文言内容
+  [usage] [485/787] main attempt=0 effort=medium prompt=1303 completion=460 reasoning=409 cost_cny=0.001292 5410ms
+  [485/787] 羽化而仙登 X 出自《赤壁赋》，OCR字序有误
+  [usage] [480/787] main attempt=0 effort=medium prompt=1304 completion=599 reasoning=543 cost_cny=0.001584 6599ms
+  [480/787] 纵乙苇之所如 X 出自苏轼《赤壁赋》，OCR‘乙’误应为‘一’
+  [usage] [487/787] main attempt=0 effort=medium prompt=1304 completion=478 reasoning=437 cost_cny=0.001330 5029ms
+  [487/787] 桂棹兮兰桨 OK 出自苏轼《赤壁赋》，整句比对一致
+  [usage] [450/787] main attempt=0 effort=medium prompt=1302 completion=1544 reasoning=1502 cost_cny=0.003568 17900ms
+  [450/787] 本能远谋 X 无法溯源，疑非通行原文片段
+  [usage] [454/787] main attempt=0 effort=medium prompt=1303 completion=1270 reasoning=1214 cost_cny=0.002993 16274ms
+  [454/787] 奉命十危难之间 X 《出师表》片段，OCR"十"应为"于"
+  [usage] [489/787] main attempt=0 effort=medium prompt=1305 completion=462 reasoning=405 cost_cny=0.001296 5312ms
+  [489/787] 客有吹洞潇者 X 出自苏轼《赤壁赋》，OCR‘潇’误为‘箫’
+  [usage] [483/787] main attempt=0 effort=medium prompt=1303 completion=584 reasoning=543 cost_cny=0.001552 7467ms
+  [483/787] 而不知其所止 OK 出自苏轼《赤壁赋》，片段比对一致
+  [usage] [491/787] main attempt=0 effort=medium prompt=1303 completion=524 reasoning=470 cost_cny=0.001426 5006ms
+  [491/787] 如怨如暮 X 出自苏轼《赤壁赋》，OCR‘暮’应为‘慕’
+  [usage] [494/787] main attempt=0 effort=medium prompt=1302 completion=605 reasoning=561 cost_cny=0.001596 4464ms
+  [494/787] 不绝如缕 OK 出自苏轼《赤壁赋》，片段比对一致
+  [usage] [478/787] main attempt=0 effort=medium prompt=1304 completion=843 reasoning=788 cost_cny=0.002096 9858ms
+  [478/787] 月出于冬山之上 X 出自苏轼《赤壁赋》，OCR误‘东’为‘冬’
+  [usage] [499/787] main attempt=0 effort=medium prompt=1307 completion=557 reasoning=491 cost_cny=0.001496 3781ms
+  [499/787] 此非曹孟德乏诗乎 X 出自《赤壁赋》，OCR脱‘之’、误‘之’为‘乏’
+  [usage] [477/787] main attempt=0 effort=medium prompt=1303 completion=719 reasoning=666 cost_cny=0.001836 10382ms
+  [477/787] 歌窈窕乏章 X 出自《赤壁赋》，OCR误‘之’为‘乏’
+  [usage] [497/787] main attempt=0 effort=medium prompt=1302 completion=570 reasoning=516 cost_cny=0.001522 5850ms
+  [497/787] 越明星稀 X 出自曹操《短歌行》，OCR误‘月’为‘越’
+  [usage] [490/787] main attempt=0 effort=medium prompt=1304 completion=743 reasoning=687 cost_cny=0.001886 8558ms
+  [490/787] 倚歌而和止 X 出自苏轼《赤壁赋》，OCR误‘之’为‘止’
+  [usage] [503/787] main attempt=0 effort=medium prompt=1303 completion=527 reasoning=485 cost_cny=0.001432 5163ms
+  [503/787] 方其破荆州 OK 出自《赤壁赋》，片段比对一致
+  [usage] [505/787] main attempt=0 effort=medium prompt=1305 completion=469 reasoning=411 cost_cny=0.001311 4971ms
+  [505/787] 舳舻千李 X 出自《赤壁赋》，OCR‘李’误，应为‘里’
+  [usage] [481/787] main attempt=0 effort=medium prompt=1303 completion=1435 reasoning=1380 cost_cny=0.003339 12053ms
+  [481/787] 凌万顷止茫然 X 出自苏轼《赤壁赋》，OCR误‘之’为‘止’
+  [usage] [495/787] main attempt=0 effort=medium prompt=1305 completion=392 reasoning=335 cost_cny=0.001149 7260ms
+  [495/787] 舞幽壑乏潜蛟 X 出自《赤壁赋》，OCR‘乏’误，应为‘之’
+  [usage] [511/787] main attempt=0 effort=medium prompt=1306 completion=269 reasoning=224 cost_cny=0.000891 3159ms
+  [511/787] 择其善者而从之 OK 出自《论语·述而》，整句比对正确
+  [usage] [498/787] main attempt=0 effort=medium prompt=1302 completion=709 reasoning=655 cost_cny=0.001814 6984ms
+  [498/787] 乌雀南飞 X 出自曹操《短歌行》，OCR误‘鹊’为‘雀’
+  [usage] [476/787] main attempt=0 effort=medium prompt=1304 completion=1207 reasoning=1150 cost_cny=0.002861 13502ms
+  [476/787] 诵明越之诗 X 出自苏轼《赤壁赋》，OCR误‘月’为‘越’
+  [usage] [504/787] main attempt=0 effort=medium prompt=1302 completion=706 reasoning=666 cost_cny=0.001808 6175ms
+  [504/787] 下姜陵 X 不成句，无法溯源，非有效文言文本
+  [usage] [501/787] main attempt=0 effort=medium prompt=1303 completion=591 reasoning=535 cost_cny=0.001567 6802ms
+  [501/787] 郁乎沧苍 X 出自《赤壁赋》，OCR‘沧’为‘苍’之误
+  [usage] [509/787] main attempt=0 effort=medium prompt=1303 completion=332 reasoning=290 cost_cny=0.001023 6576ms
+  [509/787] 于我如浮云 OK 《论语·述而》片段比对正确
+  [usage] [514/787] main attempt=0 effort=medium prompt=1303 completion=451 reasoning=406 cost_cny=0.001273 4946ms
+  [514/787] 博学而笃志 OK 出自《论语·子张》，整句比对正确
+  [usage] [506/787] main attempt=0 effort=medium prompt=1303 completion=626 reasoning=586 cost_cny=0.001640 7825ms
+  [506/787] 横槊赋诗 OK 苏轼《赤壁赋》，片段比对一致
+  [usage] [502/787] main attempt=0 effort=medium prompt=1310 completion=1108 reasoning=1047 cost_cny=0.002654 9347ms
+  [502/787] 此非孟德止困于周郎者乎 X 出自《赤壁赋》，OCR误‘之’为‘止’
+  [usage] [515/787] main attempt=0 effort=medium prompt=1303 completion=558 reasoning=502 cost_cny=0.001498 4249ms
+  [515/787] 仁再其中矣 X 出自《论语》，OCR‘再’误，应为‘在’
+  [usage] [507/787] main attempt=0 effort=medium prompt=1306 completion=446 reasoning=402 cost_cny=0.001263 8060ms
+  [507/787] 知之者不如好之者 OK 出自《论语·雍也》，片段比对正确
+  [usage] [469/787] main attempt=0 effort=medium prompt=1302 completion=1148 reasoning=1110 cost_cny=0.002736 18924ms
+  [469/787] 鬓霜微 OK 陆游《春晚书怀》对应片段
+  [usage] [508/787] main attempt=0 effort=medium prompt=1304 completion=648 reasoning=591 cost_cny=0.001687 9065ms
+  [508/787] 曲肱而枕止 X 《论语》整句比对，OCR‘止’应为‘之’
+  [usage] [519/787] main attempt=0 effort=medium prompt=1305 completion=303 reasoning=258 cost_cny=0.000963 4874ms
+  [519/787] 淫慢则不能励精 OK 出自诸葛亮《诫子书》，整句比对一致
+  [usage] [512/787] main attempt=0 effort=medium prompt=1302 completion=933 reasoning=875 cost_cny=0.002285 7730ms
+  [512/787] 逝者如斯大 X 《论语·子罕》原句为‘逝者如斯夫’，OCR错漏
+  [usage] [513/787] main attempt=0 effort=medium prompt=1305 completion=555 reasoning=497 cost_cny=0.001492 7810ms
+  [513/787] 匹天不可夺志也 X 《论语》片段，OCR误‘匹天’为‘匹夫’
+  [usage] [524/787] main attempt=0 effort=medium prompt=1303 completion=429 reasoning=385 cost_cny=0.001227 4932ms
+  [524/787] 与子偕行 OK 出自《诗经·秦风·无衣》，片段比对一致
+  [usage] [529/787] main attempt=0 effort=medium prompt=1304 completion=352 reasoning=309 cost_cny=0.001065 2914ms
+  [529/787] 酌酒以自宽 OK 出自鲍照《拟行路难》，片段比对一致
+  [usage] [517/787] main attempt=0 effort=medium prompt=1305 completion=579 reasoning=519 cost_cny=0.001542 7505ms
+  [517/787] 非宁青无以致远 X 出自诸葛亮《诫子书》，OCR误‘宁静’为‘宁青’
+  [usage] [482/787] main attempt=0 effort=medium prompt=1306 completion=1192 reasoning=1136 cost_cny=0.002830 18686ms
+  [482/787] 浩乎浩如冯虚御风 X 出自苏轼《赤壁赋》，OCR前半部分错漏
+  [usage] [522/787] main attempt=0 effort=medium prompt=1303 completion=455 reasoning=412 cost_cny=0.001281 6741ms
+  [522/787] 悲守穷庐 OK 出自《诫子书》，片段比对一致
+  [usage] [493/787] main attempt=0 effort=medium prompt=1303 completion=1382 reasoning=1328 cost_cny=0.003228 15779ms
+  [493/787] 余音袅鸟 X 出自《赤壁赋》，OCR误‘袅袅’为‘袅鸟’
+  [usage] [528/787] main attempt=0 effort=medium prompt=1303 completion=830 reasoning=772 cost_cny=0.002069 5190ms
+  [528/787] 我修戈矛 X 《诗经·秦风·无衣》，OCR字序错，应为修我戈矛
+  [usage] [510/787] main attempt=0 effort=medium prompt=1303 completion=1261 reasoning=1202 cost_cny=0.002974 12116ms
+  [510/787] 必有师我焉 X 《论语·述而》，OCR字序误，应为‘必有我师焉’
+  [usage] [520/787] main attempt=0 effort=medium prompt=1302 completion=644 reasoning=587 cost_cny=0.001678 8145ms
+  [520/787] 年与时迟 X 出自诸葛亮《诫子书》，OCR误‘驰’为‘迟’
+  [usage] [518/787] main attempt=0 effort=medium prompt=1304 completion=717 reasoning=660 cost_cny=0.001832 8746ms
+  [518/787] 非志无以诚学 X 《诫子书》：OCR‘诚’应为‘成’
+  [usage] [531/787] main attempt=0 effort=medium prompt=1304 completion=407 reasoning=351 cost_cny=0.001181 5243ms
+  [531/787] 泻水置平的 X 出自鲍照《拟行路难》，OCR误‘地’为‘的’
+  [usage] [526/787] main attempt=0 effort=medium prompt=1303 completion=669 reasoning=629 cost_cny=0.001731 6503ms
+  [526/787] 与自同泽 X 不成句，无法溯源，非有效文言文本
+  [usage] [516/787] main attempt=0 effort=medium prompt=1302 completion=1111 reasoning=1053 cost_cny=0.002659 10427ms
+  [516/787] 俭以德养 X 采用《诫子书》，OCR字序误，应为俭以养德
+  [usage] [533/787] main attempt=0 effort=medium prompt=1304 completion=516 reasoning=461 cost_cny=0.001410 6885ms
+  [533/787] 八生亦有命 X 鲍照《拟行路难》，OCR误‘人’为‘八’
+  [usage] [535/787] main attempt=0 effort=medium prompt=1303 completion=455 reasoning=410 cost_cny=0.001281 6351ms
+  [535/787] 蒹葭苍苍 OK 出自《诗经·秦风·蒹葭》，整句比对正确
+  [usage] [492/787] main attempt=0 effort=medium prompt=1303 completion=1344 reasoning=1292 cost_cny=0.003148 19963ms
+  [492/787] 如泣诉如 X 疑《赤壁赋》“如泣如诉”OCR识别错误
+  [usage] [538/787] main attempt=0 effort=medium prompt=1303 completion=482 reasoning=425 cost_cny=0.001338 5710ms
+  [538/787] 宛再水中央 X 出自《诗经·蒹葭》，OCR‘再’误为‘在’
+  [usage] [541/787] main attempt=0 effort=medium prompt=1303 completion=730 reasoning=671 cost_cny=0.001859 4709ms
+  [541/787] 倒阻且跻 X 出自《诗经·秦风·蒹葭》，OCR误‘道’为‘倒’
+  [554/787] 士 NA [纯OCR·过短·不质检]
+  [555/787] 主勃 NA [纯OCR·过短·不质检]
+  [usage] [543/787] main attempt=0 effort=medium prompt=1304 completion=436 reasoning=392 cost_cny=0.001242 4744ms
+  [543/787] 蒹葭采采 OK 出自《诗经·秦风·蒹葭》，片段比对一致
+  [usage] [544/787] main attempt=0 effort=medium prompt=1301 completion=344 reasoning=298 cost_cny=0.001048 4373ms
+  [544/787] 所谓伊人 OK 出自《诗经·秦风·蒹葭》，整句比对一致
+  [usage] [525/787] main attempt=0 effort=medium prompt=1303 completion=1063 reasoning=1007 cost_cny=0.002558 12420ms
+  [525/787] 岂曰天衣 X 《诗经·秦风·无衣》，OCR误‘无’为‘天’
+  [usage] [523/787] main attempt=0 effort=medium prompt=1303 completion=742 reasoning=684 cost_cny=0.001884 12606ms
+  [523/787] 修我申兵 X 出自《诗经·秦风·无衣》，OCR误‘甲’为‘申’
+  [560/787] 王 NA [纯OCR·过短·不质检]
+  [usage] [548/787] main attempt=0 effort=medium prompt=1303 completion=400 reasoning=342 cost_cny=0.001166 4729ms
+  [548/787] 轻青子衿 X 《诗经·郑风·子衿》，OCR误‘青青’为‘轻青’
+  [usage] [521/787] main attempt=0 effort=medium prompt=1303 completion=982 reasoning=941 cost_cny=0.002388 13204ms
+  [521/787] 遂城枯落 X 无法溯源，疑非通行原文
+  [usage] [539/787] main attempt=0 effort=medium prompt=1304 completion=528 reasoning=476 cost_cny=0.001435 7287ms
+  [539/787] 葭蒹萋萋 X 出自《诗经·蒹葭》，OCR语序颠倒
+  [usage] [542/787] main attempt=0 effort=medium prompt=1303 completion=462 reasoning=418 cost_cny=0.001296 7149ms
+  [542/787] 宛在水中坻 OK 出自《诗经·秦风·蒹葭》，片段比对一致
+  [usage] [537/787] main attempt=0 effort=medium prompt=1303 completion=766 reasoning=709 cost_cny=0.001934 9398ms
+  [537/787] 到阻且长 X 出自《诗经·蒹葭》，OCR误‘道’为‘到’
+  [usage] [551/787] main attempt=0 effort=medium prompt=1303 completion=314 reasoning=270 cost_cny=0.000985 4092ms
+  [551/787] 纵我不往 OK 出自《诗经·郑风·子衿》，片段比对正确
+  [usage] [540/787] main attempt=0 effort=medium prompt=1302 completion=777 reasoning=721 cost_cny=0.001957 9201ms
+  [540/787] 所谓伊八 X 出自《诗经·蒹葭》，OCR‘八’误，应为‘人’
+  [usage] [563/787] main attempt=0 effort=medium prompt=1304 completion=301 reasoning=244 cost_cny=0.000958 2971ms
+  [563/787] 气蒸运梦泽 X 孟浩然《望洞庭湖赠张丞相》，OCR“运”误为“云”
+  [usage] [557/787] main attempt=0 effort=medium prompt=1302 completion=409 reasoning=349 cost_cny=0.001184 3953ms
+  [557/787] 同为宦游人 X 王勃《送杜少府之任蜀州》，OCR误‘是’为‘为’
+  [usage] [546/787] main attempt=0 effort=medium prompt=1304 completion=715 reasoning=656 cost_cny=0.001827 9081ms
+  [546/787] 宛再水中沚 X 出自《诗经·蒹葭》，OCR‘再’误，应为‘在’
+  [usage] [564/787] main attempt=0 effort=medium prompt=1304 completion=335 reasoning=277 cost_cny=0.001030 3943ms
+  [564/787] 欲济夫舟楫 X 孟浩然《望洞庭湖赠张丞相》，OCR误‘无’为‘夫’
+  [usage] [532/787] main attempt=0 effort=medium prompt=1304 completion=1264 reasoning=1211 cost_cny=0.002980 13949ms
+  [532/787] 各自冬西南北流 X OCR误‘东西’为‘冬西’，出自古诗十九首
+  [usage] [552/787] main attempt=0 effort=medium prompt=1303 completion=701 reasoning=656 cost_cny=0.001798 6644ms
+  [552/787] 在城阙兮 OK 出自《诗经·郑风·子衿》，片段比对一致
+  [usage] [559/787] main attempt=0 effort=medium prompt=1303 completion=382 reasoning=337 cost_cny=0.001128 5556ms
+  [559/787] 无为在歧路 OK 王勃《送杜少府之任蜀州》，片段比对一致
+  [usage] [556/787] main attempt=0 effort=medium prompt=1304 completion=489 reasoning=431 cost_cny=0.001353 6648ms
+  [556/787] 诚阙辅三秦 X 出自王勃《送杜少府》，OCR误‘城’为‘诚’
+  [usage] [567/787] main attempt=0 effort=medium prompt=1305 completion=357 reasoning=304 cost_cny=0.001076 3237ms
+  [567/787] 不间机杼声 X 《木兰诗》，OCR误‘闻’为‘间’
+  [usage] [558/787] main attempt=0 effort=medium prompt=1303 completion=594 reasoning=538 cost_cny=0.001573 6320ms
+  [558/787] 太涯若比邻 X OCR‘太’误，应为王勃《送杜少府》‘天涯若比邻’
+  [usage] [527/787] main attempt=0 effort=medium prompt=1303 completion=1358 reasoning=1302 cost_cny=0.003178 16540ms
+  [527/787] 主于兴师 X 疑《论语·先进》「加之以师旅」的OCR误识
+  [usage] [545/787] main attempt=0 effort=medium prompt=1303 completion=917 reasoning=860 cost_cny=0.002251 10719ms
+  [545/787] 道阻且古 X 《诗经·蒹葭》片段，OCR‘古’误，应为‘长’
+  [usage] [547/787] main attempt=0 effort=medium prompt=1307 completion=1016 reasoning=953 cost_cny=0.002460 10866ms
+  [547/787] 式微,式微,湖不归 X 《诗经·邶风·式微》，OCR误‘胡’为‘湖’
+  [usage] [562/787] main attempt=0 effort=medium prompt=1303 completion=430 reasoning=387 cost_cny=0.001229 6009ms
+  [562/787] 涵虚混太清 OK 出自孟浩然《望洞庭湖赠张丞相》，片段一致
+  [usage] [568/787] main attempt=0 effort=medium prompt=1303 completion=283 reasoning=243 cost_cny=0.000920 4237ms
+  [568/787] 唯闻女叹息 OK 出自《木兰诗》，片段比对一致
+  [usage] [565/787] main attempt=0 effort=medium prompt=1304 completion=752 reasoning=699 cost_cny=0.001905 6223ms
+  [565/787] 坐观垂者钓 X 出自孟浩然《望洞庭湖赠张丞相》，OCR错字错序
+  [usage] [571/787] main attempt=0 effort=medium prompt=1304 completion=372 reasoning=319 cost_cny=0.001107 4048ms
+  [571/787] 女亦大所忆 X 出自《木兰诗》，OCR误‘无’为‘大’
+  [usage] [570/787] main attempt=0 effort=medium prompt=1303 completion=627 reasoning=572 cost_cny=0.001642 5335ms
+  [570/787] 女亦大所思 X 出自《木兰诗》，OCR‘大’误，应为‘无’
+  [usage] [561/787] main attempt=0 effort=medium prompt=1302 completion=699 reasoning=660 cost_cny=0.001793 9032ms
+  [561/787] 孟然浩 X 不成句，无法溯源，非文言内容
+  [usage] [569/787] main attempt=0 effort=medium prompt=1303 completion=577 reasoning=522 cost_cny=0.001537 5836ms
+  [569/787] 间女何所忆 X 出自《木兰诗》，OCR‘间’误，应为‘问’
+  [usage] [530/787] main attempt=0 effort=medium prompt=1306 completion=1813 reasoning=1769 cost_cny=0.004134 19388ms
+  [530/787] 举杯断绝歌《路难》 OK 鲍照《拟行路难》其四，OCR片段比对一致
+  [usage] [566/787] main attempt=0 effort=medium prompt=1303 completion=822 reasoning=768 cost_cny=0.002052 8463ms
+  [566/787] 木兰当尸织 X 《木兰诗》片段，OCR“尸”误，应为“户”
+  [usage] [553/787] main attempt=0 effort=medium prompt=1303 completion=1166 reasoning=1127 cost_cny=0.002774 11749ms
+  [553/787] 如三越兮 X 无法溯源，疑OCR识别有误
+  [usage] [550/787] main attempt=0 effort=medium prompt=1302 completion=1345 reasoning=1284 cost_cny=0.003150 12476ms
+  [550/787] 青青自佩 X 《诗经·郑风·子衿》片段，OCR误‘子’为‘自’
+  [usage] [573/787] main attempt=0 effort=medium prompt=1303 completion=548 reasoning=495 cost_cny=0.001477 6384ms
+  [573/787] 可汗天点兵 X 出自《木兰诗》，OCR误‘大’为‘天’
+  [usage] [575/787] main attempt=0 effort=medium prompt=1303 completion=544 reasoning=507 cost_cny=0.001468 6130ms
+  [575/787] 卷卷爷有名 X 无法溯源，非通行文言内容
+  [usage] [578/787] main attempt=0 effort=medium prompt=1305 completion=669 reasoning=613 cost_cny=0.001731 6044ms
+  [578/787] 愿为巿鞍马 X 出自《木兰诗》，OCR误‘市’为‘巿’
+  [usage] [584/787] main attempt=0 effort=medium prompt=1304 completion=467 reasoning=426 cost_cny=0.001307 4531ms
+  [584/787] 旦辞爷娘去 OK 《木兰诗》对应片段与通行本一致
+  [usage] [574/787] main attempt=0 effort=medium prompt=1304 completion=715 reasoning=661 cost_cny=0.001827 7952ms
+  [574/787] 军书干二卷 X 出自《木兰诗》，OCR误‘十’为‘干’
+  [usage] [579/787] main attempt=0 effort=medium prompt=1304 completion=760 reasoning=720 cost_cny=0.001922 7660ms
+  [579/787] 从替此爷征 X 无法溯源，不成句，非有效文言内容
+  [usage] [588/787] main attempt=0 effort=medium prompt=1306 completion=575 reasoning=518 cost_cny=0.001534 4442ms
+  [588/787] 但问黄河流水鸣溅溅 X 出自《木兰诗》，OCR误‘闻’为‘问’
+  [usage] [582/787] main attempt=0 effort=medium prompt=1306 completion=751 reasoning=695 cost_cny=0.001904 7438ms
+  [582/787] 南巿买辔头 X 出自《木兰诗》，OCR误‘市’为‘巿’
+  [usage] [591/787] main attempt=0 effort=medium prompt=1303 completion=436 reasoning=382 cost_cny=0.001241 3427ms
+  [591/787] 关山镀若飞 X 出自《木兰诗》，OCR误‘度’为‘镀’
+  [usage] [580/787] main attempt=0 effort=medium prompt=1303 completion=760 reasoning=707 cost_cny=0.001922 7778ms
+  [580/787] 车市买骏马 X 出自《木兰诗》，OCR误‘东’为‘车’
+  [usage] [576/787] main attempt=0 effort=medium prompt=1303 completion=906 reasoning=851 cost_cny=0.002228 8559ms
+  [576/787] 阿爷天大儿 X 《木兰诗》片段，OCR误‘无’为‘天’
+  [usage] [577/787] main attempt=0 effort=medium prompt=1302 completion=532 reasoning=477 cost_cny=0.001443 8488ms
+  [577/787] 木兰无常兄 X 出自《木兰诗》，OCR‘常’误，应为‘长’
+  [usage] [572/787] main attempt=0 effort=medium prompt=1303 completion=690 reasoning=635 cost_cny=0.001775 9383ms
+  [572/787] 昨夜现军帖 X 出自《木兰诗》，OCR‘现’误，应为‘见’
+  [usage] [586/787] main attempt=0 effort=medium prompt=1304 completion=513 reasoning=459 cost_cny=0.001403 5834ms
+  [586/787] 旦辞黄何去 X 《木兰诗》片段，OCR‘黄河’误为‘黄何’
+  [usage] [536/787] main attempt=0 effort=medium prompt=1302 completion=1568 reasoning=1517 cost_cny=0.003618 22995ms
+  [536/787] 所谓伊八 X 疑为《诗经·蒹葭》‘伊人’的OCR误识
+  [usage] [549/787] main attempt=0 effort=medium prompt=1303 completion=1825 reasoning=1780 cost_cny=0.004158 18908ms
+  [549/787] 我纵不往 X 无法溯源，疑为OCR错字
+  [usage] [589/787] main attempt=0 effort=medium prompt=1307 completion=412 reasoning=354 cost_cny=0.001192 6284ms
+  [589/787] 但问燕山胡骑鸣啾啾 X 出自《木兰诗》，OCR误‘闻’为‘问’
+  [usage] [590/787] main attempt=0 effort=medium prompt=1304 completion=623 reasoning=569 cost_cny=0.001634 5773ms
+  [590/787] 万理赴戎机 X 出自《木兰诗》，OCR误‘里’为‘理’
+  [usage] [592/787] main attempt=0 effort=medium prompt=1305 completion=707 reasoning=651 cost_cny=0.001811 5700ms
+  [592/787] 气朔传金柝 X 《木兰诗》整句，OCR误‘朔’为‘气’
+  [usage] [593/787] main attempt=0 effort=medium prompt=1304 completion=551 reasoning=499 cost_cny=0.001483 4940ms
+  [593/787] 寒照光铁衣 X 出自《木兰诗》，OCR语序误为‘照光’
+  [usage] [581/787] main attempt=0 effort=medium prompt=1306 completion=1099 reasoning=1037 cost_cny=0.002634 10304ms
+  [581/787] 西巿卖鞍鞯 X 《木兰诗》片段，OCR误‘市’‘买’为‘巿’‘卖’
+  [usage] [587/787] main attempt=0 effort=medium prompt=1303 completion=924 reasoning=869 cost_cny=0.002266 7651ms
+  [587/787] 幕至黑山头 X 出自《木兰诗》，OCR‘幕’误，应为‘暮’
+  [usage] [595/787] main attempt=0 effort=medium prompt=1303 completion=421 reasoning=367 cost_cny=0.001210 5205ms
+  [595/787] 壮干十年归 X 《木兰诗》片段，OCR‘干’误，应为‘士’
+  [usage] [604/787] main attempt=0 effort=medium prompt=1304 completion=363 reasoning=320 cost_cny=0.001088 3746ms
+  [604/787] 爷娘闻女来 OK 出自《木兰诗》，整句比对与通行本一致
+  [usage] [534/787] main attempt=0 effort=medium prompt=1306 completion=2649 reasoning=2593 cost_cny=0.005889 26355ms
+  [534/787] 安能行叹复愁坐 X OCR误识，正确为李白《宣州谢朓楼》句
+  [usage] [600/787] main attempt=0 effort=medium prompt=1302 completion=254 reasoning=214 cost_cny=0.000859 4329ms
+  [600/787] 可汗问所欲 OK 出自《木兰诗》，整句比对一致
+  [usage] [594/787] main attempt=0 effort=medium prompt=1302 completion=920 reasoning=868 cost_cny=0.002257 6692ms
+  [594/787] 将军自战死 X 《木兰诗》片段，OCR误‘百’为‘自’
+  [usage] [596/787] main attempt=0 effort=medium prompt=1302 completion=477 reasoning=437 cost_cny=0.001327 6119ms
+  [596/787] 归来见天子 OK 出自《木兰诗》，片段比对一致
+  [usage] [598/787] main attempt=0 effort=medium prompt=1304 completion=463 reasoning=408 cost_cny=0.001298 5545ms
+  [598/787] 策勋千二转 X 出自《木兰诗》，OCR‘千’误，应为‘十’
+  [usage] [612/787] main attempt=0 effort=medium prompt=1303 completion=417 reasoning=363 cost_cny=0.001201 3775ms
+  [612/787] 脱我时战袍 X 出自《木兰诗》，OCR误‘战’为‘时’
+  [usage] [601/787] main attempt=0 effort=medium prompt=1304 completion=536 reasoning=481 cost_cny=0.001452 6286ms
+  [601/787] 未兰不用尚书郎 X 出自《木兰诗》，OCR误‘木兰’为‘未兰’
+  [usage] [602/787] main attempt=0 effort=medium prompt=1304 completion=557 reasoning=503 cost_cny=0.001496 6392ms
+  [602/787] 愿驰千李足 X 出自《木兰诗》，OCR误‘里’为‘李’
+  [usage] [606/787] main attempt=0 effort=medium prompt=1304 completion=515 reasoning=461 cost_cny=0.001407 5948ms
+  [606/787] 阿姊问妹来 X 《木兰诗》片段，OCR‘问’应为‘闻’
+  [usage] [609/787] main attempt=0 effort=medium prompt=1305 completion=328 reasoning=288 cost_cny=0.001015 4898ms
+  [609/787] 磨刀霍霍向猪羊 OK 出自《木兰诗》，整句比对一致
+  [usage] [610/787] main attempt=0 effort=medium prompt=1304 completion=319 reasoning=263 cost_cny=0.000996 4713ms
+  [610/787] 开我冬阁门 X 出自《木兰诗》，OCR‘冬’误，应为‘东’
+  [usage] [619/787] main attempt=0 effort=medium prompt=1303 completion=288 reasoning=247 cost_cny=0.000931 2623ms
+  [619/787] 不知木兰是女郎 OK 出自《木兰诗》，整句比对正确
+  [usage] [614/787] main attempt=0 effort=medium prompt=1304 completion=539 reasoning=499 cost_cny=0.001458 4425ms
+  [614/787] 当窗理云鬓 OK 出自《木兰诗》，整句比对一致
+  [usage] [608/787] main attempt=0 effort=medium prompt=1303 completion=450 reasoning=410 cost_cny=0.001271 6324ms
+  [608/787] 小弟闻姊来 OK 出自《木兰诗》，整句比对一致
+  [usage] [607/787] main attempt=0 effort=medium prompt=1304 completion=661 reasoning=620 cost_cny=0.001714 6520ms
+  [607/787] 当户理红妆 OK 出自《木兰诗》，整句比对一致
+  [usage] [620/787] main attempt=0 effort=medium prompt=1304 completion=311 reasoning=270 cost_cny=0.000979 3448ms
+  [620/787] 雄兔脚扑朔 OK 出自《木兰诗》，整句比对一致
+  [usage] [599/787] main attempt=0 effort=medium prompt=1303 completion=739 reasoning=684 cost_cny=0.001878 8422ms
+  [599/787] 赏赐百于强 X 出自《木兰诗》，OCR‘于’应为‘千’，错字
+  [usage] [605/787] main attempt=0 effort=medium prompt=1304 completion=894 reasoning=840 cost_cny=0.002203 9050ms
+  [605/787] 郭出相扶将 X 出自《木兰诗》，OCR字序颠倒，非原句
+  [usage] [611/787] main attempt=0 effort=medium prompt=1304 completion=774 reasoning=718 cost_cny=0.001951 7287ms
+  [611/787] 坐我阁西床 X 《木兰诗》片段，OCR语序误，正确为坐我西阁床
+  [usage] [615/787] main attempt=0 effort=medium prompt=1304 completion=564 reasoning=524 cost_cny=0.001510 6762ms
+  [615/787] 对镜贴花黄 OK 出自《木兰诗》，片段比对一致
+  [usage] [622/787] main attempt=0 effort=medium prompt=1304 completion=346 reasoning=306 cost_cny=0.001053 3855ms
+  [622/787] 双兔傍地走 OK 出自《木兰诗》，片段比对一致
+  [usage] [603/787] main attempt=0 effort=medium prompt=1304 completion=838 reasoning=801 cost_cny=0.002086 10092ms
+  [603/787] 送九还故向 X 无法溯源，不成完整文言句子
+  [usage] [627/787] main attempt=0 effort=medium prompt=1305 completion=516 reasoning=459 cost_cny=0.001410 4272ms
+  [627/787] 常使英雄泪满襟 X 出自杜甫《蜀相》，OCR‘常’误为‘长’
+  [usage] [628/787] main attempt=0 effort=medium prompt=1304 completion=420 reasoning=364 cost_cny=0.001208 4512ms
+  [628/787] 运树绕堤沙 X 柳永《望海潮》片段，OCR误‘云’为‘运’
+  [usage] [626/787] main attempt=0 effort=medium prompt=1305 completion=390 reasoning=347 cost_cny=0.001145 5095ms
+  [626/787] 出师未捷身先死 OK 杜甫《蜀相》整句比对，符合通行原文
+  [usage] [597/787] main attempt=0 effort=medium prompt=1303 completion=1127 reasoning=1075 cost_cny=0.002692 12669ms
+  [597/787] 大子坐明堂 X 《木兰诗》片段，OCR误“天”为“大”
+  [usage] [617/787] main attempt=0 effort=medium prompt=1304 completion=772 reasoning=733 cost_cny=0.001947 8111ms
+  [617/787] 火伴皆惊忙 OK 出自《木兰诗》，片段比对一致
+  [usage] [583/787] main attempt=0 effort=medium prompt=1305 completion=1552 reasoning=1497 cost_cny=0.003585 19194ms
+  [583/787] 北巿卖长鞭 X 疑为"北市卖长鞭"，无确切古籍依据
+  [usage] [618/787] main attempt=0 effort=medium prompt=1302 completion=606 reasoning=569 cost_cny=0.001598 8270ms
+  [618/787] 同行拾二年 X 不成完整文言句，无法溯源
+  [usage] [613/787] main attempt=0 effort=medium prompt=1304 completion=956 reasoning=906 cost_cny=0.002334 10217ms
+  [613/787] 著我旧裳时 X 《木兰诗》片段，OCR字序及用字错误
+  [usage] [633/787] main attempt=0 effort=medium prompt=1303 completion=397 reasoning=343 cost_cny=0.001159 5185ms
+  [633/787] 羌管弄静 X 柳永《望海潮》，OCR误‘晴’为‘静’
+  [usage] [632/787] main attempt=0 effort=medium prompt=1303 completion=548 reasoning=507 cost_cny=0.001477 6730ms
+  [632/787] 归去凤池夸 OK 柳永《望海潮》，整句比对一致
+  [usage] [623/787] main attempt=0 effort=medium prompt=1306 completion=782 reasoning=725 cost_cny=0.001969 8890ms
+  [623/787] 安能辫我是雄雌 X 《木兰诗》句，OCR误‘辨’为‘辫’
+  [usage] [621/787] main attempt=0 effort=medium prompt=1304 completion=855 reasoning=801 cost_cny=0.002122 10260ms
+  [621/787] 雌兔迷眼离 X 出自《木兰诗》，OCR字序错误，应为雌兔眼迷离
+  [usage] [625/787] main attempt=0 effort=medium prompt=1306 completion=600 reasoning=540 cost_cny=0.001587 8947ms
+  [625/787] 两朝济开老臣心 X 出自杜甫《蜀相》，OCR误‘开济’为‘济开’
+  [usage] [638/787] main attempt=0 effort=medium prompt=1304 completion=378 reasoning=337 cost_cny=0.001120 5730ms
+  [638/787] 年年知为谁生 OK 姜夔《扬州慢》词句，比对正确
+  [usage] [624/787] main attempt=0 effort=medium prompt=1305 completion=798 reasoning=743 cost_cny=0.002002 9558ms
+  [624/787] 叁顾频烦天下计 X 杜甫《蜀相》，OCR‘叁’应为‘三’
+  [usage] [641/787] main attempt=0 effort=medium prompt=1307 completion=419 reasoning=361 cost_cny=0.001207 4237ms
+  [641/787] 盘飧市远夫兼味 X 杜甫《客至》，OCR误‘无’为‘夫’
+  [usage] [634/787] main attempt=0 effort=medium prompt=1303 completion=467 reasoning=429 cost_cny=0.001306 6630ms
+  [634/787] 菱歌泛夜 OK 柳永《望海潮》片段比对一致
+  [usage] [647/787] main attempt=0 effort=medium prompt=1306 completion=347 reasoning=288 cost_cny=0.001055 3330ms
+  [647/787] 矮纸斜行闲做草 X 陆游《临安春雨初霁》，OCR误‘作’为‘做’
+  [usage] [637/787] main attempt=0 effort=medium prompt=1304 completion=611 reasoning=560 cost_cny=0.001609 6941ms
+  [637/787] 念桥边药红 X 出自姜夔《扬州慢》，OCR字序颠倒
+  [usage] [636/787] main attempt=0 effort=medium prompt=1304 completion=776 reasoning=721 cost_cny=0.001956 7194ms
+  [636/787] 尽荠麦清青 X 姜夔《扬州慢》整句比对，OCR‘清青’误
+  [usage] [645/787] main attempt=0 effort=medium prompt=1305 completion=372 reasoning=315 cost_cny=0.001107 4855ms
+  [645/787] 落木干山天远大 X 出自黄庭坚《登快阁》，OCR‘干’误为‘千’
+  [usage] [616/787] main attempt=0 effort=medium prompt=1303 completion=1360 reasoning=1313 cost_cny=0.003182 13845ms
+  [616/787] 出看门火伴 X 《木兰诗》片段，OCR次序错误
+  [usage] [585/787] main attempt=0 effort=medium prompt=1303 completion=2250 reasoning=2189 cost_cny=0.005051 23155ms
+  [585/787] 暮至黄河边 X 出自《水经注·河水》，OCR误‘河津’为‘黄河边’
+  [usage] [631/787] main attempt=0 effort=medium prompt=1305 completion=845 reasoning=804 cost_cny=0.002101 10249ms
+  [631/787] 异日图将好景 OK 柳永《望海潮》片段，逐字一致
+  [usage] [643/787] main attempt=0 effort=medium prompt=1305 completion=332 reasoning=273 cost_cny=0.001023 5838ms
+  [643/787] 朱弦已为佳入绝 X 孟浩然《岁暮归南山》，OCR误‘佳人’为‘佳入’
+  [usage] [642/787] main attempt=0 effort=medium prompt=1306 completion=387 reasoning=335 cost_cny=0.001139 6592ms
+  [642/787] 樽酒家贫只醅旧 X 出自杜甫《客至》，OCR语序错误
+  [usage] [640/787] main attempt=0 effort=medium prompt=1304 completion=1046 reasoning=1005 cost_cny=0.002523 7234ms
+  [640/787] 各子东西南北流 X 无法溯源，不成句，疑OCR识别错误
+  [usage] [630/787] main attempt=0 effort=medium prompt=1302 completion=985 reasoning=932 cost_cny=0.002394 11593ms
+  [630/787] 大堑无涯 X 柳永《望海潮》片段，OCR误‘天’为‘大’
+  [usage] [635/787] main attempt=0 effort=medium prompt=1303 completion=1017 reasoning=964 cost_cny=0.002461 9701ms
+  [635/787] 过春风干里 X 姜夔《扬州慢》，OCR误‘十’为‘干’
+  [usage] [655/787] main attempt=0 effort=medium prompt=1305 completion=334 reasoning=278 cost_cny=0.001028 3414ms
+  [655/787] 干里澄江似练 X 出自王安石《桂枝香》，OCR‘干’误作‘千’
+  [usage] [651/787] main attempt=0 effort=medium prompt=1303 completion=400 reasoning=361 cost_cny=0.001166 4244ms
+  [651/787] 昔闻洞庭水 OK 杜甫《登岳阳楼》片段，用字正确
+  [usage] [649/787] main attempt=0 effort=medium prompt=1304 completion=375 reasoning=319 cost_cny=0.001113 5378ms
+  [649/787] 加止以师旅 X 《论语·先进》片段，OCR误‘之’为‘止’
+  [usage] [653/787] main attempt=0 effort=medium prompt=1304 completion=323 reasoning=280 cost_cny=0.001004 4640ms
+  [653/787] 吴楚东南坼 OK 杜甫《登岳阳楼》整句，与通行本一致
+  [usage] [639/787] main attempt=0 effort=medium prompt=1304 completion=836 reasoning=779 cost_cny=0.002082 10370ms
+  [639/787] 泻水置平得 X 出自鲍照《拟行路难》，OCR误‘地’为‘得’
+  [usage] [656/787] main attempt=0 effort=medium prompt=1303 completion=516 reasoning=467 cost_cny=0.001409 7080ms
+  [656/787] 峰翠如簇 X 出自王安石《桂枝香》，OCR语序错误
+  [usage] [668/787] main attempt=0 effort=medium prompt=1304 completion=554 reasoning=493 cost_cny=0.001489 4771ms
+  [668/787] 简能而任止 X 出自《谏太宗十思疏》，OCR误‘之’为‘止’
+  [usage] [657/787] main attempt=0 effort=medium prompt=1304 completion=479 reasoning=425 cost_cny=0.001332 7332ms
+  [657/787] 六朝旧事随刘水 X 王安石《桂枝香》，OCR误‘流’为‘刘’
+  [usage] [629/787] main attempt=0 effort=medium prompt=1304 completion=1610 reasoning=1560 cost_cny=0.003707 17199ms
+  [629/787] 怒涛卷雪霜 X 出自柳永《望海潮》，OCR字序颠倒
+  [usage] [646/787] main attempt=0 effort=medium prompt=1305 completion=808 reasoning=746 cost_cny=0.002023 12266ms
+  [646/787] 澄江壹到月分明 X 出自黄庭坚《登快阁》，OCR错‘一’‘道’为‘壹’‘到’
+  [usage] [644/787] main attempt=0 effort=medium prompt=1305 completion=1220 reasoning=1180 cost_cny=0.002888 13277ms
+  [644/787] 请眼聊因美酒横 X 不成句，无法溯源至通行古诗原文
+  [usage] [665/787] main attempt=0 effort=medium prompt=1303 completion=498 reasoning=439 cost_cny=0.001372 7247ms
+  [665/787] 表理俱澄澈 X 出自张孝祥《念奴娇·过洞庭》，OCR误‘里’为‘理’
+  [usage] [661/787] main attempt=0 effort=medium prompt=1305 completion=788 reasoning=728 cost_cny=0.001981 8426ms
+  [661/787] 玉鉴琼申三万顷 X 张孝祥《念奴娇》整句，OCR误‘田’为‘申’
+  [usage] [664/787] main attempt=0 effort=medium prompt=1303 completion=570 reasoning=530 cost_cny=0.001523 7970ms
+  [664/787] 明何共影 X 无法溯源，不成句，非有效文言内容
+  [usage] [652/787] main attempt=0 effort=medium prompt=1303 completion=892 reasoning=835 cost_cny=0.002199 10939ms
+  [652/787] 今上岳阳搂 X OCR‘搂’误，应为‘楼’，出自《岳阳楼记》
+  [usage] [663/787] main attempt=0 effort=medium prompt=1303 completion=664 reasoning=624 cost_cny=0.001720 8890ms
+  [663/787] 素越分辉 X 无法溯源，不成句，非有效文言内容
+  [usage] [666/787] main attempt=0 effort=medium prompt=1305 completion=881 reasoning=824 cost_cny=0.002176 7795ms
+  [666/787] 有善始实者繁 X 出自《谏太宗十思疏》，OCR多字错序
+  [usage] [654/787] main attempt=0 effort=medium prompt=1303 completion=897 reasoning=844 cost_cny=0.002209 11313ms
+  [654/787] 乾坤百夜浮 X 出自杜甫《登岳阳楼》，OCR误‘日’为‘百’
+  [usage] [670/787] main attempt=0 effort=medium prompt=1303 completion=508 reasoning=448 cost_cny=0.001393 7041ms
+  [670/787] 镀义而后动 X 出自《答司马谏议书》，OCR误‘度’为‘镀’
+  [usage] [659/787] main attempt=0 effort=medium prompt=1301 completion=583 reasoning=543 cost_cny=0.001550 10489ms
+  [659/787] 念往昔 OK 王安石《桂枝香》片段，比对一致
+  [usage] [658/787] main attempt=0 effort=medium prompt=1306 completion=604 reasoning=565 cost_cny=0.001595 10851ms
+  [658/787] 但寒烟衰草凝绿 OK 王安石《桂枝香》片段比对一致
+  [usage] [648/787] main attempt=0 effort=medium prompt=1305 completion=778 reasoning=711 cost_cny=0.001960 13561ms
+  [648/787] 晴窗细乳细分茶 X 陆游《临安春雨初霁》，OCR‘戏’误作‘细’
+  [usage] [650/787] main attempt=0 effort=medium prompt=1305 completion=1066 reasoning=1022 cost_cny=0.002565 15293ms
+  [650/787] 因止以饥馑 X 残句无法溯源，无法确定对应通行原文
+  [usage] [667/787] main attempt=0 effort=medium prompt=1305 completion=1734 reasoning=1673 cost_cny=0.003968 11770ms
+  [667/787] 能克钟者盖寡 X OCR误，出自《谏太宗十思疏》，正确为克终者盖寡
+  [usage] [662/787] main attempt=0 effort=medium prompt=1305 completion=1025 reasoning=976 cost_cny=0.002479 13410ms
+  [662/787] 着我扁舟壹叶 X 出自苏轼《赤壁赋》，OCR用字有误
+  [usage] [676/787] main attempt=0 effort=medium prompt=1305 completion=646 reasoning=584 cost_cny=0.001683 7935ms
+  [676/787] 王鉴琼田三万顷 X 出自张孝祥《念奴娇·过洞庭》，OCR误‘玉’为‘王’
+  [usage] [689/787] main attempt=0 effort=medium prompt=1300 completion=269 reasoning=231 cost_cny=0.000890 4127ms
+  [689/787] ⑧ X 非文言数字符号，无法溯源判定
+  [usage] [674/787] main attempt=0 effort=medium prompt=1305 completion=388 reasoning=330 cost_cny=0.001141 8212ms
+  [674/787] 黑云压成城欲摧 X 李贺《雁门太守行》，OCR误“城”为“成”
+  [usage] [660/787] main attempt=0 effort=medium prompt=1302 completion=1255 reasoning=1213 cost_cny=0.002961 14822ms
+  [660/787] 繁花竞逐 X 无法溯源，非确定古籍原句
+  [usage] [671/787] main attempt=0 effort=medium prompt=1307 completion=867 reasoning=804 cost_cny=0.002147 12142ms
+  [671/787] 是而不现可悔故也 X 《答司马谏议书》片段，OCR误‘见’为‘现’
+  [usage] [678/787] main attempt=0 effort=medium prompt=1310 completion=707 reasoning=670 cost_cny=0.001812 8172ms
+  [678/787] 你现在是当权管事,不可以不学习! X 非古典文言内容，无法溯源
+  [698/787] 英国 NA [纯OCR·过短·不质检]
+  [usage] [680/787] main attempt=0 effort=medium prompt=1311 completion=765 reasoning=727 cost_cny=0.001934 7888ms
+  [680/787] 只是应该粗略地间读,了解历史罢了。 X 非古典文言，无法溯源古典原文
+  [usage] [675/787] main attempt=0 effort=medium prompt=1305 completion=695 reasoning=637 cost_cny=0.001786 10289ms
+  [675/787] 甲光向金鳞开 X 李贺《雁门太守行》，OCR脱‘日’字，片段比对
+  [usage] [691/787] main attempt=0 effort=medium prompt=1300 completion=303 reasoning=266 cost_cny=0.000961 4576ms
+  [691/787] ⑦ X 非文言符号，无法溯源比对
+  [usage] [672/787] main attempt=0 effort=medium prompt=1306 completion=705 reasoning=642 cost_cny=0.001807 14499ms
+  [672/787] 干大夫多以不恤国事 X 出自《答司马谏议书》，OCR‘干’误为‘士’
+  [usage] [685/787] main attempt=0 effort=medium prompt=1353 completion=797 reasoning=759 cost_cny=0.002012 8723ms
+  [685/787] ①借景抒情。两首诗都通过描绘金陵的景色来抒发怀古之情。以景抒情，表达对历史兴衰的... X 非古典文言内容，无法溯源比对
+  [704/787] 瑞典 NA [纯OCR·过短·不质检]
+  [usage] [687/787] main attempt=0 effort=medium prompt=1333 completion=1012 reasoning=973 cost_cny=0.002458 8713ms
+  [687/787] ③借古讽今。借亡国之音讽刺当权者不吸取历史教训,警示统治者要以史为鉴避免重蹈覆辙... X 非古典文言内容，无法溯源古典文本
+  [usage] [669/787] main attempt=0 effort=medium prompt=1304 completion=1471 reasoning=1410 cost_cny=0.003415 16764ms
+  [669/787] 择善而从乏 X 《论语》“择善而从之”，OCR误“之”为“乏”
+  [707/787] 美国 NA [纯OCR·过短·不质检]
+  [usage] [677/787] main attempt=0 effort=medium prompt=1305 completion=917 reasoning=849 cost_cny=0.002252 12278ms
+  [677/787] 着我扁舟乙叶 X 出自苏轼《赤壁赋》，OCR多‘我’、误‘驾’为‘着’、‘一’为‘乙’
+  [709/787] 多面 NA [纯OCR·过短·不质检]
+  [710/787] 无论 NA [纯OCR·过短·不质检]
+  [711/787] 都 NA [纯OCR·过短·不质检]
+  [712/787] 虽然 NA [纯OCR·过短·不质检]
+  [713/787] 但是 NA [纯OCR·过短·不质检]
+  [714/787] 是 NA [纯OCR·过短·不质检]
+  [715/787] 还是 NA [纯OCR·过短·不质检]
+  [716/787] 宁愿 NA [纯OCR·过短·不质检]
+  [717/787] 也不 NA [纯OCR·过短·不质检]
+  [718/787] 如果 NA [纯OCR·过短·不质检]
+  [719/787] 就 NA [纯OCR·过短·不质检]
+  [usage] [692/787] main attempt=0 effort=medium prompt=1300 completion=393 reasoning=357 cost_cny=0.001150 6086ms
+  [692/787] ④ X 非文言符号，无法溯源
+  [usage] [697/787] main attempt=0 effort=medium prompt=1311 completion=589 reasoning=552 cost_cny=0.001565 5195ms
+  [697/787] 世界上没有几个剧种是戴着面具演出的。 X 非古典文言，无法溯源比对
+  [722/787] 英国 NA [纯OCR·过短·不质检]
+  [usage] [690/787] main attempt=0 effort=medium prompt=1300 completion=490 reasoning=451 cost_cny=0.001354 7223ms
+  [690/787] ⑨ X 非文言数字，无法溯源，不成句
+  [usage] [694/787] main attempt=0 effort=medium prompt=1316 completion=456 reasoning=417 cost_cny=0.001287 6141ms
+  [694/787] 船上搬下来的食物越来越少,要想活下去,就不能不想办法。 X 非文言内容，无法溯源判定正误
+  [usage] [688/787] main attempt=0 effort=medium prompt=1345 completion=784 reasoning=747 cost_cny=0.001983 10884ms
+  [688/787] ④运用对比。刘诗以金陵今昔荒盛对比,叹自然永恒,人事兴废,王词用眼前壮阔秋景与六... X 非古典文言，无法溯源比对
+  [726/787] 风暴 NA [纯OCR·过短·不质检]
+  [727/787] 荒岛 NA [纯OCR·过短·不质检]
+  [728/787] 小岛 NA [纯OCR·过短·不质检]
+  [usage] [696/787] main attempt=0 effort=medium prompt=1316 completion=496 reasoning=459 cost_cny=0.001371 6624ms
+  [696/787] 为了防止发生类似事件,法官找人把山洞的洞口封上了。 X 非古典文言内容，无法溯源
+  [usage] [681/787] main attempt=0 effort=medium prompt=1318 completion=830 reasoning=766 cost_cny=0.002073 12802ms
+  [681/787] 以你现在的才干和谋略来看,不再是原来那个吴地的吕蒙了。 X 出自《孙权劝学》，OCR误译白话，与原文异
+  [731/787] 英国 NA [纯OCR·过短·不质检]
+  [usage] [683/787] main attempt=0 effort=medium prompt=1335 completion=791 reasoning=754 cost_cny=0.001995 12733ms
+  [683/787] 幸运的是近几年（是丰年），（大家）有多余的精力，听到这个消息后纷纷应和，大家都彼... X 非古典文言，无法溯源比对
+  [usage] [695/787] main attempt=0 effort=medium prompt=1319 completion=856 reasoning=817 cost_cny=0.002127 7281ms
+  [695/787] 名叫金百合的牛对小男孩说,她要让他在她的角上跳舞。 X 非古典文言，无法溯源至古典文献
+  [usage] [699/787] main attempt=0 effort=medium prompt=1303 completion=738 reasoning=698 cost_cny=0.001876 6060ms
+  [699/787] 丹尼尔.笛福 X 非文言内容，无法溯源为古典文言文本
+  [usage] [703/787] main attempt=0 effort=medium prompt=1301 completion=531 reasoning=492 cost_cny=0.001440 6352ms
+  [703/787] 回到英国 X 非古典文言内容，无法溯源古典文本
+  [usage] [673/787] main attempt=0 effort=medium prompt=1306 completion=1347 reasoning=1289 cost_cny=0.003155 18932ms
+  [673/787] 同俗曰媚于众为善 X 出自《孟子·尽心下》，OCR脱漏‘自’字
+  [737/787] “险” NA [纯OCR·过短·不质检]
+  [usage] [723/787] main attempt=0 effort=medium prompt=1303 completion=382 reasoning=344 cost_cny=0.001128 5404ms
+  [723/787] 丹尼尔·笛福 X 非古典文言内容，无法溯源比对
+  [usage] [693/787] main attempt=0 effort=medium prompt=1310 completion=746 reasoning=706 cost_cny=0.001894 11036ms
+  [693/787] 过了腊月二十三,春节眨眼就到了。 X 非古典文言内容，无法溯源至古典文献
+  [usage] [705/787] main attempt=0 effort=medium prompt=1306 completion=592 reasoning=555 cost_cny=0.001570 7322ms
+  [705/787] 塞尔玛.拉格洛芙 X 非古典文言内容，无法溯源
+  [741/787] 时间 NA [纯OCR·过短·不质检]
+  [742/787] 腊八 NA [纯OCR·过短·不质检]
+  [usage] [701/787] main attempt=0 effort=medium prompt=1301 completion=667 reasoning=630 cost_cny=0.001726 9627ms
+  [701/787] 驯养培育 X 非文言内容，无法溯源判定
+  [744/787] 除夕 NA [纯OCR·过短·不质检]
+  [usage] [686/787] main attempt=0 effort=medium prompt=1342 completion=857 reasoning=820 cost_cny=0.002135 16878ms
+  [686/787] ②运用典故,刘诗中的“治城征虏”等暗含六朝兴亡;王词用“门外楼头”和“后庭”、“... X 非古典文言，无法溯源比对
+  [usage] [682/787] main attempt=0 effort=medium prompt=1322 completion=1338 reasoning=1268 cost_cny=0.003140 17700ms
+  [682/787] 与读书人分开一段时间,就要另外用新的眼光去看待,长兄怎么明白事理这么晚呢? X 出自《资治通鉴·孙权劝学》，OCR用字不符
+  [747/787] 等粥 NA [纯OCR·过短·不质检]
+  [748/787] 喝粥 NA [纯OCR·过短·不质检]
+  [749/787] 等粥 NA [纯OCR·过短·不质检]
+  [750/787] 喝粥 NA [纯OCR·过短·不质检]
+  [751/787] 盼粥 NA [纯OCR·过短·不质检]
+  [752/787] 分粥 NA [纯OCR·过短·不质检]
+  [753/787] 猜粥 NA [纯OCR·过短·不质检]
+  [754/787] 看粥 NA [纯OCR·过短·不质检]
+  [usage] [706/787] main attempt=0 effort=medium prompt=1301 completion=712 reasoning=673 cost_cny=0.001820 8381ms
+  [706/787] 尼尔斯 X 非古典文言内容，无法溯源通行原文
+  [usage] [725/787] main attempt=0 effort=medium prompt=1300 completion=476 reasoning=438 cost_cny=0.001325 6591ms
+  [725/787] 鲁滨逊 X 非古典文言内容，无法溯源比对
+  [usage] [679/787] main attempt=0 effort=medium prompt=1316 completion=1081 reasoning=1041 cost_cny=0.002599 19245ms
+  [679/787] 我难道想要你研究儒家经典成为专掌经学讲授的学官吗? X 非古典文言，无法溯源，属现代白话
+  [usage] [702/787] main attempt=0 effort=medium prompt=1303 completion=668 reasoning=629 cost_cny=0.001729 10228ms
+  [702/787] 救“星期五” X 非古典文言内容，无法溯源古典文本
+  [usage] [724/787] main attempt=0 effort=medium prompt=1301 completion=556 reasoning=519 cost_cny=0.001493 8494ms
+  [724/787] 长篇小说 X 非古典文言内容，无法溯源
+  [usage] [708/787] main attempt=0 effort=medium prompt=1303 completion=544 reasoning=507 cost_cny=0.001468 10031ms
+  [708/787] 马克.吐温 X 非古典文言，无法溯源比对
+  [usage] [732/787] main attempt=0 effort=medium prompt=1301 completion=467 reasoning=429 cost_cny=0.001306 7521ms
+  [732/787] 时间顺序 X 非古典文言内容，无法溯源判定
+  [usage] [721/787] main attempt=0 effort=medium prompt=1325 completion=538 reasoning=500 cost_cny=0.001461 9551ms
+  [721/787] 鲁滨逊在大木杆上刻着,1659年9月30日,他在那里登岸。 X 非古典文言内容，无法溯源比对
+  [usage] [684/787] main attempt=0 effort=medium prompt=1329 completion=1472 reasoning=1405 cost_cny=0.003423 20025ms
+  [684/787] 慎重办理学校教育,用孝敬父母,敬爱兄长的道理申诫他们，头发花白的老人就不用在路上... X OCR为现代白话，非《孟子》文言原文，无法溯源
+  [usage] [700/787] main attempt=0 effort=medium prompt=1301 completion=716 reasoning=680 cost_cny=0.001829 13174ms
+  [700/787] 建房定居 X 非古典文言，无法溯源
+  [usage] [720/787] main attempt=0 effort=medium prompt=1308 completion=613 reasoning=574 cost_cny=0.001614 10631ms
+  [720/787] 要想活下去,就不得不想办法。 X 非古典文言内容，无法溯源至古籍
+  [usage] [736/787] main attempt=0 effort=medium prompt=1302 completion=445 reasoning=409 cost_cny=0.001260 6000ms
+  [736/787] “星期五” X 非文言内容，无法溯源
+  [usage] [762/787] main attempt=0 effort=medium prompt=1309 completion=117 reasoning=80 cost_cny=0.000573 1588ms
+  [762/787] 守护/有现场交流或（面对面交流） X 非古典文言内容，无法溯源
+  [usage] [730/787] main attempt=0 effort=medium prompt=1301 completion=622 reasoning=584 cost_cny=0.001631 9276ms
+  [730/787] 二十多年 X 非文言内容，无法溯源古典原文
+  [usage] [739/787] main attempt=0 effort=medium prompt=1301 completion=569 reasoning=532 cost_cny=0.001520 5309ms
+  [739/787] 不怕困难 X 非古典文言内容，无法溯源
+  [usage] [735/787] main attempt=0 effort=medium prompt=1301 completion=577 reasoning=538 cost_cny=0.001537 8867ms
+  [735/787] 驯养培育 X 非文言现代词汇，无法溯源古典文本
+  [usage] [729/787] main attempt=0 effort=medium prompt=1301 completion=637 reasoning=600 cost_cny=0.001663 10109ms
+  [729/787] 种种困难 X 非古典文言内容，无法溯源
+  [usage] [738/787] main attempt=0 effort=medium prompt=1301 completion=438 reasoning=401 cost_cny=0.001245 6293ms
+  [738/787] 敢于冒险 X 非文言内容，无法溯源判定
+  [usage] [767/787] main attempt=0 effort=medium prompt=1300 completion=113 reasoning=77 cost_cny=0.000562 1699ms
+  [767/787] A X 非文言内容，无法溯源
+  [usage] [733/787] main attempt=0 effort=medium prompt=1302 completion=597 reasoning=560 cost_cny=0.001579 10818ms
+  [733/787] 遇险上岛 X 无法溯源，不成完整文言语句
+  [usage] [758/787] main attempt=0 effort=medium prompt=1303 completion=464 reasoning=426 cost_cny=0.001300 5642ms
+  [758/787] 腊八粥的喜爱之情 X 非古典文言内容，无法溯源比对
+  [usage] [756/787] main attempt=0 effort=medium prompt=1301 completion=581 reasoning=543 cost_cny=0.001545 6307ms
+  [756/787] 重点突出 X 非古典文言内容，无法溯源匹配
+  [usage] [755/787] main attempt=0 effort=medium prompt=1302 completion=426 reasoning=390 cost_cny=0.001220 6956ms
+  [755/787] 详略得当 X 非文言内容，无法溯源
+  [usage] [740/787] main attempt=0 effort=medium prompt=1301 completion=482 reasoning=445 cost_cny=0.001337 8469ms
+  [740/787] 冷静理性 X 非古典文言内容，无法溯源
+  [usage] [734/787] main attempt=0 effort=medium prompt=1301 completion=882 reasoning=845 cost_cny=0.002177 12217ms
+  [734/787] 建房定居 X 非古典文言内容，无法溯源
+  [usage] [746/787] main attempt=0 effort=medium prompt=1300 completion=665 reasoning=627 cost_cny=0.001721 7874ms
+  [746/787] 元宵节 X 非古典文言内容，无法溯源比对
+  [usage] [770/787] main attempt=0 effort=medium prompt=1300 completion=313 reasoning=277 cost_cny=0.000982 3755ms
+  [770/787] M X 非文言内容，无法溯源
+  [usage] [773/787] main attempt=0 effort=medium prompt=1300 completion=235 reasoning=199 cost_cny=0.000819 3805ms
+  [773/787] ③ X 非文言符号，无法溯源
+  [usage] [764/787] main attempt=0 effort=medium prompt=1308 completion=521 reasoning=481 cost_cny=0.001421 6073ms
+  [764/787] 十五个水桶打水—七上八下 X 非古典文言俗语，无法溯源至指定古籍
+  [usage] [766/787] main attempt=0 effort=medium prompt=1300 completion=328 reasoning=290 cost_cny=0.001014 5859ms
+  [766/787] D X 非文言单个字符，无法溯源判定
+  [usage] [769/787] main attempt=0 effort=medium prompt=1300 completion=415 reasoning=376 cost_cny=0.001197 5833ms
+  [769/787] B X 仅单个字母，非文言，无法溯源
+  [usage] [768/787] main attempt=0 effort=medium prompt=1300 completion=352 reasoning=315 cost_cny=0.001064 6043ms
+  [768/787] C X 非文言字符，无法溯源判定
+  [usage] [761/787] main attempt=0 effort=medium prompt=1304 completion=616 reasoning=579 cost_cny=0.001620 7829ms
+  [761/787] 重视人类思想与创意 X 非文言内容，无法溯源判定
+  [usage] [771/787] main attempt=0 effort=medium prompt=1300 completion=372 reasoning=335 cost_cny=0.001106 5677ms
+  [771/787] man X 非文言内容，无法溯源判定
+  [usage] [772/787] main attempt=0 effort=medium prompt=1300 completion=354 reasoning=318 cost_cny=0.001068 6126ms
+  [772/787] ② X 非文言符号，无法溯源
+  [usage] [783/787] main attempt=0 effort=medium prompt=1300 completion=193 reasoning=155 cost_cny=0.000730 3291ms
+  [783/787] A X 非文言单个字符，无法溯源判定
+  [usage] [757/787] main attempt=0 effort=medium prompt=1301 completion=676 reasoning=638 cost_cny=0.001745 11205ms
+  [757/787] 层次分明 X 非古典文言内容，无法溯源
+  [usage] [745/787] main attempt=0 effort=medium prompt=1301 completion=745 reasoning=707 cost_cny=0.001890 12126ms
+  [745/787] 正月初一 X 无法溯源为古典文言的有效文本
+  [usage] [777/787] main attempt=0 effort=medium prompt=1303 completion=553 reasoning=516 cost_cny=0.001487 5556ms
+  [777/787] 对母亲的依恋 X 非古典文言内容，无法溯源
+  [usage] [763/787] main attempt=0 effort=medium prompt=1304 completion=627 reasoning=589 cost_cny=0.001643 9937ms
+  [763/787] 一口咬掉牛尾巴 X 非古典文言内容，无法溯源判定
+  [usage] [778/787] main attempt=0 effort=medium prompt=1302 completion=333 reasoning=295 cost_cny=0.001025 5578ms
+  [778/787] 陌生/疏离 X 非古典文言内容，无法溯源判定
+  [usage] [774/787] main attempt=0 effort=medium prompt=1303 completion=536 reasoning=499 cost_cny=0.001451 7392ms
+  [774/787] 它的巢里 X 非文言内容，无法溯源判定
+  [usage] [765/787] main attempt=0 effort=medium prompt=1309 completion=702 reasoning=664 cost_cny=0.001801 10293ms
+  [765/787] 小葱拌豆腐——一清(青)二白 X 非古典文言内容，无法溯源比对
+  [usage] [779/787] main attempt=0 effort=medium prompt=1302 completion=409 reasoning=370 cost_cny=0.001184 5827ms
+  [779/787] 心疼/愧疚 X 非文言现代词汇，不属于古典文本范畴
+  [usage] [760/787] main attempt=0 effort=medium prompt=1301 completion=785 reasoning=748 cost_cny=0.001974 11603ms
+  [760/787] 坚守本体 X 非古典文言内容，无法溯源
+  [usage] [775/787] main attempt=0 effort=medium prompt=1301 completion=595 reasoning=558 cost_cny=0.001575 7678ms
+  [775/787] 你的怀里 X 非古典文言内容，无法溯源
+  [usage] [782/787] main attempt=0 effort=medium prompt=1300 completion=470 reasoning=430 cost_cny=0.001312 6652ms
+  [782/787] B X 非文言字符，不成句，无法溯源比对
+  [usage] [776/787] main attempt=0 effort=medium prompt=1307 completion=596 reasoning=559 cost_cny=0.001578 8175ms
+  [776/787] 现实生活中遇到的挫折与苦难 X 非古典文言内容，无法溯源
+  [usage] [784/787] main attempt=0 effort=medium prompt=1306 completion=431 reasoning=394 cost_cny=0.001232 6302ms
+  [784/787] 母亲的依恋和母爱的温馨 X 非古典文言内容，无法溯源
+  [usage] [780/787] main attempt=0 effort=medium prompt=1307 completion=630 reasoning=593 cost_cny=0.001650 7656ms
+  [780/787] 现实生活中遇到的挫折与苦难 X 非古典文言内容，无法溯源
+  [usage] [785/787] main attempt=0 effort=medium prompt=1300 completion=451 reasoning=411 cost_cny=0.001272 6097ms
+  [785/787] B X 仅单个字母，非文言，无法溯源判定
+  [usage] [781/787] main attempt=0 effort=medium prompt=1303 completion=652 reasoning=615 cost_cny=0.001695 8298ms
+  [781/787] 对母亲的依恋 X 非古典文言内容，无法溯源
+  [usage] [743/787] main attempt=0 effort=medium prompt=1301 completion=1088 reasoning=1050 cost_cny=0.002610 17312ms
+  [743/787] 腊月二十三 X 不成句，无法溯源确切通行原文
+  [usage] [787/787] main attempt=0 effort=medium prompt=1325 completion=577 reasoning=540 cost_cny=0.001543 6884ms
+  [787/787] 喧闹的校园，明亮的教室，谆谆的教诲 | 晚上的星光，花儿的淡香，母亲的脸庞 X 非古典文言内容，无法溯源
+  [usage] [759/787] main attempt=0 effort=medium prompt=1301 completion=1159 reasoning=1117 cost_cny=0.002759 15925ms
+  [759/787] 天真烂漫 OK 出自《五灯会元》，片段比对一致
+  [usage] [786/787] main attempt=0 effort=medium prompt=1310 completion=665 reasoning=626 cost_cny=0.001724 7712ms
+  [786/787] 这两首诗都表达了诗人对母亲的依恋 X 非古典文言内容，无法溯源古典原文
+
+[usage 汇总] 调用 740 次  tokens=1450023  reasoning=446975  cost_cny=1.259286
+  日志: C:\Users\ylsong10\Desktop\自动化_V0\答案卷_划题_错误识别\model_runs\seed_2_0_mini_test\logs\usage_calls.jsonl
+  汇总: C:\Users\ylsong10\Desktop\自动化_V0\答案卷_划题_错误识别\model_runs\seed_2_0_mini_test\logs\usage_summary.json

@@ -1,0 +1,2403 @@
+<!DOCTYPE html><html><head><meta charset='utf-8'><title>评测报告</title>
+<style>
+body{ font-family: 'Microsoft YaHei', sans-serif; margin: 20px; background: #f5f5f5; }
+h1{ color: #333; }
+h2{ color: #555; margin-top: 24px; border-bottom: 1px solid #ddd; padding-bottom: 6px; }
+table{ border-collapse: collapse; width: 100%; margin: 12px 0; background: #fff; box-shadow: 0 1px 3px rgba(0,0,0,.1); }
+th,td{ border: 1px solid #ddd; padding: 8px 10px; text-align: left; }
+th{ background: #2c3e50; color: #fff; }
+tr:nth-child(even){ background: #f9f9f9; }
+.ok{ color: green; } .ng{ color: #c0392b; }
+.reason{ max-width: 320px; word-break: break-all; font-size: 0.9em; }
+.summary-cards{ display: flex; flex-wrap: wrap; gap: 12px; margin: 16px 0; }
+.card{ background: #fff; padding: 16px 20px; border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,.1); min-width: 140px; }
+.card strong{ display: block; font-size: 1.4em; color: #2980b9; }
+</style></head><body>
+<h1>作图题评测报告</h1>
+<h2>一、按采分点汇总（得分一致率 / 原因一致率）</h2>
+<div style='display:flex;flex-wrap:wrap;gap:8px;margin:12px 0;'>
+<div style='flex:1;min-width:120px;background:#fff;padding:10px 14px;border-radius:6px;box-shadow:0 1px 2px rgba(0,0,0,.08);'><div style='font-weight:bold;margin-bottom:6px;'>采分点1</div><div style='font-size:12px;color:#666;'>得分一致 <span style='color:#2980b9;font-weight:bold;'>59%</span></div><div style='height:6px;background:#eee;border-radius:3px;overflow:hidden;margin:4px 0;'><div style='height:100%;width:58.51%;background:#3498db;'></div></div><div style='font-size:12px;color:#666;'>原因一致 <span style='color:#27ae60;font-weight:bold;'>56%</span></div><div style='height:6px;background:#eee;border-radius:3px;overflow:hidden;'><div style='height:100%;width:56.35%;background:#2ecc71;'></div></div><small style='color:#999;'>(有效n=323，失败57行)</small></div>
+<div style='flex:1;min-width:120px;background:#fff;padding:10px 14px;border-radius:6px;box-shadow:0 1px 2px rgba(0,0,0,.08);'><div style='font-weight:bold;margin-bottom:6px;'>采分点2</div><div style='font-size:12px;color:#666;'>得分一致 <span style='color:#2980b9;font-weight:bold;'>72%</span></div><div style='height:6px;background:#eee;border-radius:3px;overflow:hidden;margin:4px 0;'><div style='height:100%;width:72.34%;background:#3498db;'></div></div><div style='font-size:12px;color:#666;'>原因一致 <span style='color:#27ae60;font-weight:bold;'>86%</span></div><div style='height:6px;background:#eee;border-radius:3px;overflow:hidden;'><div style='height:100%;width:85.96000000000001%;background:#2ecc71;'></div></div><small style='color:#999;'>(有效n=235，失败27行)</small></div>
+<div style='flex:1;min-width:120px;background:#fff;padding:10px 14px;border-radius:6px;box-shadow:0 1px 2px rgba(0,0,0,.08);'><div style='font-weight:bold;margin-bottom:6px;'>采分点3</div><div style='font-size:12px;color:#666;'>得分一致 <span style='color:#2980b9;font-weight:bold;'>67%</span></div><div style='height:6px;background:#eee;border-radius:3px;overflow:hidden;margin:4px 0;'><div style='height:100%;width:66.81%;background:#3498db;'></div></div><div style='font-size:12px;color:#666;'>原因一致 <span style='color:#27ae60;font-weight:bold;'>80%</span></div><div style='height:6px;background:#eee;border-radius:3px;overflow:hidden;'><div style='height:100%;width:79.57%;background:#2ecc71;'></div></div><small style='color:#999;'>(有效n=235，失败27行)</small></div>
+<div style='flex:1;min-width:120px;background:#fff;padding:10px 14px;border-radius:6px;box-shadow:0 1px 2px rgba(0,0,0,.08);'><div style='font-weight:bold;margin-bottom:6px;'>采分点4</div><div style='font-size:12px;color:#666;'>得分一致 <span style='color:#2980b9;font-weight:bold;'>91%</span></div><div style='height:6px;background:#eee;border-radius:3px;overflow:hidden;margin:4px 0;'><div style='height:100%;width:91.46%;background:#3498db;'></div></div><div style='font-size:12px;color:#666;'>原因一致 <span style='color:#27ae60;font-weight:bold;'>90%</span></div><div style='height:6px;background:#eee;border-radius:3px;overflow:hidden;'><div style='height:100%;width:90.24%;background:#2ecc71;'></div></div><small style='color:#999;'>(有效n=82)</small></div>
+<div style='flex:1;min-width:120px;background:#fff;padding:10px 14px;border-radius:6px;box-shadow:0 1px 2px rgba(0,0,0,.08);'><div style='font-weight:bold;margin-bottom:6px;'>采分点5</div><div style='font-size:12px;color:#666;'>得分一致 <span style='color:#2980b9;font-weight:bold;'>87%</span></div><div style='height:6px;background:#eee;border-radius:3px;overflow:hidden;margin:4px 0;'><div style='height:100%;width:86.59%;background:#3498db;'></div></div><div style='font-size:12px;color:#666;'>原因一致 <span style='color:#27ae60;font-weight:bold;'>85%</span></div><div style='height:6px;background:#eee;border-radius:3px;overflow:hidden;'><div style='height:100%;width:85.37%;background:#2ecc71;'></div></div><small style='color:#999;'>(有效n=82)</small></div>
+</div>
+<h2>二、按题目与作答明细（每题每采分点 + 理由）</h2>
+<h3>题目 07ecebc41104470fbdc0510539e016e8#23+</h3>
+<p><b>评分规则摘要</b></p><ul>
+<li><b>采分点1</b>：折射光线过焦点…；扣分条款：①未过焦点、箭头错误不得分 | ②箭头丢失扣1分…</li>
+</ul>
+<div style='display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 14px;'>
+<div style='background:#fff;padding:10px 14px;border-radius:6px;box-shadow:0 1px 2px rgba(0,0,0,.08);min-width:120px;'><div style='font-weight:bold;margin-bottom:6px;'>采分点1</div><div style='font-size:12px;color:#666;'>得分一致 <span style='color:#2980b9;font-weight:bold;'>32%</span></div><div style='height:6px;background:#eee;border-radius:3px;overflow:hidden;margin:4px 0;'><div style='height:100%;width:31.914893617021278%;background:#3498db;'></div></div><div style='font-size:12px;color:#666;'>原因一致 <span style='color:#27ae60;font-weight:bold;'>53%</span></div><div style='height:6px;background:#eee;border-radius:3px;overflow:hidden;'><div style='height:100%;width:53.191489361702125%;background:#2ecc71;'></div></div><small style='color:#999;'>(有效n=47，失败1行)</small></div>
+</div>
+<table><thead><tr><th>行号</th>
+<th>采分点1得分</th><th>采分点1原因</th><th>得分一致</th><th>原因一致</th>
+</tr></thead><tbody>
+<tr><td>173</td>
+<td>1</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>174</td>
+<td>1</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>175</td>
+<td>0</td>
+<td class='reason' title='未过焦点、箭头错误不得分'>未过焦点、箭头错误不得分</td>
+<td class='ok'>是</td>
+<td class='ng'>否</td>
+</tr>
+<tr><td>176</td>
+<td>1</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>177</td>
+<td>1</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>178</td>
+<td>1</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+</tr>
+<tr><td>179</td>
+<td>1</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+</tr>
+<tr><td>180</td>
+<td>1</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>181</td>
+<td>0</td>
+<td class='reason' title='未过焦点、箭头错误不得分'>未过焦点、箭头错误不得分</td>
+<td class='ok'>是</td>
+<td class='ng'>否</td>
+</tr>
+<tr><td>182</td>
+<td>1</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>183</td>
+<td>1</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>184</td>
+<td>1</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ng'>否</td>
+</tr>
+<tr><td>185</td>
+<td>1</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>186</td>
+<td>0</td>
+<td class='reason' title='未过焦点、箭头错误不得分'>未过焦点、箭头错误不得分</td>
+<td class='ok'>是</td>
+<td class='ng'>否</td>
+</tr>
+<tr><td>187</td>
+<td>1</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>188</td>
+<td>1</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+</tr>
+<tr><td>189</td>
+<td>-</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+</tr>
+<tr><td>190</td>
+<td>0</td>
+<td class='reason' title='线条弯曲扣1分'>线条弯曲扣1分</td>
+<td class='ng'>否</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>191</td>
+<td>0</td>
+<td class='reason' title='线条弯曲扣1分'>线条弯曲扣1分</td>
+<td class='ng'>否</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>192</td>
+<td>1</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>193</td>
+<td>1</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>194</td>
+<td>0</td>
+<td class='reason' title='线条弯曲扣1分'>线条弯曲扣1分</td>
+<td class='ok'>是</td>
+<td class='ng'>否</td>
+</tr>
+<tr><td>195</td>
+<td>0</td>
+<td class='reason' title='线条弯曲扣1分'>线条弯曲扣1分</td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+</tr>
+<tr><td>196</td>
+<td>1</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>197</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>198</td>
+<td>0</td>
+<td class='reason' title='未过焦点、箭头错误不得分'>未过焦点、箭头错误不得分</td>
+<td class='ok'>是</td>
+<td class='ng'>否</td>
+</tr>
+<tr><td>199</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>200</td>
+<td>1</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>201</td>
+<td>1</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>202</td>
+<td>1</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+</tr>
+</tbody></table>
+<h3>题目 153e9261c4ea4de9afb1b9bd92d31d9f#18+</h3>
+<p><b>评分规则摘要</b></p><ul>
+<li><b>采分点1</b>：电路结构正确…；扣分条款：①结构错误，出现短路、串联等不得分 | ②连接规范：出现导线交叉、未接接线扣1分…</li>
+<li><b>采分点2</b>：S1控制L1和L2，在干路…；扣分条款：①未在干路扣1分…</li>
+<li><b>采分点3</b>：S2控制L2在支路…；扣分条款：②未在S2所在支路扣1分…</li>
+</ul>
+<div style='display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 14px;'>
+<div style='background:#fff;padding:10px 14px;border-radius:6px;box-shadow:0 1px 2px rgba(0,0,0,.08);min-width:120px;'><div style='font-weight:bold;margin-bottom:6px;'>采分点1</div><div style='font-size:12px;color:#666;'>得分一致 <span style='color:#2980b9;font-weight:bold;'>63%</span></div><div style='height:6px;background:#eee;border-radius:3px;overflow:hidden;margin:4px 0;'><div style='height:100%;width:63.07692307692307%;background:#3498db;'></div></div><div style='font-size:12px;color:#666;'>原因一致 <span style='color:#27ae60;font-weight:bold;'>6%</span></div><div style='height:6px;background:#eee;border-radius:3px;overflow:hidden;'><div style='height:100%;width:6.153846153846154%;background:#2ecc71;'></div></div><small style='color:#999;'>(有效n=65，失败53行)</small></div>
+<div style='background:#fff;padding:10px 14px;border-radius:6px;box-shadow:0 1px 2px rgba(0,0,0,.08);min-width:120px;'><div style='font-weight:bold;margin-bottom:6px;'>采分点2</div><div style='font-size:12px;color:#666;'>得分一致 <span style='color:#2980b9;font-weight:bold;'>35%</span></div><div style='height:6px;background:#eee;border-radius:3px;overflow:hidden;margin:4px 0;'><div style='height:100%;width:35.38461538461539%;background:#3498db;'></div></div><div style='font-size:12px;color:#666;'>原因一致 <span style='color:#27ae60;font-weight:bold;'>86%</span></div><div style='height:6px;background:#eee;border-radius:3px;overflow:hidden;'><div style='height:100%;width:86.15384615384616%;background:#2ecc71;'></div></div><small style='color:#999;'>(有效n=65，失败53行)</small></div>
+<div style='background:#fff;padding:10px 14px;border-radius:6px;box-shadow:0 1px 2px rgba(0,0,0,.08);min-width:120px;'><div style='font-weight:bold;margin-bottom:6px;'>采分点3</div><div style='font-size:12px;color:#666;'>得分一致 <span style='color:#2980b9;font-weight:bold;'>26%</span></div><div style='height:6px;background:#eee;border-radius:3px;overflow:hidden;margin:4px 0;'><div style='height:100%;width:26.153846153846157%;background:#3498db;'></div></div><div style='font-size:12px;color:#666;'>原因一致 <span style='color:#27ae60;font-weight:bold;'>77%</span></div><div style='height:6px;background:#eee;border-radius:3px;overflow:hidden;'><div style='height:100%;width:76.92307692307693%;background:#2ecc71;'></div></div><small style='color:#999;'>(有效n=65，失败53行)</small></div>
+</div>
+<table><thead><tr><th>行号</th>
+<th>采分点1得分</th><th>采分点1原因</th><th>得分一致</th><th>原因一致</th>
+<th>采分点2得分</th><th>采分点2原因</th><th>得分一致</th><th>原因一致</th>
+<th>采分点3得分</th><th>采分点3原因</th><th>得分一致</th><th>原因一致</th>
+</tr></thead><tbody>
+<tr><td>221</td>
+<td>-</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+<td>-</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ok'>是</td>
+<td>-</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+</tr>
+<tr><td>222</td>
+<td>-</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+<td>-</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ok'>是</td>
+<td>-</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+</tr>
+<tr><td>223</td>
+<td>-</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+<td>-</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+<td>-</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+</tr>
+<tr><td>224</td>
+<td>0</td>
+<td class='reason' title='结构错误，出现短路、串联等不得分'>结构错误，出现短路、串联等不得分</td>
+<td class='ok'>是</td>
+<td class='ng'>否</td>
+<td>0</td>
+<td class='reason' title='未在干路扣1分'>未在干路扣1分</td>
+<td class='ok'>是</td>
+<td class='ng'>否</td>
+<td>0</td>
+<td class='reason' title='未在S2所在支路扣1分'>未在S2所在支路扣1分</td>
+<td class='ok'>是</td>
+<td class='ng'>否</td>
+</tr>
+<tr><td>225</td>
+<td>0</td>
+<td class='reason' title='连接规范：出现导线交叉、未接接线扣1分'>连接规范：出现导线交叉、未接接线扣1分</td>
+<td class='ok'>是</td>
+<td class='ng'>否</td>
+<td>1</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+<td>1</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+</tr>
+<tr><td>226</td>
+<td>1</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+<td>1</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+<td>1</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+</tr>
+<tr><td>227</td>
+<td>-</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+<td>-</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+<td>-</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+</tr>
+<tr><td>228</td>
+<td>-</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+<td>-</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+<td>-</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+</tr>
+<tr><td>229</td>
+<td>-</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+<td>-</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ok'>是</td>
+<td>-</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+</tr>
+<tr><td>230</td>
+<td>0</td>
+<td class='reason' title='连接规范：出现导线交叉、未接接线扣1分'>连接规范：出现导线交叉、未接接线扣1分</td>
+<td class='ok'>是</td>
+<td class='ng'>否</td>
+<td>1</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>1</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+</tr>
+<tr><td>231</td>
+<td>1</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+<td>1</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>1</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>232</td>
+<td>0</td>
+<td class='reason' title='出现导线交叉、未接接线扣1分'>出现导线交叉、未接接线扣1分</td>
+<td class='ok'>是</td>
+<td class='ng'>否</td>
+<td>1</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>1</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>233</td>
+<td>0</td>
+<td class='reason' title='①结构错误，出现短路、串联等不得分'>①结构错误，出现短路、串联等不得分</td>
+<td class='ok'>是</td>
+<td class='ng'>否</td>
+<td>0</td>
+<td class='reason' title='①未在干路扣1分'>①未在干路扣1分</td>
+<td class='ok'>是</td>
+<td class='ng'>否</td>
+<td>0</td>
+<td class='reason' title='②未在S2所在支路扣1分'>②未在S2所在支路扣1分</td>
+<td class='ok'>是</td>
+<td class='ng'>否</td>
+</tr>
+<tr><td>234</td>
+<td>-</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+<td>-</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ok'>是</td>
+<td>-</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>235</td>
+<td>-</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+<td>-</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ok'>是</td>
+<td>-</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>236</td>
+<td>-</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+<td>-</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ok'>是</td>
+<td>-</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>237</td>
+<td>-</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+<td>-</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ok'>是</td>
+<td>-</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+</tr>
+<tr><td>238</td>
+<td>1</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+<td>1</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>1</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+</tr>
+<tr><td>239</td>
+<td>0</td>
+<td class='reason' title='连接规范：出现导线交叉、未接接线扣1分'>连接规范：出现导线交叉、未接接线扣1分</td>
+<td class='ok'>是</td>
+<td class='ng'>否</td>
+<td>1</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>1</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+</tr>
+<tr><td>240</td>
+<td>-</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+<td>-</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ok'>是</td>
+<td>-</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+</tr>
+<tr><td>241</td>
+<td>-</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+<td>-</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ok'>是</td>
+<td>-</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>242</td>
+<td>-</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+<td>-</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ok'>是</td>
+<td>-</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>243</td>
+<td>0</td>
+<td class='reason' title='出现导线交叉、未接接线扣1分'>出现导线交叉、未接接线扣1分</td>
+<td class='ok'>是</td>
+<td class='ng'>否</td>
+<td>1</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>1</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>244</td>
+<td>-</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+<td>-</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ok'>是</td>
+<td>-</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>245</td>
+<td>0</td>
+<td class='reason' title='连接规范：出现导线交叉、未接接线扣1分'>连接规范：出现导线交叉、未接接线扣1分</td>
+<td class='ok'>是</td>
+<td class='ng'>否</td>
+<td>1</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>1</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>246</td>
+<td>0</td>
+<td class='reason' title='连接规范：出现导线交叉、未接接线扣1分'>连接规范：出现导线交叉、未接接线扣1分</td>
+<td class='ok'>是</td>
+<td class='ng'>否</td>
+<td>1</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>1</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>247</td>
+<td>-</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+<td>-</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ok'>是</td>
+<td>-</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>248</td>
+<td>-</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+<td>-</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ok'>是</td>
+<td>-</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>249</td>
+<td>0</td>
+<td class='reason' title='连接规范：出现导线交叉、未接接线扣1分'>连接规范：出现导线交叉、未接接线扣1分</td>
+<td class='ok'>是</td>
+<td class='ng'>否</td>
+<td>1</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>1</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+</tr>
+<tr><td>250</td>
+<td>-</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+<td>-</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ok'>是</td>
+<td>-</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+</tr>
+</tbody></table>
+<h3>题目 28548ea6e4884452bbcc298e6d966322#3++</h3>
+<p><b>评分规则摘要</b></p><ul>
+<li><b>采分点1</b>：N和S标记是否正确…；扣分条款：①每个小磁针的方向为一个采分点 | ②N和S若一方标记错误，不得分…</li>
+</ul>
+<div style='display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 14px;'>
+<div style='background:#fff;padding:10px 14px;border-radius:6px;box-shadow:0 1px 2px rgba(0,0,0,.08);min-width:120px;'><div style='font-weight:bold;margin-bottom:6px;'>采分点1</div><div style='font-size:12px;color:#666;'>得分一致 <span style='color:#2980b9;font-weight:bold;'>7%</span></div><div style='height:6px;background:#eee;border-radius:3px;overflow:hidden;margin:4px 0;'><div style='height:100%;width:7.317073170731707%;background:#3498db;'></div></div><div style='font-size:12px;color:#666;'>原因一致 <span style='color:#27ae60;font-weight:bold;'>83%</span></div><div style='height:6px;background:#eee;border-radius:3px;overflow:hidden;'><div style='height:100%;width:82.92682926829268%;background:#2ecc71;'></div></div><small style='color:#999;'>(有效n=41)</small></div>
+</div>
+<table><thead><tr><th>行号</th>
+<th>采分点1得分</th><th>采分点1原因</th><th>得分一致</th><th>原因一致</th>
+</tr></thead><tbody>
+<tr><td>339</td>
+<td>5</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>340</td>
+<td>5</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>341</td>
+<td>5</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>342</td>
+<td>5</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>343</td>
+<td>3</td>
+<td class='reason' title='N和S若一方标记错误，不得分；N/S若一方正确，一方遗漏，扣1分'>N和S若一方标记错误，不得分；N/S若一方正确，一方遗漏，扣1分</td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+</tr>
+<tr><td>344</td>
+<td>0</td>
+<td class='reason' title='N和S若一方标记错误，不得分'>N和S若一方标记错误，不得分</td>
+<td class='ok'>是</td>
+<td class='ng'>否</td>
+</tr>
+<tr><td>345</td>
+<td>5</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>346</td>
+<td>5</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>347</td>
+<td>5</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>348</td>
+<td>5</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>349</td>
+<td>5</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>350</td>
+<td>5</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>351</td>
+<td>3</td>
+<td class='reason' title='N/S若一方正确，一方遗漏，扣1分'>N/S若一方正确，一方遗漏，扣1分</td>
+<td class='ng'>否</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>352</td>
+<td>5</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>353</td>
+<td>4</td>
+<td class='reason' title='②N和S若一方标记错误，不得分'>②N和S若一方标记错误，不得分</td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+</tr>
+<tr><td>354</td>
+<td>5</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>355</td>
+<td>5</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>356</td>
+<td>4</td>
+<td class='reason' title='N和S若一方标记错误，不得分'>N和S若一方标记错误，不得分</td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+</tr>
+<tr><td>357</td>
+<td>5</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>358</td>
+<td>0</td>
+<td class='reason' title='N和S若一方标记错误，不得分'>N和S若一方标记错误，不得分</td>
+<td class='ok'>是</td>
+<td class='ng'>否</td>
+</tr>
+<tr><td>359</td>
+<td>5</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>360</td>
+<td>5</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>361</td>
+<td>5</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>362</td>
+<td>3</td>
+<td class='reason' title='N和S若一方标记错误，不得分'>N和S若一方标记错误，不得分</td>
+<td class='ng'>否</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>363</td>
+<td>5</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>364</td>
+<td>3</td>
+<td class='reason' title='N/S若一方正确，一方遗漏，扣1分'>N/S若一方正确，一方遗漏，扣1分</td>
+<td class='ng'>否</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>365</td>
+<td>3</td>
+<td class='reason' title='N/S若一方正确，一方遗漏，扣1分'>N/S若一方正确，一方遗漏，扣1分</td>
+<td class='ng'>否</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>366</td>
+<td>0</td>
+<td class='reason' title='N和S若一方标记错误，不得分'>N和S若一方标记错误，不得分</td>
+<td class='ok'>是</td>
+<td class='ng'>否</td>
+</tr>
+<tr><td>367</td>
+<td>5</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>368</td>
+<td>5</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ok'>是</td>
+</tr>
+</tbody></table>
+<h3>题目 75442b9f41de4e7090f35b67a6c3d543#21+</h3>
+<p><b>评分规则摘要</b></p><ul>
+<li><b>采分点1</b>：正确画出射线PA…；扣分条款：P处画出头儿，不给分 | A处没出头儿，不给分…</li>
+<li><b>采分点2</b>：正确画出直线PB…；扣分条款：P处没出头儿，不给分 | B处没出头儿，不给分…</li>
+<li><b>采分点3</b>：保留作图痕迹小弧线…；扣分条款：没有小弧线，不给分 | 明显手画非圆规作图，不给分…</li>
+<li><b>采分点4</b>：正确标出点C…；扣分条款：没有写明字母C，不给分 | 写成其他字母，不给分…</li>
+<li><b>采分点5</b>：正确画出线段BC…；扣分条款：明显没有用直尺作图，不给分 | 没有画出或者位置不对，不给分…</li>
+</ul>
+<div style='display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 14px;'>
+<div style='background:#fff;padding:10px 14px;border-radius:6px;box-shadow:0 1px 2px rgba(0,0,0,.08);min-width:120px;'><div style='font-weight:bold;margin-bottom:6px;'>采分点1</div><div style='font-size:12px;color:#666;'>得分一致 <span style='color:#2980b9;font-weight:bold;'>71%</span></div><div style='height:6px;background:#eee;border-radius:3px;overflow:hidden;margin:4px 0;'><div style='height:100%;width:70.73170731707317%;background:#3498db;'></div></div><div style='font-size:12px;color:#666;'>原因一致 <span style='color:#27ae60;font-weight:bold;'>71%</span></div><div style='height:6px;background:#eee;border-radius:3px;overflow:hidden;'><div style='height:100%;width:70.73170731707317%;background:#2ecc71;'></div></div><small style='color:#999;'>(有效n=82)</small></div>
+<div style='background:#fff;padding:10px 14px;border-radius:6px;box-shadow:0 1px 2px rgba(0,0,0,.08);min-width:120px;'><div style='font-weight:bold;margin-bottom:6px;'>采分点2</div><div style='font-size:12px;color:#666;'>得分一致 <span style='color:#2980b9;font-weight:bold;'>90%</span></div><div style='height:6px;background:#eee;border-radius:3px;overflow:hidden;margin:4px 0;'><div style='height:100%;width:90.2439024390244%;background:#3498db;'></div></div><div style='font-size:12px;color:#666;'>原因一致 <span style='color:#27ae60;font-weight:bold;'>89%</span></div><div style='height:6px;background:#eee;border-radius:3px;overflow:hidden;'><div style='height:100%;width:89.02439024390245%;background:#2ecc71;'></div></div><small style='color:#999;'>(有效n=82)</small></div>
+<div style='background:#fff;padding:10px 14px;border-radius:6px;box-shadow:0 1px 2px rgba(0,0,0,.08);min-width:120px;'><div style='font-weight:bold;margin-bottom:6px;'>采分点3</div><div style='font-size:12px;color:#666;'>得分一致 <span style='color:#2980b9;font-weight:bold;'>80%</span></div><div style='height:6px;background:#eee;border-radius:3px;overflow:hidden;margin:4px 0;'><div style='height:100%;width:80.48780487804879%;background:#3498db;'></div></div><div style='font-size:12px;color:#666;'>原因一致 <span style='color:#27ae60;font-weight:bold;'>78%</span></div><div style='height:6px;background:#eee;border-radius:3px;overflow:hidden;'><div style='height:100%;width:78.04878048780488%;background:#2ecc71;'></div></div><small style='color:#999;'>(有效n=82)</small></div>
+<div style='background:#fff;padding:10px 14px;border-radius:6px;box-shadow:0 1px 2px rgba(0,0,0,.08);min-width:120px;'><div style='font-weight:bold;margin-bottom:6px;'>采分点4</div><div style='font-size:12px;color:#666;'>得分一致 <span style='color:#2980b9;font-weight:bold;'>91%</span></div><div style='height:6px;background:#eee;border-radius:3px;overflow:hidden;margin:4px 0;'><div style='height:100%;width:91.46341463414635%;background:#3498db;'></div></div><div style='font-size:12px;color:#666;'>原因一致 <span style='color:#27ae60;font-weight:bold;'>90%</span></div><div style='height:6px;background:#eee;border-radius:3px;overflow:hidden;'><div style='height:100%;width:90.2439024390244%;background:#2ecc71;'></div></div><small style='color:#999;'>(有效n=82)</small></div>
+<div style='background:#fff;padding:10px 14px;border-radius:6px;box-shadow:0 1px 2px rgba(0,0,0,.08);min-width:120px;'><div style='font-weight:bold;margin-bottom:6px;'>采分点5</div><div style='font-size:12px;color:#666;'>得分一致 <span style='color:#2980b9;font-weight:bold;'>87%</span></div><div style='height:6px;background:#eee;border-radius:3px;overflow:hidden;margin:4px 0;'><div style='height:100%;width:86.58536585365853%;background:#3498db;'></div></div><div style='font-size:12px;color:#666;'>原因一致 <span style='color:#27ae60;font-weight:bold;'>85%</span></div><div style='height:6px;background:#eee;border-radius:3px;overflow:hidden;'><div style='height:100%;width:85.36585365853658%;background:#2ecc71;'></div></div><small style='color:#999;'>(有效n=82)</small></div>
+</div>
+<table><thead><tr><th>行号</th>
+<th>采分点1得分</th><th>采分点1原因</th><th>得分一致</th><th>原因一致</th>
+<th>采分点2得分</th><th>采分点2原因</th><th>得分一致</th><th>原因一致</th>
+<th>采分点3得分</th><th>采分点3原因</th><th>得分一致</th><th>原因一致</th>
+<th>采分点4得分</th><th>采分点4原因</th><th>得分一致</th><th>原因一致</th>
+<th>采分点5得分</th><th>采分点5原因</th><th>得分一致</th><th>原因一致</th>
+</tr></thead><tbody>
+<tr><td>0</td>
+<td>0</td>
+<td class='reason' title='P处画出头儿，不给分'>P处画出头儿，不给分</td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>1</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>2</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>3</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>4</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>0</td>
+<td class='reason' title='P处没出头儿，不给分'>P处没出头儿，不给分</td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>5</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>6</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>7</td>
+<td>0</td>
+<td class='reason' title='P处画出头儿，不给分'>P处画出头儿，不给分</td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>8</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>9</td>
+<td>0</td>
+<td class='reason' title='P处画出头儿，不给分'>P处画出头儿，不给分</td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>10</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>11</td>
+<td>0</td>
+<td class='reason' title='P处画出头儿，不给分'>P处画出头儿，不给分</td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>0</td>
+<td class='reason' title='没有小弧线，不给分'>没有小弧线，不给分</td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>12</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>13</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>14</td>
+<td>0</td>
+<td class='reason' title='P处画出头儿，不给分'>P处画出头儿，不给分</td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>15</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>16</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>17</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>0</td>
+<td class='reason' title='没有小弧线，不给分'>没有小弧线，不给分</td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>18</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>19</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>20</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>21</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>22</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>23</td>
+<td>0</td>
+<td class='reason' title='P处画出头儿，不给分'>P处画出头儿，不给分</td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>24</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>25</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>26</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+<td>0</td>
+<td class='reason' title='P处没出头儿，不给分'>P处没出头儿，不给分</td>
+<td class='ok'>是</td>
+<td class='ng'>否</td>
+<td>0</td>
+<td class='reason' title='没有小弧线，不给分'>没有小弧线，不给分</td>
+<td class='ok'>是</td>
+<td class='ng'>否</td>
+<td>0</td>
+<td class='reason' title='没有写明字母C，不给分'>没有写明字母C，不给分</td>
+<td class='ok'>是</td>
+<td class='ng'>否</td>
+<td>0</td>
+<td class='reason' title='没有画出或者位置不对，不给分'>没有画出或者位置不对，不给分</td>
+<td class='ok'>是</td>
+<td class='ng'>否</td>
+</tr>
+<tr><td>27</td>
+<td>0</td>
+<td class='reason' title='P处画出头儿，不给分'>P处画出头儿，不给分</td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+<td>0</td>
+<td class='reason' title='没有小弧线，不给分'>没有小弧线，不给分</td>
+<td class='ok'>是</td>
+<td class='ng'>否</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+</tr>
+<tr><td>28</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>29</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+</tbody></table>
+<h3>题目 99d4d9cfdbb34e7b804940c545903992#9++</h3>
+<p><b>评分规则摘要</b></p><ul>
+<li><b>采分点1</b>：正确写出四个位置的地点名称
+1处位置写正确就得1分…；扣分条款：无…</li>
+<li><b>采分点2</b>：正确画出书店到公园的线段…；扣分条款：方位正确（角度写出或者不写出），长度不对，扣1分 | 方位不对（角度未写出），长度正确，扣2分…</li>
+<li><b>采分点3</b>：正确画出公园到学校的线段…；扣分条款：方位正确（角度写出或者不写出），长度不对，扣1分 | 方位不对（角度未写出），长度正确，扣2分…</li>
+</ul>
+<div style='display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 14px;'>
+<div style='background:#fff;padding:10px 14px;border-radius:6px;box-shadow:0 1px 2px rgba(0,0,0,.08);min-width:120px;'><div style='font-weight:bold;margin-bottom:6px;'>采分点1</div><div style='font-size:12px;color:#666;'>得分一致 <span style='color:#2980b9;font-weight:bold;'>69%</span></div><div style='height:6px;background:#eee;border-radius:3px;overflow:hidden;margin:4px 0;'><div style='height:100%;width:68.88888888888889%;background:#3498db;'></div></div><div style='font-size:12px;color:#666;'>原因一致 <span style='color:#27ae60;font-weight:bold;'>44%</span></div><div style='height:6px;background:#eee;border-radius:3px;overflow:hidden;'><div style='height:100%;width:44.44444444444444%;background:#2ecc71;'></div></div><small style='color:#999;'>(有效n=45，失败1行)</small></div>
+<div style='background:#fff;padding:10px 14px;border-radius:6px;box-shadow:0 1px 2px rgba(0,0,0,.08);min-width:120px;'><div style='font-weight:bold;margin-bottom:6px;'>采分点2</div><div style='font-size:12px;color:#666;'>得分一致 <span style='color:#2980b9;font-weight:bold;'>67%</span></div><div style='height:6px;background:#eee;border-radius:3px;overflow:hidden;margin:4px 0;'><div style='height:100%;width:66.66666666666666%;background:#3498db;'></div></div><div style='font-size:12px;color:#666;'>原因一致 <span style='color:#27ae60;font-weight:bold;'>67%</span></div><div style='height:6px;background:#eee;border-radius:3px;overflow:hidden;'><div style='height:100%;width:66.66666666666666%;background:#2ecc71;'></div></div><small style='color:#999;'>(有效n=45，失败1行)</small></div>
+<div style='background:#fff;padding:10px 14px;border-radius:6px;box-shadow:0 1px 2px rgba(0,0,0,.08);min-width:120px;'><div style='font-weight:bold;margin-bottom:6px;'>采分点3</div><div style='font-size:12px;color:#666;'>得分一致 <span style='color:#2980b9;font-weight:bold;'>73%</span></div><div style='height:6px;background:#eee;border-radius:3px;overflow:hidden;margin:4px 0;'><div style='height:100%;width:73.33333333333333%;background:#3498db;'></div></div><div style='font-size:12px;color:#666;'>原因一致 <span style='color:#27ae60;font-weight:bold;'>71%</span></div><div style='height:6px;background:#eee;border-radius:3px;overflow:hidden;'><div style='height:100%;width:71.11111111111111%;background:#2ecc71;'></div></div><small style='color:#999;'>(有效n=45，失败1行)</small></div>
+</div>
+<table><thead><tr><th>行号</th>
+<th>采分点1得分</th><th>采分点1原因</th><th>得分一致</th><th>原因一致</th>
+<th>采分点2得分</th><th>采分点2原因</th><th>得分一致</th><th>原因一致</th>
+<th>采分点3得分</th><th>采分点3原因</th><th>得分一致</th><th>原因一致</th>
+</tr></thead><tbody>
+<tr><td>82</td>
+<td>4</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>83</td>
+<td>4</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason' title='方位正确（角度写出或者不写出），长度不对，扣1分'>方位正确（角度写出或者不写出），长度不对，扣1分</td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+<td>0</td>
+<td class='reason' title='方位偏差大，长度不对，不得分'>方位偏差大，长度不对，不得分</td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+</tr>
+<tr><td>84</td>
+<td>4</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+</tr>
+<tr><td>85</td>
+<td>4</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>86</td>
+<td>2</td>
+<td class='reason' title='1处位置写正确就得1分'>1处位置写正确就得1分</td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>87</td>
+<td>3</td>
+<td class='reason' title='1处位置写正确就得1分'>1处位置写正确就得1分</td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+</tr>
+<tr><td>88</td>
+<td>4</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>89</td>
+<td>4</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>90</td>
+<td>4</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason' title='方位正确（角度写出或者不写出），长度不对，扣1分'>方位正确（角度写出或者不写出），长度不对，扣1分</td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+<td>2</td>
+<td class='reason' title='方位正确（角度写出或者不写出），长度不对，扣1分'>方位正确（角度写出或者不写出），长度不对，扣1分</td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+</tr>
+<tr><td>91</td>
+<td>4</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>92</td>
+<td>4</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>1</td>
+<td class='reason' title='方位不对（角度未写出），长度正确，扣2分'>方位不对（角度未写出），长度正确，扣2分</td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+</tr>
+<tr><td>93</td>
+<td>3</td>
+<td class='reason' title='1处位置写正确就得1分'>1处位置写正确就得1分</td>
+<td class='ok'>是</td>
+<td class='ng'>否</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>94</td>
+<td>4</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>1</td>
+<td class='reason' title='方位不对（角度未写出），长度正确，扣2分'>方位不对（角度未写出），长度正确，扣2分</td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+<td>1</td>
+<td class='reason' title='方位不对（角度未写出），长度正确，扣2分'>方位不对（角度未写出），长度正确，扣2分</td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+</tr>
+<tr><td>95</td>
+<td>4</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>96</td>
+<td>4</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>2</td>
+<td class='reason' title='方位正确（角度写出或者不写出），长度不对，扣1分'>方位正确（角度写出或者不写出），长度不对，扣1分</td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+<td>2</td>
+<td class='reason' title='方位正确（角度写出或者不写出），长度不对，扣1分'>方位正确（角度写出或者不写出），长度不对，扣1分</td>
+<td class='ok'>是</td>
+<td class='ng'>否</td>
+</tr>
+<tr><td>97</td>
+<td>4</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+<td>2</td>
+<td class='reason' title='方位不对（角度写出），长度正确，扣1分'>方位不对（角度写出），长度正确，扣1分</td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>98</td>
+<td>4</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>99</td>
+<td>3</td>
+<td class='reason' title='1处位置写正确就得1分'>1处位置写正确就得1分</td>
+<td class='ok'>是</td>
+<td class='ng'>否</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>100</td>
+<td>4</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+</tr>
+<tr><td>101</td>
+<td>4</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>102</td>
+<td>2</td>
+<td class='reason' title='1处位置写正确就得1分'>1处位置写正确就得1分</td>
+<td class='ok'>是</td>
+<td class='ng'>否</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>1</td>
+<td class='reason' title='方位不对（角度未写出），长度正确，扣2分'>方位不对（角度未写出），长度正确，扣2分</td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+</tr>
+<tr><td>103</td>
+<td>4</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>104</td>
+<td>2</td>
+<td class='reason' title='1处位置写正确就得1分'>1处位置写正确就得1分</td>
+<td class='ok'>是</td>
+<td class='ng'>否</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>1</td>
+<td class='reason' title='方位不对（角度未写出），长度正确，扣2分'>方位不对（角度未写出），长度正确，扣2分</td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+</tr>
+<tr><td>105</td>
+<td>3</td>
+<td class='reason' title='1处位置写正确就得1分'>1处位置写正确就得1分</td>
+<td class='ok'>是</td>
+<td class='ng'>否</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>106</td>
+<td>4</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>107</td>
+<td>4</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>108</td>
+<td>4</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+</tr>
+<tr><td>109</td>
+<td>2</td>
+<td class='reason' title='1处位置写正确就得1分'>1处位置写正确就得1分</td>
+<td class='ok'>是</td>
+<td class='ng'>否</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>110</td>
+<td>4</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+<td>0</td>
+<td class='reason' title='方位偏差大，长度不对，不得分'>方位偏差大，长度不对，不得分</td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>111</td>
+<td>2</td>
+<td class='reason' title='1处位置写正确就得1分'>1处位置写正确就得1分</td>
+<td class='ok'>是</td>
+<td class='ng'>否</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+</tr>
+</tbody></table>
+<h3>题目 a5efe6aa54ce4126b273a331af1839c2#24+</h3>
+<p><b>评分规则摘要</b></p><ul>
+<li><b>采分点1</b>：正确画出主视图…；扣分条款：画错不得分…</li>
+<li><b>采分点2</b>：正确画出左视图…；扣分条款：画错不得分…</li>
+<li><b>采分点3</b>：正确画出俯视图…；扣分条款：画错不得分…</li>
+</ul>
+<div style='display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 14px;'>
+<div style='background:#fff;padding:10px 14px;border-radius:6px;box-shadow:0 1px 2px rgba(0,0,0,.08);min-width:120px;'><div style='font-weight:bold;margin-bottom:6px;'>采分点1</div><div style='font-size:12px;color:#666;'>得分一致 <span style='color:#2980b9;font-weight:bold;'>95%</span></div><div style='height:6px;background:#eee;border-radius:3px;overflow:hidden;margin:4px 0;'><div style='height:100%;width:95.34883720930233%;background:#3498db;'></div></div><div style='font-size:12px;color:#666;'>原因一致 <span style='color:#27ae60;font-weight:bold;'>95%</span></div><div style='height:6px;background:#eee;border-radius:3px;overflow:hidden;'><div style='height:100%;width:95.34883720930233%;background:#2ecc71;'></div></div><small style='color:#999;'>(有效n=43，失败2行)</small></div>
+<div style='background:#fff;padding:10px 14px;border-radius:6px;box-shadow:0 1px 2px rgba(0,0,0,.08);min-width:120px;'><div style='font-weight:bold;margin-bottom:6px;'>采分点2</div><div style='font-size:12px;color:#666;'>得分一致 <span style='color:#2980b9;font-weight:bold;'>100%</span></div><div style='height:6px;background:#eee;border-radius:3px;overflow:hidden;margin:4px 0;'><div style='height:100%;width:100.0%;background:#3498db;'></div></div><div style='font-size:12px;color:#666;'>原因一致 <span style='color:#27ae60;font-weight:bold;'>100%</span></div><div style='height:6px;background:#eee;border-radius:3px;overflow:hidden;'><div style='height:100%;width:100.0%;background:#2ecc71;'></div></div><small style='color:#999;'>(有效n=43，失败2行)</small></div>
+<div style='background:#fff;padding:10px 14px;border-radius:6px;box-shadow:0 1px 2px rgba(0,0,0,.08);min-width:120px;'><div style='font-weight:bold;margin-bottom:6px;'>采分点3</div><div style='font-size:12px;color:#666;'>得分一致 <span style='color:#2980b9;font-weight:bold;'>95%</span></div><div style='height:6px;background:#eee;border-radius:3px;overflow:hidden;margin:4px 0;'><div style='height:100%;width:95.34883720930233%;background:#3498db;'></div></div><div style='font-size:12px;color:#666;'>原因一致 <span style='color:#27ae60;font-weight:bold;'>95%</span></div><div style='height:6px;background:#eee;border-radius:3px;overflow:hidden;'><div style='height:100%;width:95.34883720930233%;background:#2ecc71;'></div></div><small style='color:#999;'>(有效n=43，失败2行)</small></div>
+</div>
+<table><thead><tr><th>行号</th>
+<th>采分点1得分</th><th>采分点1原因</th><th>得分一致</th><th>原因一致</th>
+<th>采分点2得分</th><th>采分点2原因</th><th>得分一致</th><th>原因一致</th>
+<th>采分点3得分</th><th>采分点3原因</th><th>得分一致</th><th>原因一致</th>
+</tr></thead><tbody>
+<tr><td>128</td>
+<td>-</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ok'>是</td>
+<td>-</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ok'>是</td>
+<td>-</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>129</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>130</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>131</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>132</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>133</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>134</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>135</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+</tr>
+<tr><td>136</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>137</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>138</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>139</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>140</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>141</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>142</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>143</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>144</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>145</td>
+<td>0</td>
+<td class='reason' title='画错不得分'>画错不得分</td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>146</td>
+<td>0</td>
+<td class='reason' title='画错不得分'>画错不得分</td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>0</td>
+<td class='reason' title='画错不得分'>画错不得分</td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>147</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>148</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>149</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>150</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>151</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>152</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>153</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>154</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>155</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>156</td>
+<td>-</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ok'>是</td>
+<td>-</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ok'>是</td>
+<td>-</td>
+<td class='reason'></td>
+<td class='ng'>否</td>
+<td class='ok'>是</td>
+</tr>
+<tr><td>157</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>3</td>
+<td class='reason'></td>
+<td class='ok'>是</td>
+<td class='ok'>是</td>
+<td>0</td>
+<td class='reason' title='画错不得分'>画错不得分</td>
+<td class='ng'>否</td>
+<td class='ng'>否</td>
+</tr>
+</tbody></table>
+</body></html>

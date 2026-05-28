@@ -1,0 +1,208 @@
+{
+  "stats": {
+    "model": "GPT 5.5",
+    "samples_dedup": 132,
+    "topics": 3,
+    "parse_fail_rows": 6,
+    "scored_instances": 460,
+    "micro_accuracy": 0.863,
+    "micro_cohen_kappa": 0.7794,
+    "micro_macro_f1": 0.7407,
+    "exact_sample_match_rate": 0.6667,
+    "exact_sample_match": 84,
+    "exact_sample_valid": 126,
+    "by_point": {
+      "采分点1": {
+        "n": 126,
+        "accuracy": 0.9365,
+        "cohen_kappa": 0.9061,
+        "macro_f1": 0.8705,
+        "mae": 0.127,
+        "score_agree": 118,
+        "reason_agree_rate": 0.0159,
+        "reason_agree": 2
+      },
+      "采分点2": {
+        "n": 126,
+        "accuracy": 0.8254,
+        "cohen_kappa": 0.6652,
+        "macro_f1": 0.4645,
+        "mae": 0.2937,
+        "score_agree": 104,
+        "reason_agree_rate": 0.0079,
+        "reason_agree": 1
+      },
+      "采分点3": {
+        "n": 126,
+        "accuracy": 0.7937,
+        "cohen_kappa": 0.6207,
+        "macro_f1": 0.4778,
+        "mae": 0.3651,
+        "score_agree": 100,
+        "reason_agree_rate": 0.0317,
+        "reason_agree": 4
+      },
+      "采分点4": {
+        "n": 41,
+        "accuracy": 0.9268,
+        "cohen_kappa": 0.6886,
+        "macro_f1": 0.8425,
+        "mae": 0.1463,
+        "score_agree": 38,
+        "reason_agree_rate": 0.0244,
+        "reason_agree": 1
+      },
+      "采分点5": {
+        "n": 41,
+        "accuracy": 0.9024,
+        "cohen_kappa": 0.6095,
+        "macro_f1": 0.8048,
+        "mae": 0.1951,
+        "score_agree": 37,
+        "reason_agree_rate": 0.0976,
+        "reason_agree": 4
+      }
+    },
+    "by_topic": {
+      "75442b9f41de4e7090f35b67a6c3d543#21+": {
+        "采分点1": {
+          "n": 41,
+          "accuracy": 0.8293,
+          "cohen_kappa": 0.3608
+        },
+        "采分点2": {
+          "n": 41,
+          "accuracy": 0.7561,
+          "cohen_kappa": 0.0639
+        },
+        "采分点3": {
+          "n": 41,
+          "accuracy": 0.6098,
+          "cohen_kappa": 0.052
+        },
+        "采分点4": {
+          "n": 41,
+          "accuracy": 0.9268,
+          "cohen_kappa": 0.6886
+        },
+        "采分点5": {
+          "n": 41,
+          "accuracy": 0.9024,
+          "cohen_kappa": 0.6095
+        }
+      },
+      "99d4d9cfdbb34e7b804940c545903992#9++": {
+        "采分点1": {
+          "n": 46,
+          "accuracy": 0.9783,
+          "cohen_kappa": 0.9682
+        },
+        "采分点2": {
+          "n": 46,
+          "accuracy": 0.7391,
+          "cohen_kappa": 0.128
+        },
+        "采分点3": {
+          "n": 46,
+          "accuracy": 0.8043,
+          "cohen_kappa": 0.3408
+        }
+      },
+      "a5efe6aa54ce4126b273a331af1839c2#24+": {
+        "采分点1": {
+          "n": 39,
+          "accuracy": 1.0,
+          "cohen_kappa": 1.0
+        },
+        "采分点2": {
+          "n": 39,
+          "accuracy": 1.0,
+          "cohen_kappa": 1.0
+        },
+        "采分点3": {
+          "n": 39,
+          "accuracy": 0.9744,
+          "cohen_kappa": 0.0
+        }
+      }
+    }
+  },
+  "differentiation": {
+    "n": 460,
+    "human_zero_pct": 6.7,
+    "model_zero_pct": 9.8,
+    "human_full_pct": 83.5,
+    "model_full_pct": 83.0,
+    "full_rate_gap_pp": -0.4,
+    "deduct_recall_pct": 51.6,
+    "false_full_pct": 38.7,
+    "false_full_count": 12,
+    "human_zero_count": 31,
+    "confusion": {
+      "both_zero": 16,
+      "both_full": 353,
+      "human0_model_full": 12,
+      "human_full_model0": 29
+    },
+    "by_point": {
+      "采分点1": {
+        "n": 126,
+        "human_zero_pct": 4.8,
+        "model_zero_pct": 5.6,
+        "human_full_pct": 74.6,
+        "model_full_pct": 73.0,
+        "deduct_recall_pct": 50.0,
+        "false_full_pct": 50.0,
+        "human_zero_count": 6
+      },
+      "采分点2": {
+        "n": 126,
+        "human_zero_pct": 3.2,
+        "model_zero_pct": 7.1,
+        "human_full_pct": 88.1,
+        "model_full_pct": 90.5,
+        "deduct_recall_pct": 25.0,
+        "false_full_pct": 50.0,
+        "human_zero_count": 4
+      },
+      "采分点3": {
+        "n": 126,
+        "human_zero_pct": 8.7,
+        "model_zero_pct": 12.7,
+        "human_full_pct": 84.9,
+        "model_full_pct": 84.9,
+        "deduct_recall_pct": 36.4,
+        "false_full_pct": 45.5,
+        "human_zero_count": 11
+      },
+      "采分点4": {
+        "n": 41,
+        "human_zero_pct": 9.8,
+        "model_zero_pct": 17.1,
+        "human_full_pct": 90.2,
+        "model_full_pct": 82.9,
+        "deduct_recall_pct": 100.0,
+        "false_full_pct": 0.0,
+        "human_zero_count": 4
+      },
+      "采分点5": {
+        "n": 41,
+        "human_zero_pct": 14.6,
+        "model_zero_pct": 14.6,
+        "human_full_pct": 85.4,
+        "model_full_pct": 85.4,
+        "deduct_recall_pct": 66.7,
+        "false_full_pct": 33.3,
+        "human_zero_count": 6
+      }
+    },
+    "verdict": "caution",
+    "verdict_notes": [
+      "模型满分率 83.0% 与人工 83.5% 接近，未见明显「全给满分」。",
+      "模型给出 0 分的比例 9.8% ≥ 人工 6.7%，说明有在扣分。",
+      "人工判 0 分时，模型也判 0 分的比例为 51.6%（扣分识别率）。",
+      "人工已扣为 0 分时，模型仍给满分的比例为 38.7%（乱给满分率）。"
+    ]
+  },
+  "sample_count": 132
+}

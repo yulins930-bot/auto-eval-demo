@@ -1,0 +1,47 @@
+{
+  "采分点1": {
+    "count": 121,
+    "count_failed": 11,
+    "score_agree": 90,
+    "score_agree_rate": 0.7438,
+    "reason_agree": 49,
+    "reason_total": 121,
+    "reason_agree_rate": 0.405
+  },
+  "采分点2": {
+    "count": 121,
+    "count_failed": 11,
+    "score_agree": 106,
+    "score_agree_rate": 0.876,
+    "reason_agree": 53,
+    "reason_total": 121,
+    "reason_agree_rate": 0.438
+  },
+  "采分点3": {
+    "count": 121,
+    "count_failed": 11,
+    "score_agree": 99,
+    "score_agree_rate": 0.8182,
+    "reason_agree": 46,
+    "reason_total": 121,
+    "reason_agree_rate": 0.3802
+  },
+  "采分点4": {
+    "count": 41,
+    "count_failed": 0,
+    "score_agree": 37,
+    "score_agree_rate": 0.9024,
+    "reason_agree": 37,
+    "reason_total": 41,
+    "reason_agree_rate": 0.9024
+  },
+  "采分点5": {
+    "count": 41,
+    "count_failed": 0,
+    "score_agree": 35,
+    "score_agree_rate": 0.8537,
+    "reason_agree": 35,
+    "reason_total": 41,
+    "reason_agree_rate": 0.8537
+  }
+}

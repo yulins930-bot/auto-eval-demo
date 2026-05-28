@@ -1,0 +1,3794 @@
+[
+  {
+    "row_index": 0,
+    "topic_id": "75442b9f41de4e7090f35b67a6c3d543#21+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/22/1500000100287292883/07360566600092_58edc074119b4539b2b5c35e83b601f9_95_524_1509_464.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点2": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点3": {
+      "human_score": 0.0,
+      "human_reason": "明显手画非圆规作图，不给分",
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点4": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点5": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    }
+  },
+  {
+    "row_index": 2,
+    "topic_id": "75442b9f41de4e7090f35b67a6c3d543#21+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/22/1500000100287292883/07360216200052_1650ce01febb4a78a0efc78e18aa2066_101_535_1534_470.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点2": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点3": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点4": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点5": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    }
+  },
+  {
+    "row_index": 4,
+    "topic_id": "75442b9f41de4e7090f35b67a6c3d543#21+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/22/1500000100287292883/07361201200162_526ad9b71cf24e51ae728ad12892e6b2_97_510_1544_524.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点2": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点3": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点4": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点5": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    }
+  },
+  {
+    "row_index": 6,
+    "topic_id": "75442b9f41de4e7090f35b67a6c3d543#21+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/22/1500000100287292883/07361471000192_9b93ac3329c146549bc4f525471d9099_97_528_1538_466.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点2": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点3": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点4": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点5": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    }
+  },
+  {
+    "row_index": 8,
+    "topic_id": "75442b9f41de4e7090f35b67a6c3d543#21+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/22/1500000100287292883/07362090900262_888e2ca70f4b4907b86ee7ff0e6b1ee2_95_510_1499_449.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点2": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点3": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点4": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点5": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    }
+  },
+  {
+    "row_index": 10,
+    "topic_id": "75442b9f41de4e7090f35b67a6c3d543#21+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/22/1500000100287292883/07361561400202_7dfffa45ff6b498a96f501bc499bd51c_99_435_1542_603.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点2": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点3": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点4": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点5": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    }
+  },
+  {
+    "row_index": 12,
+    "topic_id": "75442b9f41de4e7090f35b67a6c3d543#21+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/22/1500000100287292883/07362533100312_ffbe584dac304d2b863ba690590ff01c_97_524_1521_452.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点2": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点3": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点4": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点5": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    }
+  },
+  {
+    "row_index": 14,
+    "topic_id": "75442b9f41de4e7090f35b67a6c3d543#21+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/22/1500000100287292883/07361832100232_82ed03d8b5b04e0db86d2376abc08d06_92_526_1510_516.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点2": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点3": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点4": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点5": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    }
+  },
+  {
+    "row_index": 16,
+    "topic_id": "75442b9f41de4e7090f35b67a6c3d543#21+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/22/1500000100287292883/07413725600002_9425c74d109d4728813363fe39b12bd3_86_520_1543_501.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点2": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点3": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点4": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点5": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    }
+  },
+  {
+    "row_index": 18,
+    "topic_id": "75442b9f41de4e7090f35b67a6c3d543#21+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/22/1500000100287292883/07413905400022_9b82fb2ec97647e0a479c5f6a31c27fe_99_518_1482_501.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点2": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点3": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点4": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点5": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    }
+  },
+  {
+    "row_index": 20,
+    "topic_id": "75442b9f41de4e7090f35b67a6c3d543#21+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/22/1500000100287292883/07360924200132_54e113468b3b4625b2ac1562fef18ff3_97_510_1542_544.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点2": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点3": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点4": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点5": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    }
+  },
+  {
+    "row_index": 22,
+    "topic_id": "75442b9f41de4e7090f35b67a6c3d543#21+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/22/1500000100287292883/07360480200082_16ca4f6d541547b6b92d9992724702bb_95_516_1540_460.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点2": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点3": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点4": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点5": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    }
+  },
+  {
+    "row_index": 24,
+    "topic_id": "75442b9f41de4e7090f35b67a6c3d543#21+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/22/1500000100287292883/07362181400272_6edf4e4283c74f3b95edaff8afc5a24d_99_518_1501_443.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点2": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点3": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点4": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点5": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    }
+  },
+  {
+    "row_index": 26,
+    "topic_id": "75442b9f41de4e7090f35b67a6c3d543#21+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/22/1500000100287292883/07361739800222_2c1409bcb1774f83943b81c5e96d37b2_97_510_1261_478.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 0.0,
+      "human_reason": "P处画出头儿，不给分",
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点2": {
+      "human_score": 0.0,
+      "human_reason": "没有画出或者位置不对，不给分",
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点3": {
+      "human_score": 0.0,
+      "human_reason": "未作答",
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点4": {
+      "human_score": 0.0,
+      "human_reason": "未作答",
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点5": {
+      "human_score": 0.0,
+      "human_reason": "未作答",
+      "model_score": 2.0,
+      "model_reason": null
+    }
+  },
+  {
+    "row_index": 28,
+    "topic_id": "75442b9f41de4e7090f35b67a6c3d543#21+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/22/1500000100287292883/07361283400172_6a10b3d6da404dd9ad1de9a33e70b32c_95_512_1542_480.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 0.0,
+      "human_reason": "P处画出头儿，不给分",
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点2": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点3": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 0.0,
+      "model_reason": "图中未见任何圆规作图痕迹（如截取线段长度时留下的弧线），仅有直线段，不符合尺规作图要求。"
+    },
+    "采分点4": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点5": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    }
+  },
+  {
+    "row_index": 30,
+    "topic_id": "75442b9f41de4e7090f35b67a6c3d543#21+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/22/1500000100287292883/07362709000332_1d9e95ec15d5488ea61ed02d48e44951_97_516_1515_499.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点2": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点3": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点4": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点5": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    }
+  },
+  {
+    "row_index": 32,
+    "topic_id": "75442b9f41de4e7090f35b67a6c3d543#21+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/22/1500000100287292883/07361647100212_c0ea06be2cee407fa217b83fe6a3d8de_101_520_1503_443.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 0.0,
+      "human_reason": "P处画出头儿，不给分",
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点2": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点3": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点4": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点5": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    }
+  },
+  {
+    "row_index": 34,
+    "topic_id": "75442b9f41de4e7090f35b67a6c3d543#21+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/22/1500000100287292883/07360743500112_ed19866820184b019a9b4e2abb8b5f53_92_500_1537_486.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点2": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点3": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点4": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点5": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    }
+  },
+  {
+    "row_index": 36,
+    "topic_id": "75442b9f41de4e7090f35b67a6c3d543#21+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/22/1500000100287292883/07360393300072_ff59790d16874bb2acf8c4624c86dc05_92_522_1485_437.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点2": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点3": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点4": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点5": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    }
+  },
+  {
+    "row_index": 38,
+    "topic_id": "75442b9f41de4e7090f35b67a6c3d543#21+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/22/1500000100287292883/07360122600042_a91db81e25e24f348b89eb29a73c7d63_82_504_1408_658.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点2": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点3": {
+      "human_score": 0.0,
+      "human_reason": "小弧线位置不符，不给分",
+      "model_score": 0.0,
+      "model_reason": "图中未保留截取线段BC时所需的圆规作图痕迹（小弧线）。"
+    },
+    "采分点4": {
+      "human_score": 0.0,
+      "human_reason": "点C位置不符",
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点5": {
+      "human_score": 0.0,
+      "human_reason": "没有画出或者位置不对，不给分",
+      "model_score": 2.0,
+      "model_reason": null
+    }
+  },
+  {
+    "row_index": 40,
+    "topic_id": "75442b9f41de4e7090f35b67a6c3d543#21+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/22/1500000100287292883/07362271100282_e30b31e35f954adc99d8a0ce1e2a0154_95_502_1530_581.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点2": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点3": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点4": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点5": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    }
+  },
+  {
+    "row_index": 42,
+    "topic_id": "75442b9f41de4e7090f35b67a6c3d543#21+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/22/1500000100287292883/07360296400062_b188205601a14f5d894eee74995a7031_92_495_1547_454.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点2": {
+      "human_score": 0.0,
+      "human_reason": "明显没有用直尺作图，不给分",
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点3": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点4": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点5": {
+      "human_score": 0.0,
+      "human_reason": "没有画出或者位置不对，不给分",
+      "model_score": 2.0,
+      "model_reason": null
+    }
+  },
+  {
+    "row_index": 44,
+    "topic_id": "75442b9f41de4e7090f35b67a6c3d543#21+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/22/1500000100287292883/07362005400252_dc79b9fa1d1349bab3a8bc7ea2e9fbf1_97_533_1538_465.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点2": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点3": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点4": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点5": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    }
+  },
+  {
+    "row_index": 46,
+    "topic_id": "75442b9f41de4e7090f35b67a6c3d543#21+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/22/1500000100287292883/07360833200122_eedc36b005d645b787e544aeba907b91_95_510_1544_453.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 0.0,
+      "human_reason": "P处画出头儿，不给分",
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点2": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点3": {
+      "human_score": 0.0,
+      "human_reason": "小弧线位置不符，不给分",
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点4": {
+      "human_score": 0.0,
+      "human_reason": "点C位置不符",
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点5": {
+      "human_score": 0.0,
+      "human_reason": "没有画出或者位置不对，不给分",
+      "model_score": 2.0,
+      "model_reason": null
+    }
+  },
+  {
+    "row_index": 48,
+    "topic_id": "75442b9f41de4e7090f35b67a6c3d543#21+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/22/1500000100287292883/07362801600342_6d673e4ea0d741fda4462e38671c3194_95_514_1503_497.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点2": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点3": {
+      "human_score": 0.0,
+      "human_reason": "明显手画非圆规作图，不给分",
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点4": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点5": {
+      "human_score": 0.0,
+      "human_reason": "没有画出或者位置不对，不给分",
+      "model_score": 2.0,
+      "model_reason": null
+    }
+  },
+  {
+    "row_index": 50,
+    "topic_id": "75442b9f41de4e7090f35b67a6c3d543#21+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/22/1500000100287292883/07362622200322_559c7eb4c2c541c98012161d6e45882c_95_502_1486_443.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点2": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点3": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点4": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点5": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    }
+  },
+  {
+    "row_index": 52,
+    "topic_id": "75442b9f41de4e7090f35b67a6c3d543#21+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/22/1500000100287292883/09110855200002_867d77817c0c4be1912861b46c2eaea3_90_460_1520_567.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点2": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点3": {
+      "human_score": 0.0,
+      "human_reason": "明显手画非圆规作图，不给分",
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点4": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点5": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    }
+  },
+  {
+    "row_index": 54,
+    "topic_id": "75442b9f41de4e7090f35b67a6c3d543#21+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/22/1500000100287292883/07355856300012_e4f54a24c7bc4204a45710159f1b9506_90_510_1510_484.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点2": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点3": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点4": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点5": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    }
+  },
+  {
+    "row_index": 56,
+    "topic_id": "75442b9f41de4e7090f35b67a6c3d543#21+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/22/1500000100287292883/07361921700242_a1ced5c6539844c9a21f95ca162b0cab_97_535_1546_426.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点2": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点3": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点4": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点5": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    }
+  },
+  {
+    "row_index": 58,
+    "topic_id": "75442b9f41de4e7090f35b67a6c3d543#21+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/22/1500000100287292883/07362885400352_b9c72c15a23a4f939e6868b9560f1197_99_535_1540_441.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点2": {
+      "human_score": 0.0,
+      "human_reason": "明显没有用直尺作图，不给分",
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点3": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点4": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点5": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    }
+  },
+  {
+    "row_index": 60,
+    "topic_id": "75442b9f41de4e7090f35b67a6c3d543#21+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/22/1500000100287292883/07355769700002_7b4815501c7e4f0aa261f4b501833a1e_99_528_1517_487.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点2": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点3": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点4": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点5": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    }
+  },
+  {
+    "row_index": 62,
+    "topic_id": "75442b9f41de4e7090f35b67a6c3d543#21+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/22/1500000100287292883/07361375700182_36e977f02242471b8cd927192988b69a_101_522_1507_425.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 0.0,
+      "human_reason": "P处画出头儿，不给分",
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点2": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点3": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点4": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点5": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    }
+  },
+  {
+    "row_index": 64,
+    "topic_id": "75442b9f41de4e7090f35b67a6c3d543#21+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/22/1500000100287292883/07413813900012_3f1ae753a8194c1cb83ce1fd45ff3405_97_512_1540_447.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 0.0,
+      "human_reason": "P处画出头儿，不给分",
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点2": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点3": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点4": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点5": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    }
+  },
+  {
+    "row_index": 66,
+    "topic_id": "75442b9f41de4e7090f35b67a6c3d543#21+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/22/1500000100287292883/07360033700032_bed091a93aae464aaa3c6c12c6697f6e_101_528_1540_450.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点2": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点3": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点4": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点5": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    }
+  },
+  {
+    "row_index": 68,
+    "topic_id": "75442b9f41de4e7090f35b67a6c3d543#21+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/22/1500000100287292883/09110949400012_ee6aac64e2e04bb0bb03b373a36d268c_97_510_1495_445.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点2": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点3": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点4": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点5": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    }
+  },
+  {
+    "row_index": 70,
+    "topic_id": "75442b9f41de4e7090f35b67a6c3d543#21+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/22/1500000100287292883/07361100500152_7a3ae22e2d3549888d78fedd568e4d74_99_531_1497_472.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点2": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点3": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点4": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点5": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    }
+  },
+  {
+    "row_index": 72,
+    "topic_id": "75442b9f41de4e7090f35b67a6c3d543#21+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/22/1500000100287292883/07361015000142_8403d4a2318e4de18d780d30794e2655_99_512_1511_503.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点2": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点3": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点4": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点5": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    }
+  },
+  {
+    "row_index": 74,
+    "topic_id": "75442b9f41de4e7090f35b67a6c3d543#21+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/22/1500000100287292883/07355943800022_11e5ca4cad0941a98efd4cd8f79b54cc_97_510_1509_449.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点2": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点3": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点4": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点5": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    }
+  },
+  {
+    "row_index": 76,
+    "topic_id": "75442b9f41de4e7090f35b67a6c3d543#21+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/22/1500000100287292883/07362358900292_4adbfb151b474b62a919badd6894ffb7_99_526_1517_460.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点2": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点3": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点4": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点5": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    }
+  },
+  {
+    "row_index": 78,
+    "topic_id": "75442b9f41de4e7090f35b67a6c3d543#21+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/22/1500000100287292883/07360661200102_fd180d10ef0d4e62918d9b57f28a30f4_95_516_1523_439.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点2": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点3": {
+      "human_score": 0.0,
+      "human_reason": "明显手画非圆规作图，不给分",
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点4": {
+      "human_score": 0.0,
+      "human_reason": "没有写明字母C，不给分",
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点5": {
+      "human_score": 0.0,
+      "human_reason": "没有写明点C",
+      "model_score": 2.0,
+      "model_reason": null
+    }
+  },
+  {
+    "row_index": 80,
+    "topic_id": "75442b9f41de4e7090f35b67a6c3d543#21+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/22/1500000100287292883/07362447200302_cef3f6e2e9ff42beb0865afa165a43d8_97_506_1521_486.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点2": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点3": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点4": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    },
+    "采分点5": {
+      "human_score": 2.0,
+      "human_reason": null,
+      "model_score": 2.0,
+      "model_reason": null
+    }
+  },
+  {
+    "row_index": 82,
+    "topic_id": "99d4d9cfdbb34e7b804940c545903992#9++",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/19/2300000001000175950/17190780800012_d65c9f271fa24e92a4b77162fd959f8f_102_1133_1457_726.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 4.0,
+      "human_reason": null,
+      "model_score": 4.0,
+      "model_reason": "图中已标注“优优家”、“书店”、“公园”、“学校”四个地点，名称正确且位置合理，得满分。"
+    },
+    "采分点2": {
+      "human_score": 2.0,
+      "human_reason": "方位不对（角度写出），长度正确，扣1分",
+      "model_score": 3.0,
+      "model_reason": "书店到公园的线段方位（东偏北30°）标注正确，长度比例符合题意，得满分。"
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "公园到学校的线段方位（西偏北45°）标注正确，长度比例符合题意，得满分。"
+    }
+  },
+  {
+    "row_index": 83,
+    "topic_id": "99d4d9cfdbb34e7b804940c545903992#9++",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/19/2300000001000175950/17193268500292_a295babbfff645d08b380d18f2aedb24_103_1132_1457_723.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 4.0,
+      "human_reason": null,
+      "model_score": 4.0,
+      "model_reason": "四个地点名称（家、书店、公园、学校）均已标注，得满分。"
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "书店到公园的线段方位（东偏北30°）和长度（100m）均符合要求，得满分。"
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "公园到学校的线段方位（西偏北45°）和长度（200m）均符合要求，得满分。"
+    }
+  },
+  {
+    "row_index": 84,
+    "topic_id": "99d4d9cfdbb34e7b804940c545903992#9++",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/19/2300000001000175950/17191406000082_74fdc7a7aacf40a5af7ceed59bc74134_104_1131_1458_722.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 2.0,
+      "human_reason": "缺少家、公园的位置",
+      "model_score": 4.0,
+      "model_reason": "已正确标注“书店”、“公园”、“学校”及起点“家”（图中虽未显式写出“家”，但根据路线逻辑，起点即为家，且其余三个地点名称标注正确，符合要求）。"
+    },
+    "采分点2": {
+      "human_score": 2.0,
+      "human_reason": "方位正确（角度写出或者不写出），长度不对，扣1分",
+      "model_score": 3.0,
+      "model_reason": "书店到公园的线段方位（东偏北30°）及长度比例（100m相对于300m的比例）绘制准确。"
+    },
+    "采分点3": {
+      "human_score": 2.0,
+      "human_reason": "方位正确（角度写出或者不写出），长度不对，扣1分",
+      "model_score": 3.0,
+      "model_reason": "公园到学校的线段方位（西偏北45°）及长度比例（200m相对于300m的比例）绘制准确。"
+    }
+  },
+  {
+    "row_index": 85,
+    "topic_id": "99d4d9cfdbb34e7b804940c545903992#9++",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/19/2300000001000175950/17191227400062_20fce4af1c7a43cbbb4db18c67aff8bf_103_1131_1456_723.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 4.0,
+      "human_reason": null,
+      "model_score": 4.0,
+      "model_reason": "四个地点名称（优优家、书店、公园、学校）均已标注，得满分。"
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "书店到公园的线段方位（东偏北30°）和长度（100m）标注正确，得满分。"
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "公园到学校的线段方位（西偏北45°）和长度（200m）标注正确，得满分。"
+    }
+  },
+  {
+    "row_index": 86,
+    "topic_id": "99d4d9cfdbb34e7b804940c545903992#9++",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/19/2300000001000175950/17194063200382_bf6a8dfc31ee4bd195933f6b09afd4cb_98_1132_1456_722.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 3.0,
+      "human_reason": "缺少家的位置",
+      "model_score": 4.0,
+      "model_reason": "四个地点名称（家、书店、公园、学校）均已正确标注。"
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "书店到公园的线段方位（东偏北30°）和长度（100m）均正确。"
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "公园到学校的线段方位（西偏北45°）和长度（200m）均正确。"
+    }
+  },
+  {
+    "row_index": 87,
+    "topic_id": "99d4d9cfdbb34e7b804940c545903992#9++",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/19/2300000001000175950/17191671600112_cf6c1edae7c048b98ceaf7c4c9c66e4e_98_1134_1457_722.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 2.0,
+      "human_reason": "缺少家、书店的位置",
+      "model_score": 4.0,
+      "model_reason": "学生正确标注了“家”、“书店”、“公园”、“学校”四个地点名称，得满分。"
+    },
+    "采分点2": {
+      "human_score": 2.0,
+      "human_reason": "方位正确（角度写出或者不写出），长度不对，扣1分",
+      "model_score": 3.0,
+      "model_reason": "学生画出了书店到公园的线段，方位（东偏北30°）和长度比例基本符合题意，得满分。"
+    },
+    "采分点3": {
+      "human_score": 2.0,
+      "human_reason": "方位正确（角度写出或者不写出），长度不对，扣1分",
+      "model_score": 3.0,
+      "model_reason": "学生画出了公园到学校的线段，方位（西偏北45°）和长度比例基本符合题意，得满分。"
+    }
+  },
+  {
+    "row_index": 88,
+    "topic_id": "99d4d9cfdbb34e7b804940c545903992#9++",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/19/2300000001000175950/17191047900042_a73cac51317c427196a0e38f088afa3c_106_1130_1457_726.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 4.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "题目要求补全路线图，图中已标出“家”、“书店”（隐含在300m终点处）、“公园”、“学校”四个位置，但未明确写出“书店”和“公园”的文字标签，扣1分。"
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "正确画出了书店到公园的线段，方位（东偏北30°）和长度（100m）均符合要求。"
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "正确画出了公园到学校的线段，方位（西偏北45°）和长度（200m）均符合要求。"
+    }
+  },
+  {
+    "row_index": 89,
+    "topic_id": "99d4d9cfdbb34e7b804940c545903992#9++",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/19/2300000001000175950/17190869600022_8f3741c6bf234edc801d3b98210f8414_105_1128_1458_719.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 1.0,
+      "human_reason": "缺少家、书店、公园的位置",
+      "model_score": 3.0,
+      "model_reason": "图中已标出“书店”、“公园”、“学校”，但未标出起点“家”，故扣1分。"
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "书店到公园的线段方位（东偏北30°）和长度（100m，比例尺对应）均正确。"
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "公园到学校的线段方位（西偏北45°）和长度（200m，比例尺对应）均正确。"
+    }
+  },
+  {
+    "row_index": 90,
+    "topic_id": "99d4d9cfdbb34e7b804940c545903992#9++",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/19/2300000001000175950/17191583200102_c9ba639d6cbc4e66987fd3ac20c93a1a_97_1138_1455_713.jpg",
+    "parse_failed": true,
+    "fail_reason": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)",
+    "采分点1": {
+      "human_score": 4.0,
+      "human_reason": null,
+      "model_score": null,
+      "model_reason": null
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": null,
+      "model_reason": null
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": null,
+      "model_reason": null
+    }
+  },
+  {
+    "row_index": 91,
+    "topic_id": "99d4d9cfdbb34e7b804940c545903992#9++",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/19/2300000001000175950/17190693400002_be3298d3fbdc4978af85215722af0aab_102_1130_1457_721.jpg",
+    "parse_failed": true,
+    "fail_reason": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)",
+    "采分点1": {
+      "human_score": 2.0,
+      "human_reason": "缺少家、书店的位置",
+      "model_score": null,
+      "model_reason": null
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": null,
+      "model_reason": null
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": null,
+      "model_reason": null
+    }
+  },
+  {
+    "row_index": 92,
+    "topic_id": "99d4d9cfdbb34e7b804940c545903992#9++",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/19/2300000001000175950/17193706700342_eaab210694fa40da8b55a521dfb32624_104_1130_1456_725.jpg",
+    "parse_failed": true,
+    "fail_reason": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)",
+    "采分点1": {
+      "human_score": 4.0,
+      "human_reason": null,
+      "model_score": null,
+      "model_reason": null
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": null,
+      "model_reason": null
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": null,
+      "model_reason": null
+    }
+  },
+  {
+    "row_index": 93,
+    "topic_id": "99d4d9cfdbb34e7b804940c545903992#9++",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/19/2300000001000175950/17192738300232_da8b9cef67844ea4bfe517e5c97a097d_103_1131_1456_745.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 3.0,
+      "human_reason": "缺少家的位置",
+      "model_score": 4.0,
+      "model_reason": "图中已正确标注“家”、“书店”、“公园”、“学校”四个地点名称。"
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "书店到公园的线段方位（东偏北30°）和长度（100m，对应图示比例）均正确。"
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "公园到学校的线段方位（西偏北45°）和长度（200m，对应图示比例）均正确。"
+    }
+  },
+  {
+    "row_index": 94,
+    "topic_id": "99d4d9cfdbb34e7b804940c545903992#9++",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/19/2300000001000175950/17190958000032_416fd0396ab442eb930907893f935150_105_1131_1456_722.jpg",
+    "parse_failed": true,
+    "fail_reason": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)",
+    "采分点1": {
+      "human_score": 4.0,
+      "human_reason": null,
+      "model_score": null,
+      "model_reason": null
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": null,
+      "model_reason": null
+    },
+    "采分点3": {
+      "human_score": 2.0,
+      "human_reason": "方位正确（角度未写出），长度正确，扣1分",
+      "model_score": null,
+      "model_reason": null
+    }
+  },
+  {
+    "row_index": 95,
+    "topic_id": "99d4d9cfdbb34e7b804940c545903992#9++",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/19/2300000001000175950/17191493600092_43509c700a024d85ad6c16e2cb0bf58d_100_1113_1457_742.jpg",
+    "parse_failed": true,
+    "fail_reason": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)",
+    "采分点1": {
+      "human_score": 4.0,
+      "human_reason": null,
+      "model_score": null,
+      "model_reason": null
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": null,
+      "model_reason": null
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": null,
+      "model_reason": null
+    }
+  },
+  {
+    "row_index": 96,
+    "topic_id": "99d4d9cfdbb34e7b804940c545903992#9++",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/19/2300000001000175950/17192378100192_1d8ddac864bd4132a7ae5534d751c34d_97_1130_1457_724.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 4.0,
+      "human_reason": null,
+      "model_score": 4.0,
+      "model_reason": "图中已标注“家”、“书店”、“公园”、“学校”四个地点名称，均正确。"
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "书店到公园的线段方位（东偏北30°）和长度（100m，对应图例）均符合要求。"
+    },
+    "采分点3": {
+      "human_score": 2.0,
+      "human_reason": "方位不对（角度写出），长度正确，扣1分",
+      "model_score": 3.0,
+      "model_reason": "公园到学校的线段方位（西偏北45°）和长度（200m，对应图例）均符合要求。"
+    }
+  },
+  {
+    "row_index": 97,
+    "topic_id": "99d4d9cfdbb34e7b804940c545903992#9++",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/19/2300000001000175950/17191760800122_c8b9d5d77ccd496d92ac98a81c4b17c7_101_1131_1457_722.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 3.0,
+      "human_reason": "缺少家的位置",
+      "model_score": 4.0,
+      "model_reason": "学生正确标注了“家”（起点）、“书店”、“公园”、“学校”四个地点名称，得4分。"
+    },
+    "采分点2": {
+      "human_score": 0.0,
+      "human_reason": "方位偏差大，长度不对，不得分",
+      "model_score": 1.0,
+      "model_reason": "书店到公园的方位要求是“东偏北30°”，学生画成了“东偏北45°”（图中明确标注了45°），且长度标注为100m，方位偏差较大，扣2分，得1分。"
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 1.0,
+      "model_reason": "公园到学校的方位要求是“西偏北45°”，学生画出的方位明显偏向正北方向，且角度标注混乱，方位偏差大，扣2分，得1分。"
+    }
+  },
+  {
+    "row_index": 98,
+    "topic_id": "99d4d9cfdbb34e7b804940c545903992#9++",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/19/2300000001000175950/17194508800432_1c929eec86ab44ae8fa32f831789d2d7_106_1132_1456_721.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 4.0,
+      "human_reason": null,
+      "model_score": 4.0,
+      "model_reason": "四个地点名称（优优家、书店、公园、学校）均已标注正确。"
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "书店到公园的线段方位（东偏北30°）和长度（100m）标注正确。"
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "公园到学校的线段方位（西偏北45°）和长度（200m）标注正确。"
+    }
+  },
+  {
+    "row_index": 99,
+    "topic_id": "99d4d9cfdbb34e7b804940c545903992#9++",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/19/2300000001000175950/17192913200252_1618aad6e9e4412fa171c853373d03db_103_1130_1455_722.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 3.0,
+      "human_reason": "缺少家的位置",
+      "model_score": 4.0,
+      "model_reason": "图中已标出“书店”、“公园”、“学校”三个地点，且起点处隐含了“家”，四个位置均已明确。"
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "书店到公园的线段方位（东偏北30°）和长度（100m）绘制正确。"
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "公园到学校的线段方位（西偏北45°）和长度（200m）绘制正确。"
+    }
+  },
+  {
+    "row_index": 100,
+    "topic_id": "99d4d9cfdbb34e7b804940c545903992#9++",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/19/2300000001000175950/17192025000152_3078c80bc0ab4e3b9e840ea0fc2309fe_102_1135_1456_723.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 4.0,
+      "human_reason": null,
+      "model_score": 4.0,
+      "model_reason": "学生正确标注了“优优家”、“书店”、“公园”、“学校”四个地点名称，得满分。"
+    },
+    "采分点2": {
+      "human_score": 2.0,
+      "human_reason": "方位正确（角度写出或者不写出），长度不对，扣1分",
+      "model_score": 3.0,
+      "model_reason": "学生正确画出了书店到公园的线段，且方位（东偏北30°）和长度（100m）标注准确，得满分。"
+    },
+    "采分点3": {
+      "human_score": 2.0,
+      "human_reason": "方位正确（角度写出或者不写出），长度不对，扣1分",
+      "model_score": 3.0,
+      "model_reason": "学生正确画出了公园到学校的线段，且方位（西偏北45°）和长度（200m）标注准确，得满分。"
+    }
+  },
+  {
+    "row_index": 101,
+    "topic_id": "99d4d9cfdbb34e7b804940c545903992#9++",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/19/2300000001000175950/17193001700262_6a9c74e0d6be4e2e8be0cd02b3e4c84a_103_1131_1457_721.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 4.0,
+      "human_reason": null,
+      "model_score": 4.0,
+      "model_reason": "四个地点名称（优优家、书店、公园、学校）均已标注，得4分。"
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "书店到公园的线段方位（东偏北30°）和长度（100m）标注正确，得3分。"
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "公园到学校的线段方位（西偏北45°）和长度（200m）标注正确，得3分。"
+    }
+  },
+  {
+    "row_index": 102,
+    "topic_id": "99d4d9cfdbb34e7b804940c545903992#9++",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/19/2300000001000175950/17193444400312_07c2205aaab4438690be1db20d729dbc_103_1131_1457_725.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 2.0,
+      "human_reason": "缺少家、公园的位置",
+      "model_score": 3.0,
+      "model_reason": "图中缺失“家”和“公园”的文字标注，扣1分。"
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": null
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 0.0,
+      "model_reason": "未画出公园到学校的线段，且方位和长度均不符合题意。"
+    }
+  },
+  {
+    "row_index": 103,
+    "topic_id": "99d4d9cfdbb34e7b804940c545903992#9++",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/19/2300000001000175950/17192469600202_516ba15387e14ae7a086528482d6c799_98_1132_1458_721.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 4.0,
+      "human_reason": null,
+      "model_score": 4.0,
+      "model_reason": "图中已正确标注“家”、“书店”、“公园”、“学校”四个地点名称，得满分。"
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "书店到公园的线段方位（东偏北30°）及长度（100m，对应比例尺）绘制正确，得满分。"
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "公园到学校的线段方位（西偏北45°）及长度（200m，对应比例尺）绘制正确，得满分。"
+    }
+  },
+  {
+    "row_index": 104,
+    "topic_id": "99d4d9cfdbb34e7b804940c545903992#9++",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/19/2300000001000175950/17192646900222_c85f17b18ef94490b3aeed032887699e_99_1138_1455_709.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 2.0,
+      "human_reason": "缺少家、书店的位置",
+      "model_score": 2.0,
+      "model_reason": "学生仅标注了“公园”和“学校”，未标注“家”和“书店”，四个地点仅标注了两个，故得2分。"
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "学生画出了书店到公园的线段，方位和长度符合比例要求，得3分。"
+    },
+    "采分点3": {
+      "human_score": 0.0,
+      "human_reason": "方位偏差大，长度不对，不得分",
+      "model_score": 1.0,
+      "model_reason": "学生画出了公园到学校的线段，但方位明显错误（题目要求西偏北45°，学生画成了东偏北方向），且长度比例不准确，扣2分，得1分。"
+    }
+  },
+  {
+    "row_index": 105,
+    "topic_id": "99d4d9cfdbb34e7b804940c545903992#9++",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/19/2300000001000175950/17192826300242_c0d41d9d50cb4354a89c7ff4830914c8_101_1131_1456_723.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 3.0,
+      "human_reason": "缺少书店的位置",
+      "model_score": 4.0,
+      "model_reason": "学生正确标注了“优优家”、“书店”、“公园”、“学校”四个地点名称，得满分。"
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "学生正确画出了从书店到公园的线段，方位（东偏北30°）和长度（100m）标注准确，得满分。"
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "学生正确画出了从公园到学校的线段，方位（西偏北45°）和长度（200m）标注准确，得满分。"
+    }
+  },
+  {
+    "row_index": 106,
+    "topic_id": "99d4d9cfdbb34e7b804940c545903992#9++",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/19/2300000001000175950/17191135600052_4f5b2cf36a134075a2f682bea89ab40c_93_1131_1457_722.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 4.0,
+      "human_reason": null,
+      "model_score": 4.0,
+      "model_reason": "四个地点名称（优优家、书店、公园、学校）均已标注，得4分。"
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "书店到公园的线段方位（东偏北30°）和长度（100m）均正确，得3分。"
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "公园到学校的线段方位（西偏北45°）和长度（200m）均正确，得3分。"
+    }
+  },
+  {
+    "row_index": 107,
+    "topic_id": "99d4d9cfdbb34e7b804940c545903992#9++",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/19/2300000001000175950/17191937000142_2ff89d1f773b47c0aced6964fb369c13_101_1133_1458_723.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 2.0,
+      "human_reason": "缺少家、书店的位置",
+      "model_score": 4.0,
+      "model_reason": "图中已正确标注“家”、“书店”、“公园”、“学校”四个地点名称。"
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "书店到公园的线段方位（东偏北30°）和长度（100m）标注正确，且画图规范。"
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "公园到学校的线段方位（西偏北45°）和长度（200m）标注正确，且画图规范。"
+    }
+  },
+  {
+    "row_index": 108,
+    "topic_id": "99d4d9cfdbb34e7b804940c545903992#9++",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/19/2300000001000175950/17193975300372_099a594cf0c843bb9b7da3386f85172c_102_1133_1457_722.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 2.0,
+      "human_reason": "缺少家、书店的位置",
+      "model_score": 4.0,
+      "model_reason": "已正确标出“家”、“书店”、“公园”、“学校”四个地点名称。"
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "已正确画出从家到书店（300m）以及书店到公园（100m，东偏北30°）的线段，方位与长度均符合要求。"
+    },
+    "采分点3": {
+      "human_score": 0.0,
+      "human_reason": "方位偏差大，长度不对，不得分",
+      "model_score": 3.0,
+      "model_reason": "已正确画出从公园到学校（200m，西偏北45°）的线段，方位与长度均符合要求。"
+    }
+  },
+  {
+    "row_index": 109,
+    "topic_id": "99d4d9cfdbb34e7b804940c545903992#9++",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/19/2300000001000175950/17193622500332_0ab1b6cdd4f9412b9466a3f2a1b0a54f_103_1130_1456_722.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 2.0,
+      "human_reason": "缺少家、书店的位置",
+      "model_score": 3.0,
+      "model_reason": "图中已标出“书店”、“公园”、“学校”，但未标出起点“家”，故扣1分。"
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "书店到公园的线段方位（东偏北30°）和长度（100m）标注正确，得满分。"
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "公园到学校的线段方位（西偏北45°）和长度（200m）标注正确，得满分。"
+    }
+  },
+  {
+    "row_index": 110,
+    "topic_id": "99d4d9cfdbb34e7b804940c545903992#9++",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/19/2300000001000175950/17194241100402_6f11e52deae24045b039112283bc8faa_103_1132_1455_710.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 4.0,
+      "human_reason": null,
+      "model_score": 4.0,
+      "model_reason": "四个地点名称（家、书店、公园、学校）均已标注正确。"
+    },
+    "采分点2": {
+      "human_score": 2.0,
+      "human_reason": "方位正确（角度写出或者不写出），长度不对，扣1分",
+      "model_score": 3.0,
+      "model_reason": "书店到公园的线段方位（东偏北30°）和长度比例关系处理正确。"
+    },
+    "采分点3": {
+      "human_score": 0.0,
+      "human_reason": "方位偏差大，长度不对，不得分",
+      "model_score": 3.0,
+      "model_reason": "公园到学校的线段方位（西偏北45°）和长度比例关系处理正确。"
+    }
+  },
+  {
+    "row_index": 111,
+    "topic_id": "99d4d9cfdbb34e7b804940c545903992#9++",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/19/2300000001000175950/17194689600452_8a2554612c7440b69fe10c530bb5daca_102_1136_1455_721.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 2.0,
+      "human_reason": "缺少家、书店的位置",
+      "model_score": 4.0,
+      "model_reason": "已正确标出“家”、“书店”、“公园”、“学校”四个地点名称。"
+    },
+    "采分点2": {
+      "human_score": 1.0,
+      "human_reason": "方位不对（角度未写出），长度正确，扣2分",
+      "model_score": 3.0,
+      "model_reason": "已正确画出从书店到公园的线段，方位和长度符合比例要求。"
+    },
+    "采分点3": {
+      "human_score": 1.0,
+      "human_reason": "方位不对（角度未写出），长度正确，扣2分",
+      "model_score": 3.0,
+      "model_reason": "已正确画出从公园到学校的线段，方位和长度符合比例要求。"
+    }
+  },
+  {
+    "row_index": 112,
+    "topic_id": "99d4d9cfdbb34e7b804940c545903992#9++",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/19/2300000001000175950/17192289000182_5500903951f546d09840dbd570d1d2f3_100_1132_1459_722.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 2.0,
+      "human_reason": "缺少家、书店的位置",
+      "model_score": 4.0,
+      "model_reason": "图中已标出“书店”、“公园”、“学校”三个地点，且起点处隐含了“家”，四个位置均已体现，得满分。"
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "书店到公园的线段方位（东偏北30°）和长度（100m，对应图例比例）均正确，得满分。"
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "公园到学校的线段方位（西偏北45°）和长度（200m，对应图例比例）均正确，得满分。"
+    }
+  },
+  {
+    "row_index": 113,
+    "topic_id": "99d4d9cfdbb34e7b804940c545903992#9++",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/19/2300000001000175950/17194419800422_845053b1c9ce4c5ca19cfceabeabf28f_98_1134_1457_723.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 3.0,
+      "human_reason": "缺少家的位置",
+      "model_score": 4.0,
+      "model_reason": "图中已标注“家”（起点）、“书店”、“公园”、“学校”四个地点名称，均正确。"
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "书店到公园的线段方位（东偏北30°）及长度（100m，对应图例比例）绘制正确。"
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "公园到学校的线段方位（西偏北45°）及长度（200m，对应图例比例）绘制正确。"
+    }
+  },
+  {
+    "row_index": 114,
+    "topic_id": "99d4d9cfdbb34e7b804940c545903992#9++",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/19/2300000001000175950/17192112700162_5d7149ab23fc424bbdc86185dec8b865_100_1131_1459_722.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 4.0,
+      "human_reason": null,
+      "model_score": 4.0,
+      "model_reason": "图中已标注“优优家”、“书店”、“公园”、“学校”四个地点名称，均正确。"
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "书店到公园的线段方位（东偏北30°）和长度（100m）标注正确。"
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "公园到学校的线段方位（西偏北45°）和长度（200m）标注正确。"
+    }
+  },
+  {
+    "row_index": 115,
+    "topic_id": "99d4d9cfdbb34e7b804940c545903992#9++",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/19/2300000001000175950/17193088500272_8d5ddc6083fb46d49f9307d007f98aed_102_1131_1457_722.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 3.0,
+      "human_reason": "缺少家的位置",
+      "model_score": 4.0,
+      "model_reason": "图中已正确标注“家”、“书店”、“公园”、“学校”四个地点名称。"
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "书店到公园的线段方位（东偏北30°）及长度（100m）标注正确。"
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "公园到学校的线段方位（西偏北45°）及长度（200m）标注正确。"
+    }
+  },
+  {
+    "row_index": 116,
+    "topic_id": "99d4d9cfdbb34e7b804940c545903992#9++",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/19/2300000001000175950/17193798700352_0e16f8c211ec444cb4637c553906f386_99_1131_1458_725.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 3.0,
+      "human_reason": "缺少家的位置",
+      "model_score": 4.0,
+      "model_reason": "正确标出了“家”（起点）、“书店”、“公园”、“学校”四个地点名称。"
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "正确画出了书店到公园的线段，方位（东偏北30°）和长度（100m）均符合要求。"
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "正确画出了公园到学校的线段，方位（西偏北45°）和长度（200m）均符合要求。"
+    }
+  },
+  {
+    "row_index": 117,
+    "topic_id": "99d4d9cfdbb34e7b804940c545903992#9++",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/19/2300000001000175950/17194331300412_fdc7020ed3814b2fba003d001d04fec1_101_1130_1456_722.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 2.0,
+      "human_reason": "缺少家、书店的位置",
+      "model_score": 3.0,
+      "model_reason": "图中已标出“公园”和“学校”，但缺少起点“家”和第一个点“书店”的标注，扣1分。"
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "书店到公园的线段方位（东偏北30°）和长度（100m）标注正确，得满分。"
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 1.0,
+      "model_reason": "公园到学校的线段方位应为“西偏北45°”，学生画出的方向偏向了“西偏南”或“正西”，方位明显错误，且长度标注为200m，根据评分标准，方位不对但长度正确扣2分，得1分。"
+    }
+  },
+  {
+    "row_index": 118,
+    "topic_id": "99d4d9cfdbb34e7b804940c545903992#9++",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/19/2300000001000175950/17194154200392_f943dbfd633f4b7b8a7d1586cf4c2f59_101_1132_1455_715.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 3.0,
+      "human_reason": "缺少书店的位置",
+      "model_score": 4.0,
+      "model_reason": "四个地点名称（优优家、书店、公园、学校）均已标注正确。"
+    },
+    "采分点2": {
+      "human_score": 2.0,
+      "human_reason": "方位正确（角度写出或者不写出），长度不对，扣1分",
+      "model_score": 3.0,
+      "model_reason": "书店到公园的线段方位（东偏北30°）和长度比例均符合要求。"
+    },
+    "采分点3": {
+      "human_score": 2.0,
+      "human_reason": "方位正确（角度写出或者不写出），长度不对，扣1分",
+      "model_score": 3.0,
+      "model_reason": "公园到学校的线段方位（西偏北45°）和长度比例均符合要求。"
+    }
+  },
+  {
+    "row_index": 119,
+    "topic_id": "99d4d9cfdbb34e7b804940c545903992#9++",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/19/2300000001000175950/17193885500362_c1286aecad424124ae9ff8a4abd6490f_100_1127_1457_722.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 1.0,
+      "human_reason": "缺少家、书店、公园的位置",
+      "model_score": 0.0,
+      "model_reason": "学生未在图中标注“家”、“书店”、“公园”、“学校”四个地点的名称。"
+    },
+    "采分点2": {
+      "human_score": 1.0,
+      "human_reason": "方位不对（角度未写出），长度正确，扣2分",
+      "model_score": 2.0,
+      "model_reason": "书店到公园的线段方位基本正确（东偏北30°），但长度比例严重失调（题目要求100m，学生画出的长度与300m的线段几乎等长，且标注了100m字样，按方位正确长度不对扣1分）。"
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 1.0,
+      "model_reason": "公园到学校的线段方位错误（题目要求西偏北45°，学生画成了向左上方倾斜但角度明显不对，且长度比例失调，按方位不对且长度不对扣2分）。"
+    }
+  },
+  {
+    "row_index": 120,
+    "topic_id": "99d4d9cfdbb34e7b804940c545903992#9++",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/19/2300000001000175950/17194597900442_9727ec5ba15748c68923d7b804a4a9d5_104_1135_1453_721.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 3.0,
+      "human_reason": "缺少家的位置",
+      "model_score": 4.0,
+      "model_reason": "图中已正确标注“家”（起点）、“书店”、“公园”、“学校”四个地点名称。"
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "书店到公园的线段方位（东偏北30°）和长度（100m）绘制正确。"
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "公园到学校的线段方位（西偏北45°）和长度（200m）绘制正确。"
+    }
+  },
+  {
+    "row_index": 121,
+    "topic_id": "99d4d9cfdbb34e7b804940c545903992#9++",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/19/2300000001000175950/17193354800302_5fdc5680ff574818bb79bae5c701e20c_102_1131_1455_721.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 1.0,
+      "human_reason": "缺少家、公园、学校的位置",
+      "model_score": 2.0,
+      "model_reason": "题目要求补全路线图，学生仅标注了“公园”二字，未标注“家”、“书店”、“学校”三个地点，四个地点仅标注了一个，故得1分（注：评分标准为4分，此处按比例折算或按点数给分，学生仅标注1处，得1分，若严格按4分制则得1分）。"
+    },
+    "采分点2": {
+      "human_score": 1.0,
+      "human_reason": "方位不对（角度未写出），长度正确，扣2分",
+      "model_score": 3.0,
+      "model_reason": "学生已画出书店到公园的线段，且方位（东偏北30°）和长度比例基本符合题意，给满分。"
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "学生已画出公园到学校的线段，且方位（西偏北45°）和长度比例基本符合题意，给满分。"
+    }
+  },
+  {
+    "row_index": 122,
+    "topic_id": "99d4d9cfdbb34e7b804940c545903992#9++",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/19/2300000001000175950/17192560800212_1faf7221254a47f292ab340ae43853ac_103_1136_1455_713.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 4.0,
+      "human_reason": null,
+      "model_score": 4.0,
+      "model_reason": "四个地点名称（优优家、书店、公园、学校）均已正确标注。"
+    },
+    "采分点2": {
+      "human_score": 2.0,
+      "human_reason": "方位正确（角度写出或者不写出），长度不对，扣1分",
+      "model_score": 3.0,
+      "model_reason": "书店到公园的线段方位和长度比例符合题意。"
+    },
+    "采分点3": {
+      "human_score": 2.0,
+      "human_reason": "方位正确（角度写出或者不写出），长度不对，扣1分",
+      "model_score": 3.0,
+      "model_reason": "公园到学校的线段方位和长度比例符合题意。"
+    }
+  },
+  {
+    "row_index": 123,
+    "topic_id": "99d4d9cfdbb34e7b804940c545903992#9++",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/19/2300000001000175950/17191848200132_cf8b4a2bb5a240959ef61249b847a2a9_101_1131_1457_722.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 4.0,
+      "human_reason": null,
+      "model_score": 4.0,
+      "model_reason": null
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": null
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": null
+    }
+  },
+  {
+    "row_index": 124,
+    "topic_id": "99d4d9cfdbb34e7b804940c545903992#9++",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/19/2300000001000175950/17193533100322_39f6f6c0bd4344f5b40bbec443076ab1_100_1131_1457_722.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 2.0,
+      "human_reason": "缺少家、书店的位置",
+      "model_score": 4.0,
+      "model_reason": "四个地点名称（家、书店、公园、学校）均已标注正确。"
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "书店到公园的线段方位和长度绘制基本符合题意。"
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "公园到学校的线段方位和长度绘制基本符合题意。"
+    }
+  },
+  {
+    "row_index": 125,
+    "topic_id": "99d4d9cfdbb34e7b804940c545903992#9++",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/19/2300000001000175950/17192202000172_73ca72386ec24876846ae0850813c748_103_1134_1457_722.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 2.0,
+      "human_reason": "缺少家、书店的位置",
+      "model_score": 4.0,
+      "model_reason": "图中已标注“家”（起点）、“书店”、“公园”、“学校”四个地点，位置正确，得4分。"
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "书店到公园的线段方位（东偏北30°）及长度（100m）标注正确，得3分。"
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "公园到学校的线段方位（西偏北45°）及长度（200m）标注正确，得3分。"
+    }
+  },
+  {
+    "row_index": 126,
+    "topic_id": "99d4d9cfdbb34e7b804940c545903992#9++",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/19/2300000001000175950/17191316500072_9c2d9f30da6b4727999de0a48f3b22d2_101_1133_1456_722.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 4.0,
+      "human_reason": null,
+      "model_score": 4.0,
+      "model_reason": "四个地点（家、书店、公园、学校）均已标注，得满分。"
+    },
+    "采分点2": {
+      "human_score": 1.0,
+      "human_reason": "方位正确（角度写出或者不写出），长度不对，扣1分",
+      "model_score": 3.0,
+      "model_reason": "书店到公园的线段方位（东偏北30°）和长度（100m，对应图示比例尺）均正确，得满分。"
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "公园到学校的线段方位（西偏北45°）和长度（200m，对应图示比例尺）均正确，得满分。"
+    }
+  },
+  {
+    "row_index": 127,
+    "topic_id": "99d4d9cfdbb34e7b804940c545903992#9++",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2026/01/19/2300000001000175950/17193178600282_c645016296454afc96127a9e28818c99_105_1132_1455_724.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 4.0,
+      "human_reason": null,
+      "model_score": 4.0,
+      "model_reason": "四个地点名称（家、书店、公园、学校）均已标注正确。"
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "书店到公园的线段方位（东偏北30°）和长度（100m）均标注正确。"
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "公园到学校的线段方位（西偏北45°）和长度（200m）均标注正确。"
+    }
+  },
+  {
+    "row_index": 128,
+    "topic_id": "a5efe6aa54ce4126b273a331af1839c2#24+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2025/12/10/1010000001000023702/20390852500082_1a8598d9815c44549072b5e4ec5be1e5_605_58_603_340.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "主视图正确，符合几何体从正面观察的投影。"
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "左视图正确，符合几何体从左侧观察的投影。"
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "俯视图正确，符合几何体从上方观察的投影。"
+    }
+  },
+  {
+    "row_index": 129,
+    "topic_id": "a5efe6aa54ce4126b273a331af1839c2#24+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2025/12/10/1010000001000023702/20400024500432_b0e6dfe34a064d879479d471a28fcf2f_605_61_598_317.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "主视图正确，包含左侧3层、中间2层、右侧2层的结构，符合题意。"
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "左视图正确，包含左侧2层、中间3层、右侧1层的结构，符合题意。"
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "俯视图正确，包含左侧2列、中间2列、右侧1列的布局，符合题意。"
+    }
+  },
+  {
+    "row_index": 130,
+    "topic_id": "a5efe6aa54ce4126b273a331af1839c2#24+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2025/12/10/1010000001000023702/20385693600002_bc331eb59bd84ca4ada58031745abe4f_606_60_600_289.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "主视图正确，符合几何体从正面观察的投影。"
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "左视图正确，符合几何体从左侧观察的投影。"
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "俯视图正确，符合几何体从上方观察的投影。"
+    }
+  },
+  {
+    "row_index": 131,
+    "topic_id": "a5efe6aa54ce4126b273a331af1839c2#24+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2025/12/10/1010000001000023702/20392911100222_5ed066b069c74d508f3a1c8d6eae4c75_603_58_600_289.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "主视图正确，由左至右列数分别为3、1、2个正方形，符合题意。"
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "左视图正确，由左至右列数分别为2、3、1个正方形，符合题意。"
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "俯视图正确，由左至右列数分别为2、2、1个正方形，且位置对应正确，符合题意。"
+    }
+  },
+  {
+    "row_index": 132,
+    "topic_id": "a5efe6aa54ce4126b273a331af1839c2#24+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2025/12/10/1010000001000023702/20393782800282_f8ee91e4d1a44275b0e829fb22902e92_603_55_602_292.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "主视图正确，由左至右列数分别为3、2、2个正方形，符合题意。"
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "左视图正确，由左至右列数分别为2、3、1个正方形，符合题意。"
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "俯视图正确，由左至右列数分别为2、2、2个正方形，且位置对应正确，符合题意。"
+    }
+  },
+  {
+    "row_index": 133,
+    "topic_id": "a5efe6aa54ce4126b273a331af1839c2#24+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2025/12/10/1010000001000023702/20390997600092_ecdc56ac9777409da656075efa08b2b0_605_60_603_289.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": null
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": null
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": null
+    }
+  },
+  {
+    "row_index": 134,
+    "topic_id": "a5efe6aa54ce4126b273a331af1839c2#24+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2025/12/10/1010000001000023702/20393051800232_0f45d533905543ccba13478facb383a7_606_60_600_292.jpg",
+    "parse_failed": true,
+    "fail_reason": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)",
+    "采分点1": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": null,
+      "model_reason": null
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": null,
+      "model_reason": null
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": null,
+      "model_reason": null
+    }
+  },
+  {
+    "row_index": 135,
+    "topic_id": "a5efe6aa54ce4126b273a331af1839c2#24+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2025/12/10/1010000001000023702/20395102100372_94bd5d27ce9845e9aa5bb72dadec1fef_605_61_601_326.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": null
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": null
+    },
+    "采分点3": {
+      "human_score": 0.0,
+      "human_reason": "画错不得分",
+      "model_score": 3.0,
+      "model_reason": null
+    }
+  },
+  {
+    "row_index": 136,
+    "topic_id": "a5efe6aa54ce4126b273a331af1839c2#24+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2025/12/10/1010000001000023702/20392027600162_bdb3f428da654b368dbe7499b7089606_603_60_603_287.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "主视图正确，符合几何体从正面观察的投影。"
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "左视图正确，符合几何体从左侧观察的投影。"
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "俯视图正确，符合几何体从上方观察的投影。"
+    }
+  },
+  {
+    "row_index": 137,
+    "topic_id": "a5efe6aa54ce4126b273a331af1839c2#24+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2025/12/10/1010000001000023702/20385839200012_58f4e097467c4273afb7a85ea6c1b16f_600_58_603_295.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "主视图正确，由左至右列数分别为3、1、2个正方形，符合题意。"
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "左视图正确，由左至右列数分别为2、3、1个正方形，符合题意。"
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "俯视图正确，由左至右列数分别为2、2、2个正方形，且位置对应正确，符合题意。"
+    }
+  },
+  {
+    "row_index": 138,
+    "topic_id": "a5efe6aa54ce4126b273a331af1839c2#24+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2025/12/10/1010000001000023702/20394957200362_de86503f10774b46b2088a9b115c010a_605_60_600_287.jpg",
+    "parse_failed": true,
+    "fail_reason": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)",
+    "采分点1": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": null,
+      "model_reason": null
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": null,
+      "model_reason": null
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": null,
+      "model_reason": null
+    }
+  },
+  {
+    "row_index": 139,
+    "topic_id": "a5efe6aa54ce4126b273a331af1839c2#24+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2025/12/10/1010000001000023702/20390129500032_d62b4ca5815d475b90dd6ffc9d324622_603_60_605_289.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": null
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": null
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": null
+    }
+  },
+  {
+    "row_index": 140,
+    "topic_id": "a5efe6aa54ce4126b273a331af1839c2#24+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2025/12/10/1010000001000023702/20390711200072_503b6b36463c4533a4bc9cb5579ab63c_608_58_597_287.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "主视图正确，从正面看，左侧为3层，中间为1层，右侧为2层，与学生作图一致。"
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "左视图正确，从左侧看，左侧为3层，中间为2层，右侧为1层，与学生作图一致。"
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "俯视图正确，从上往下看，左侧为3列，中间为1列，右侧为1列，且位置对应正确，与学生作图一致。"
+    }
+  },
+  {
+    "row_index": 141,
+    "topic_id": "a5efe6aa54ce4126b273a331af1839c2#24+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2025/12/10/1010000001000023702/20391884000152_6743c1fae302435baac8726f510cf0e2_605_56_600_291.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "主视图正确，包含左侧3个方块高、右侧2个方块高，结构符合题意。"
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "左视图正确，包含左侧2个方块高、中间3个方块高、右侧1个方块高，结构符合题意。"
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "俯视图正确，包含3列，每列方块数量及位置关系符合题意。"
+    }
+  },
+  {
+    "row_index": 142,
+    "topic_id": "a5efe6aa54ce4126b273a331af1839c2#24+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2025/12/10/1010000001000023702/20393197300242_54552cfc24bc465fa0aacdabcbe23d9e_606_60_599_324.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": null
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": null
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": null
+    }
+  },
+  {
+    "row_index": 143,
+    "topic_id": "a5efe6aa54ce4126b273a331af1839c2#24+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2025/12/10/1010000001000023702/20392172700172_4200da904f6b4547a7f2533d95d4f3cc_605_61_601_286.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": null
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": null
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": null
+    }
+  },
+  {
+    "row_index": 144,
+    "topic_id": "a5efe6aa54ce4126b273a331af1839c2#24+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2025/12/10/1010000001000023702/20385982900022_9e1f1e69635d4bccbda4ce5895c51845_605_60_597_287.jpg",
+    "parse_failed": true,
+    "fail_reason": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)",
+    "采分点1": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": null,
+      "model_reason": null
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": null,
+      "model_reason": null
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": null,
+      "model_reason": null
+    }
+  },
+  {
+    "row_index": 145,
+    "topic_id": "a5efe6aa54ce4126b273a331af1839c2#24+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2025/12/10/1010000001000023702/20400138800442_62727dd336244c2fb7d7584a3fb8f542_606_58_599_291.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "主视图正确，包含左侧3层、中间2层、右侧2层的结构，符合几何体投影。"
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "左视图正确，包含左侧2层、中间3层、右侧1层的结构，符合几何体投影。"
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "俯视图正确，包含3列3行（部分缺失）的投影，符合几何体投影。"
+    }
+  },
+  {
+    "row_index": 146,
+    "topic_id": "a5efe6aa54ce4126b273a331af1839c2#24+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2025/12/10/1010000001000023702/20400000200422_484b37d5242e4372a46772cbb02c963f_606_61_599_326.jpg",
+    "parse_failed": true,
+    "fail_reason": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)",
+    "采分点1": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": null,
+      "model_reason": null
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": null,
+      "model_reason": null
+    },
+    "采分点3": {
+      "human_score": 0.0,
+      "human_reason": "画错不得分",
+      "model_score": null,
+      "model_reason": null
+    }
+  },
+  {
+    "row_index": 147,
+    "topic_id": "a5efe6aa54ce4126b273a331af1839c2#24+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2025/12/10/1010000001000023702/20394664400342_a83c0e1f5bf14df5a3a3d72c66a85ab1_605_58_601_289.jpg",
+    "parse_failed": true,
+    "fail_reason": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)",
+    "采分点1": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": null,
+      "model_reason": null
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": null,
+      "model_reason": null
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": null,
+      "model_reason": null
+    }
+  },
+  {
+    "row_index": 148,
+    "topic_id": "a5efe6aa54ce4126b273a331af1839c2#24+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2025/12/10/1010000001000023702/20395397700392_2585d870a01845e5a264c3ae86df7562_603_60_600_290.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "主视图正确，符合几何体从正面观察的投影。"
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "左视图正确，符合几何体从左侧观察的投影。"
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "俯视图正确，符合几何体从上方观察的投影。"
+    }
+  },
+  {
+    "row_index": 149,
+    "topic_id": "a5efe6aa54ce4126b273a331af1839c2#24+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2025/12/10/1010000001000023702/20395699600412_fd6f3de2884248ed874902704dd9a40b_605_58_601_291.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "主视图正确，由左至右列数分别为2、1、2个正方形，高度分布符合题意。"
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "左视图正确，由左至右列数分别为2、2、1个正方形，高度分布符合题意。"
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "俯视图正确，由左至右列数分别为2、2、2个正方形，形状分布符合题意。"
+    }
+  },
+  {
+    "row_index": 150,
+    "topic_id": "a5efe6aa54ce4126b273a331af1839c2#24+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2025/12/10/1010000001000023702/20395250000382_93716e1ecbd54c688516d1c7cba16a1a_608_58_598_289.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": null
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": null
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": null
+    }
+  },
+  {
+    "row_index": 151,
+    "topic_id": "a5efe6aa54ce4126b273a331af1839c2#24+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2025/12/10/1010000001000023702/20393635000272_5df6a0a660a24304930f3ef24f1ff8ab_605_52_600_297.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "主视图正确，符合几何体从正面观察的投影。"
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "左视图正确，符合几何体从左侧观察的投影。"
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "俯视图正确，符合几何体从上方观察的投影。"
+    }
+  },
+  {
+    "row_index": 152,
+    "topic_id": "a5efe6aa54ce4126b273a331af1839c2#24+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2025/12/10/1010000001000023702/20395548200402_b0df60dcba994a3b8694b024fa1d59b1_606_60_600_293.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": null
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": null
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": null
+    }
+  },
+  {
+    "row_index": 153,
+    "topic_id": "a5efe6aa54ce4126b273a331af1839c2#24+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2025/12/10/1010000001000023702/20394807900352_952a3b7dca994881ad280a2dc79b523c_608_58_598_289.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "主视图正确，符合几何体从正面观察的形状。"
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "左视图正确，符合几何体从左侧观察的形状。"
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "俯视图正确，符合几何体从上方观察的形状。"
+    }
+  },
+  {
+    "row_index": 154,
+    "topic_id": "a5efe6aa54ce4126b273a331af1839c2#24+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2025/12/10/1010000001000023702/20393487800262_4320de9813864d4b83e38589df8e989f_603_58_600_292.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": null
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": null
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": null
+    }
+  },
+  {
+    "row_index": 155,
+    "topic_id": "a5efe6aa54ce4126b273a331af1839c2#24+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2025/12/10/1010000001000023702/20392313900182_cef32c94ee58459d90aa278786c9b0c1_602_60_606_289.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "主视图正确，由左至右列数分别为3、1、2个正方形，符合题意。"
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "左视图正确，由左至右列数分别为2、3、1个正方形，符合题意。"
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "俯视图正确，由左至右列数分别为2、2、1个正方形，且位置对应正确，符合题意。"
+    }
+  },
+  {
+    "row_index": 156,
+    "topic_id": "a5efe6aa54ce4126b273a331af1839c2#24+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2025/12/10/1010000001000023702/20390274300042_6bc589ebeb454c0b913df01478b10fd7_608_58_597_289.jpg",
+    "parse_failed": true,
+    "fail_reason": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)",
+    "采分点1": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": null,
+      "model_reason": null
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": null,
+      "model_reason": null
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": null,
+      "model_reason": null
+    }
+  },
+  {
+    "row_index": 157,
+    "topic_id": "a5efe6aa54ce4126b273a331af1839c2#24+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2025/12/10/1010000001000023702/20393931200292_d8f0901c18434425b82e792f48843cb9_608_58_598_291.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "主视图正确，包含左侧3个方块高、中间1个方块高、右侧2个方块高，符合几何体结构。"
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "左视图正确，包含左侧2个方块高、中间3个方块高、右侧1个方块高，符合几何体结构。"
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "俯视图正确，包含3列，从左到右分别为2个、1个、2个方块，符合几何体结构。"
+    }
+  },
+  {
+    "row_index": 158,
+    "topic_id": "a5efe6aa54ce4126b273a331af1839c2#24+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2025/12/10/1010000001000023702/20392609500202_02a4b97314684986ab460da0602b7cae_600_61_603_292.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "主视图正确，符合几何体从正面观察的投影。"
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "左视图正确，符合几何体从左侧观察的投影。"
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "俯视图正确，符合几何体从上方观察的投影。"
+    }
+  },
+  {
+    "row_index": 159,
+    "topic_id": "a5efe6aa54ce4126b273a331af1839c2#24+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2025/12/10/1010000001000023702/20391445500122_6df52df279e64ccf8f43b2b4b26cebd5_603_60_602_289.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "主视图正确，由左至右列数分别为3、1、2个正方形，符合题意。"
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "左视图正确，由左至右列数分别为2、3、1个正方形，符合题意。"
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "俯视图正确，由左至右列数分别为3、2、1个正方形，符合题意。"
+    }
+  },
+  {
+    "row_index": 160,
+    "topic_id": "a5efe6aa54ce4126b273a331af1839c2#24+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2025/12/10/1010000001000023702/20391727500142_2276f5e0bf9649b6a3e3a617662c7ded_605_60_601_290.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "主视图正确，包含左侧3层、中间2层、右侧2层的结构，符合题意。"
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "左视图正确，包含左侧2层、中间3层、右侧1层的结构，符合题意。"
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "俯视图正确，包含左侧2列、中间2列、右侧1列的布局，符合题意。"
+    }
+  },
+  {
+    "row_index": 161,
+    "topic_id": "a5efe6aa54ce4126b273a331af1839c2#24+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2025/12/10/1010000001000023702/20391152500102_4751428f96a84b0a9fc5a8050d9316dd_603_55_603_290.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": null
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": null
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": null
+    }
+  },
+  {
+    "row_index": 162,
+    "topic_id": "a5efe6aa54ce4126b273a331af1839c2#24+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2025/12/10/1010000001000023702/20390424700052_48c1edf2e4244a28b9aab251ed322d86_605_61_601_323.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "主视图正确，符合几何体从正面观察的投影。"
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "左视图正确，符合几何体从左侧观察的投影。"
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "俯视图正确，符合几何体从上方观察的投影。"
+    }
+  },
+  {
+    "row_index": 163,
+    "topic_id": "a5efe6aa54ce4126b273a331af1839c2#24+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2025/12/10/1010000001000023702/20392459300192_7261f384f2cd478b900ec76e6ab9d3cc_603_56_603_293.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "主视图正确，从正面看，左侧有3个正方体，中间有1个，右侧有2个，学生画出的形状与结构完全符合。"
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "左视图正确，从左侧看，左侧有2个正方体，中间有3个，右侧有1个，学生画出的形状与结构完全符合。"
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "俯视图正确，从上方看，左侧有2个正方体，中间有2个，右侧有2个，且位置分布与原图一致，学生画出的形状与结构完全符合。"
+    }
+  },
+  {
+    "row_index": 164,
+    "topic_id": "a5efe6aa54ce4126b273a331af1839c2#24+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2025/12/10/1010000001000023702/20394224200312_2cfaa2cf380741c8ab56ecb812a67858_605_58_601_287.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": null
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": null
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": null
+    }
+  },
+  {
+    "row_index": 165,
+    "topic_id": "a5efe6aa54ce4126b273a331af1839c2#24+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2025/12/10/1010000001000023702/20391291200112_23d84953f68741b0a67978c0ea8bc034_602_55_601_290.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "主视图正确，符合几何体从正面观察的投影。"
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "左视图正确，符合几何体从左侧观察的投影。"
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "俯视图正确，符合几何体从上方观察的投影。"
+    }
+  },
+  {
+    "row_index": 166,
+    "topic_id": "a5efe6aa54ce4126b273a331af1839c2#24+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2025/12/10/1010000001000023702/20393341300252_77e1666374b94121bcdabbf300ec2bd1_603_55_603_290.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "主视图正确，符合几何体从正面观察的投影。"
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "左视图正确，符合几何体从左侧观察的投影。"
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "俯视图正确，符合几何体从上方观察的投影。"
+    }
+  },
+  {
+    "row_index": 167,
+    "topic_id": "a5efe6aa54ce4126b273a331af1839c2#24+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2025/12/10/1010000001000023702/20392765200212_8f0dd3b98cc143f2a0c90c67a9ef1fc8_600_58_603_331.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": null
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": null
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": null
+    }
+  },
+  {
+    "row_index": 168,
+    "topic_id": "a5efe6aa54ce4126b273a331af1839c2#24+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2025/12/10/1010000001000023702/20391590300132_ca1e4d6e52be4f25a26d6fc21cda42a3_605_58_604_289.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "主视图正确，由左至右列数分别为3、1、2个正方形，符合题意。"
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "左视图正确，由左至右列数分别为3、2、1个正方形，符合题意。"
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "俯视图正确，由左至右列数分别为3、2、2个正方形，符合题意。"
+    }
+  },
+  {
+    "row_index": 169,
+    "topic_id": "a5efe6aa54ce4126b273a331af1839c2#24+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2025/12/10/1010000001000023702/20394078900302_cd07ff9674c245258782436edd55050b_608_60_598_290.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": null
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": null
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": null
+    }
+  },
+  {
+    "row_index": 170,
+    "topic_id": "a5efe6aa54ce4126b273a331af1839c2#24+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2025/12/10/1010000001000023702/20390563200062_76acca13d2ce4735a53a59da859797ff_605_56_600_293.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "主视图正确，由左至右列数分别为3、1、2个正方形，符合题意。"
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "左视图正确，由左至右列数分别为3、3、1个正方形，符合题意。"
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "俯视图正确，由左至右列数分别为2、2、1、1个正方形，符合题意。"
+    }
+  },
+  {
+    "row_index": 171,
+    "topic_id": "a5efe6aa54ce4126b273a331af1839c2#24+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2025/12/10/1010000001000023702/20394516700332_d2241018db404b17bc65f01d4f5e07e6_603_56_605_296.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": null
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": null
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": null
+    }
+  },
+  {
+    "row_index": 172,
+    "topic_id": "a5efe6aa54ce4126b273a331af1839c2#24+",
+    "student_image_url": "https://qietu.oss.zhixue.com/filecloud/crop/scanPicture/scDV2dv_marking/scanFile/2025/12/10/1010000001000023702/20394377700322_c12f76d454f84803992b957bcfca81b3_605_61_600_291.jpg",
+    "parse_failed": false,
+    "fail_reason": null,
+    "采分点1": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "主视图正确，由左至右列数分别为3、1、2个方块，符合题意。"
+    },
+    "采分点2": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "左视图正确，由左至右列数分别为3、2、1个方块，符合题意。"
+    },
+    "采分点3": {
+      "human_score": 3.0,
+      "human_reason": null,
+      "model_score": 3.0,
+      "model_reason": "俯视图正确，为3x3网格，各位置方块分布符合题意。"
+    }
+  }
+]

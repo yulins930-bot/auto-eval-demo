@@ -1,0 +1,54 @@
+{
+  "schema": "llm_usage_summary_v1",
+  "ts_utc": "2026-05-22T02:30:54.906557+00:00",
+  "totals": {
+    "prompt_tokens": 45931,
+    "completion_tokens": 26940,
+    "total_tokens": 72871,
+    "reasoning_tokens": 25331,
+    "cached_tokens": 6680,
+    "visible_completion_tokens_est": 1609,
+    "cost_input_cny": 0.01148275,
+    "cost_input_cached_estimate_cny": 0.01014675,
+    "cost_output_cny": 0.056574,
+    "cost_total_cny": 0.06805675,
+    "cost_total_cached_estimate_cny": 0.06672075
+  },
+  "reasoning_tokens_share_of_completion": 0.9403,
+  "by_stage": {
+    "main": {
+      "calls": 29,
+      "errors": 0,
+      "cost_input_cny": 0,
+      "cost_input_cached_estimate_cny": 0,
+      "cost_output_cny": 0,
+      "cost_total_cny": 0.06805675,
+      "cost_total_cached_estimate_cny": 0,
+      "prompt_tokens": 45931,
+      "completion_tokens": 26940,
+      "reasoning_tokens": 25331
+    }
+  },
+  "errors": 0,
+  "latency_ms": {
+    "count": 29.0,
+    "mean": 7580.39,
+    "p50": 6656.28,
+    "p95": 14070.03,
+    "max": 14535.89
+  },
+  "avg_cost_cny_per_completion_1k": 0.00252623,
+  "avg_cost_cny_per_successful_call": 0.00234678,
+  "run_id": "203a8413c39a",
+  "jsonl_path": "C:\\Users\\ylsong10\\Desktop\\自动化_V0\\答案卷_划题_错误识别\\model_runs\\seed_2_0_mini_test\\cost_runs\\20260522_103030\\usage_medium.jsonl",
+  "call_count": 29,
+  "run_config": {
+    "model": "doubao-seed-2-0-mini-260215",
+    "provider": "gpt",
+    "ocr_only": true,
+    "classical_prefilter": false,
+    "group_by_subtopic": false,
+    "reasoning_effort": "medium",
+    "row_count": 30
+  }
+}

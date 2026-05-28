@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>跑批平台</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; max-width: 1100px; margin: 24px auto; padding: 0 24px; color: #222; }
+        h1 { margin: 0 0 8px; }
+        h2 { border-left: 4px solid #2563eb; padding-left: 10px; margin-top: 32px; }
+        h3 { color: #444; margin: 16px 0 6px; }
+        .step { background: #f8f9fb; border: 1px solid #e1e4e8; border-radius: 8px; padding: 18px; margin: 16px 0; }
+        .step.done { background: #eef9f1; border-color: #b7e4c4; }
+        .step.disabled { opacity: 0.45; pointer-events: none; }
+        label { display: block; margin: 10px 0 4px; font-weight: 600; font-size: 14px; }
+        input[type=text], input[type=password], input[type=number], select, textarea { width: 100%; padding: 8px 10px; border: 1px solid #c5ccd6; border-radius: 6px; font-size: 14px; box-sizing: border-box; font-family: inherit; }
+        textarea { min-height: 90px; resize: vertical; }
+        textarea.prompt { min-height: 220px; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 13px; }
+        button { background: #2563eb; color: white; border: 0; padding: 10px 18px; border-radius: 6px; cursor: pointer; font-size: 14px; font-weight: 600; }
+        button:disabled { background: #9aa4b3; cursor: not-allowed; }
+        button.secondary { background: #6b7280; }
+        .row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+        .row3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 14px; }
+        .alert { padding: 10px 14px; border-radius: 6px; margin: 10px 0; font-size: 14px; }
+        .alert.ok { background: #e7f6ec; color: #1f7a3f; border: 1px solid #b7e4c4; }
+        .alert.err { background: #fdecec; color: #a32020; border: 1px solid #f4b6b6; }
+        .alert.info { background: #e8f0fe; color: #1a4a99; border: 1px solid #b9d0f7; }
+        .muted { color: #6b7280; font-size: 13px; }
+        pre.json { background: #0f172a; color: #d8e3f0; padding: 12px; border-radius: 6px; overflow-x: auto; font-size: 12px; max-height: 360px; }
+        .sample-card { background: white; border: 1px solid #e1e4e8; border-radius: 6px; padding: 12px; margin: 8px 0; }
+        .sample-card .gt-match { color: #1f7a3f; font-weight: 700; }
+        .sample-card .gt-mismatch { color: #a32020; font-weight: 700; }
+        .qa { background: #fff8db; border: 1px solid #f3d97a; padding: 10px 12px; border-radius: 6px; margin: 6px 0; }
+    </style>
+</head>
+<body>
+    <h1>跑批平台</h1>
+    <p class="muted">流程：① 描述任务 → ② 模型澄清 → ③ 单元测试（5 行） → ④ 全量跑批</p>
+
+    <!-- ============ Step 1: 任务描述 ============ -->
+    <div class="step" id="step1">
+        <h2>① 描述你的任务</h2>
+        <label>用自然语言描述你要做什么（越具体越好）</label>
+        <textarea id="description" placeholder="例：判断学生写的汉字与标准答案是否一致，分三类：a完全正确、b别字（用错字）、c错字（写错笔画）"></textarea>
+
+        <div class="row">
+            <div>
+                <label>数据文件路径（Excel）</label>
+                <input id="filePath" type="text" value="test_data.xlsx">
+            </div>
+            <div>
+                <label>数据类型</label>
+                <select id="dataType">
+                    <option value="text_only">text_only（纯文本）</option>
+                    <option value="excel_embedded_image">excel_embedded_image（嵌入图片）</option>
+                    <option value="excel_url">excel_url（图片 URL）</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="row3">
+            <div>
+                <label>模型提供商</label>
+                <select id="provider">
+                    <option value="google">Google Gemini</option>
+                    <option value="openai">OpenAI</option>
+                    <option value="doubao">字节豆包</option>
+                    <option value="glm">智谱 GLM</option>
+                </select>
+            </div>
+            <div>
+                <label>模型名</label>
+                <input id="modelName" type="text" value="gemini-2.0-flash-exp">
+            </div>
+            <div>
+                <label>API Key</label>
+                <input id="apiKey" type="password" placeholder="你的 API Key">
+            </div>
+        </div>
+
+        <div style="margin-top: 14px;">
+            <button onclick="doUnderstand()" id="btnUnderstand">让模型理解我的任务</button>
+            <span class="muted" id="step1Status"></span>
+        </div>
+    </div>
+
+    <!-- ============ Step 2: 澄清确认 ============ -->
+    <div class="step disabled" id="step2">
+        <h2>② 审阅模型的理解，确认或修改</h2>
+        <div id="clarifyOutput">(等待 Step 1 完成)</div>
+
+        <div id="clarifyForm" style="display:none">
+            <div class="row">
+                <div>
+                    <label>任务类型</label>
+                    <input id="confTaskType" type="text">
+                </div>
+                <div>
+                    <label>输出格式</label>
+                    <input id="confOutputFormat" type="text">
+                </div>
+            </div>
+
+            <div class="row3">
+                <div>
+                    <label>primary_content（主内容列）</label>
+                    <input id="confPrimary" type="text">
+                </div>
+                <div>
+                    <label>context（上下文列，逗号分隔）</label>
+                    <input id="confContext" type="text">
+                </div>
+                <div>
+                    <label>ground_truth（人工标注列）</label>
+                    <input id="confGT" type="text">
+                </div>
+            </div>
+
+            <label>Prompt 模板（Jinja2 占位符，如 {{ student_answer }}）</label>
+            <textarea id="confPrompt" class="prompt"></textarea>
+
+            <div id="clarifyQuestions"></div>
+
+            <div style="margin-top: 14px;">
+                <button onclick="doConfirm()" id="btnConfirm">确认配置 → 进入单元测试</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============ Step 3: 单元测试 ============ -->
+    <div class="step disabled" id="step3">
+        <h2>③ 单元测试（小批量）</h2>
+        <div class="row3">
+            <div>
+                <label>测试行数</label>
+                <input id="sampleRows" type="number" value="5">
+            </div>
+            <div></div>
+            <div></div>
+        </div>
+        <button onclick="doSample()" id="btnSample">跑单元测试</button>
+        <div id="sampleOutput" style="margin-top: 14px;"></div>
+    </div>
+
+    <!-- ============ Step 4: 全量跑批 ============ -->
+    <div class="step disabled" id="step4">
+        <h2>④ 全量跑批</h2>
+        <div class="row3">
+            <div>
+                <label>最大行数（留空=全部）</label>
+                <input id="batchMaxRows" type="number" placeholder="例如 100">
+            </div>
+            <div></div>
+            <div></div>
+        </div>
+        <button onclick="doSubmit()" id="btnSubmit">开始全量跑批</button>
+        <div id="batchOutput" style="margin-top: 14px;"></div>
+    </div>
+
+<script>
+const API = 'http://localhost:8000/api/tasks';
+let TASK_ID = null;
+let API_KEY = null;
+let LAST_CLARIFIED = null;
+
+function $(id) { return document.getElementById(id); }
+function setStep(n, state) {
+    const el = $('step' + n);
+    el.classList.remove('disabled', 'done');
+    if (state === 'active') el.classList.remove('disabled');
+    else if (state === 'done') el.classList.add('done');
+    else if (state === 'disabled') el.classList.add('disabled');
+}
+function alertBox(parent, msg, kind='info') {
+    const div = document.createElement('div');
+    div.className = 'alert ' + (kind === 'ok' ? 'ok' : kind === 'err' ? 'err' : 'info');
+    div.textContent = msg;
+    $(parent).appendChild(div);
+}
+function clear(parent) { $(parent).innerHTML = ''; }
+
+async function postJSON(url, body) {
+    const r = await fetch(url, { method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify(body) });
+    return await r.json();
+}
+
+async function doUnderstand() {
+    const btn = $('btnUnderstand'); btn.disabled = true; btn.textContent = '理解中（调真实模型）...';
+    $('step1Status').textContent = '';
+    clear('clarifyOutput'); $('clarifyForm').style.display = 'none';
+    setStep(2, 'disabled'); setStep(3, 'disabled'); setStep(4, 'disabled');
+
+    API_KEY = $('apiKey').value.trim();
+    const body = {
+        task_name: 'task', subject: '', task_type: '', description: $('description').value,
+        data: {
+            file_path: $('filePath').value,
+            file_format: 'excel',
+            data_type: $('dataType').value,
+            columns: { primary_content: '', context: [], ground_truth: '' }
+        },
+        reference: { type: 'plain', column: '' },
+        output: { format: '', mode: 'single' },
+        model_settings: {
+            provider: $('provider').value,
+            model_name: $('modelName').value,
+            api_key: API_KEY,
+            temperature: 0.1, max_tokens: 2048
+        },
+        execution: { max_rows: 5, concurrency: 1 },
+        validate_with_sample: false
+    };
+    try {
+        const data = await postJSON(API + '/understand', body);
+        btn.disabled = false; btn.textContent = '让模型理解我的任务';
+        if (data.status === 'error') {
+            alertBox('clarifyOutput', '❌ ' + (data.message || '失败'), 'err'); return;
+        }
+        TASK_ID = data.task_id;
+        LAST_CLARIFIED = data.clarified_task;
+        renderClarified(data);
+        setStep(1, 'done'); setStep(2, 'active');
+    } catch (e) {
+        btn.disabled = false; btn.textContent = '让模型理解我的任务';
+        alertBox('clarifyOutput', '❌ 网络错误: ' + e.message, 'err');
+    }
+}
+
+function renderClarified(data) {
+    const c = data.clarified_task || {};
+    const dv = data.data_validation || {};
+    const preview = data.data_preview || [];
+
+    let html = '';
+    html += `<div class="alert info">✓ 任务 ID: <code>${data.task_id}</code> ｜ 数据共 ${dv.rows || '?'} 行</div>`;
+    html += `<h3>📋 模型的理解（置信度 ${(c.confidence * 100).toFixed(0)}%）</h3>`;
+    html += `<div class="alert ${c.confidence >= 0.7 ? 'ok' : c.confidence >= 0.4 ? 'info' : 'err'}">${escapeHTML(c.understood_task || '(空)')}</div>`;
+
+    html += `<h3>📁 数据预览（前 ${preview.length} 行）</h3>`;
+    html += `<pre class="json">${escapeHTML(JSON.stringify(preview, null, 2))}</pre>`;
+
+    $('clarifyOutput').innerHTML = html;
+
+    // 填充表单
+    $('confTaskType').value = c.task_type || '';
+    $('confOutputFormat').value = c.output_format || '';
+    const fm = c.field_mapping || {};
+    $('confPrimary').value = fm.primary_content || '';
+    $('confContext').value = Array.isArray(fm.context) ? fm.context.join(', ') : (fm.context || '');
+    $('confGT').value = fm.ground_truth || '';
+    $('confPrompt').value = c.suggested_prompt || '';
+
+    // 澄清问题
+    const qa = $('clarifyQuestions'); qa.innerHTML = '';
+    const qs = c.clarifying_questions || [];
+    if (qs.length > 0) {
+        qa.innerHTML = '<h3>❓ 模型需要你确认的问题</h3>';
+        qs.forEach((q, i) => {
+            const div = document.createElement('div');
+            div.className = 'qa';
+            div.innerHTML = `<div><b>Q${i + 1}：</b>${escapeHTML(q)}</div>`;
+            qa.appendChild(div);
+        });
+    }
+    $('clarifyForm').style.display = 'block';
+}
+
+async function doConfirm() {
+    const btn = $('btnConfirm'); btn.disabled = true; btn.textContent = '确认中...';
+    const ctxStr = $('confContext').value.trim();
+    const body = {
+        task_id: TASK_ID,
+        confirmed_task_type: $('confTaskType').value.trim(),
+        confirmed_output_format: $('confOutputFormat').value.trim(),
+        confirmed_field_mapping: {
+            primary_content: $('confPrimary').value.trim(),
+            context: ctxStr ? ctxStr.split(',').map(s => s.trim()).filter(Boolean) : [],
+            ground_truth: $('confGT').value.trim() || null
+        },
+        confirmed_prompt: $('confPrompt').value,
+        user_answers: {}
+    };
+    try {
+        const data = await postJSON(API + '/confirm', body);
+        btn.disabled = false; btn.textContent = '确认配置 → 进入单元测试';
+        if (data.status === 'confirmed') {
+            setStep(2, 'done'); setStep(3, 'active');
+            alertBox('clarifyOutput', '✓ 配置已锁定，可以跑单元测试', 'ok');
+        } else {
+            alertBox('clarifyOutput', '❌ ' + (data.message || '确认失败'), 'err');
+        }
+    } catch (e) {
+        btn.disabled = false; btn.textContent = '确认配置 → 进入单元测试';
+        alertBox('clarifyOutput', '❌ ' + e.message, 'err');
+    }
+}
+
+async function doSample() {
+    const btn = $('btnSample'); btn.disabled = true; btn.textContent = '运行中（真实调模型）...';
+    clear('sampleOutput');
+    const body = { task_id: TASK_ID, api_key: API_KEY, rows: parseInt($('sampleRows').value) || 5 };
+    try {
+        const data = await postJSON(API + '/run_sample', body);
+        btn.disabled = false; btn.textContent = '跑单元测试';
+        renderSample(data);
+        if (data.status === 'ok') {
+            setStep(3, 'done'); setStep(4, 'active');
+        }
+    } catch (e) {
+        btn.disabled = false; btn.textContent = '跑单元测试';
+        alertBox('sampleOutput', '❌ ' + e.message, 'err');
+    }
+}
+
+function renderSample(data) {
+    const rate = (data.success_rate * 100).toFixed(0);
+    const kind = data.success_rate >= 0.8 ? 'ok' : (data.success_rate >= 0.5 ? 'info' : 'err');
+    let html = `<div class="alert ${kind}">单元测试：${data.success_count}/${data.rows_tested} 成功（${rate}%）</div>`;
+    (data.sample_outputs || []).forEach((s, i) => {
+        const out = s.output || {};
+        const judge = out.judge ?? out.score ?? out.answer ?? '(无)';
+        const gt = out._ground_truth;
+        const match = (gt != null && String(judge) === String(gt));
+        const cls = (gt == null) ? '' : (match ? 'gt-match' : 'gt-mismatch');
+        html += `<div class="sample-card">
+            <div><b>第 ${i + 1} 行</b> ｜ AI判: <span class="${cls}">${escapeHTML(String(judge))}</span> ｜ 人工: ${escapeHTML(String(gt))} ｜ 延迟: ${s.latency_ms}ms</div>
+            ${s.error ? `<div class="alert err">错误: ${escapeHTML(s.error)}</div>` : ''}
+            <details><summary>查看 Prompt 与原始输出</summary>
+              <pre class="json">${escapeHTML(JSON.stringify(out, null, 2))}</pre>
+            </details>
+        </div>`;
+    });
+    $('sampleOutput').innerHTML = html;
+}
+
+async function doSubmit() {
+    const btn = $('btnSubmit'); btn.disabled = true; btn.textContent = '提交中...';
+    clear('batchOutput');
+    const body = {
+        task_id: TASK_ID,
+        model_settings: {
+            provider: $('provider').value,
+            model_name: $('modelName').value,
+            api_key: API_KEY,
+            temperature: 0.1, max_tokens: 2048
+        },
+        execute_now: true, async_mode: true
+    };
+    try {
+        const data = await postJSON(API + '/submit', body);
+        btn.disabled = false; btn.textContent = '开始全量跑批';
+        if (data.status !== 'running') {
+            alertBox('batchOutput', '❌ ' + (data.detail || data.message || '失败'), 'err'); return;
+        }
+        alertBox('batchOutput', `✓ 跑批已启动，run_id: ${data.run_id}，总 ${data.progress.total_rows} 行`, 'ok');
+        pollResults(data.run_id);
+    } catch (e) {
+        btn.disabled = false; btn.textContent = '开始全量跑批';
+        alertBox('batchOutput', '❌ ' + e.message, 'err');
+    }
+}
+
+async function pollResults(runId) {
+    const status = document.createElement('div'); status.id = 'pollStatus';
+    $('batchOutput').appendChild(status);
+    let done = false;
+    while (!done) {
+        await new Promise(r => setTimeout(r, 2000));
+        try {
+            const r = await fetch(`${API}/runs/${runId}/results`);
+            const data = await r.json();
+            if (data.status === 'running') {
+                status.textContent = '跑批中...';
+            } else if (data.status === 'completed') {
+                done = true;
+                let html = `<div class="alert ok">✓ 跑批完成</div>`;
+                const m = data.metrics || {};
+                if (m.accuracy != null) html += `<div>总准确率: <b>${(m.accuracy * 100).toFixed(1)}%</b></div>`;
+                if (m.per_class) html += `<pre class="json">${escapeHTML(JSON.stringify(m.per_class, null, 2))}</pre>`;
+                html += `<div class="muted">输出文件: ${escapeHTML(data.output_file)}</div>`;
+                status.innerHTML = html;
+            } else {
+                done = true;
+                status.innerHTML = `<div class="alert err">❌ ${escapeHTML(data.error_message || '失败')}</div>`;
+            }
+        } catch (e) {
+            done = true;
+            status.innerHTML = `<div class="alert err">❌ ${escapeHTML(e.message)}</div>`;
+        }
+    }
+}
+
+function escapeHTML(s) {
+    return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+}
+</script>
+</body>
+</html>

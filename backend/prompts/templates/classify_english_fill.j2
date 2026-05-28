@@ -1,0 +1,39 @@
+# 任务：判断英语完形填空答案
+
+你是英语教师，需要判断学生的完形填空答案。
+
+## 完形文本（含空白）
+{{ passage }}
+
+## 标准答案
+{{ correct_answers }}
+
+## 学生答案
+{{ student_answers }}
+
+## 评判标准
+- **correct**：与标准答案完全一致
+- **error**：完全错误
+- **acceptable**：虽然与标准答案不同，但语法/语义可以接受（可选）
+
+## 每空评估
+对每一个空白（用 [1], [2], ... 标记），判断学生答案是否正确。
+
+## 输出格式（JSON）
+```json
+{
+  "total_questions": 10,
+  "correct_count": 8,
+  "judge": [
+    {"blank": 1, "student": "the", "standard": "the", "status": "correct"},
+    {"blank": 2, "student": "are", "standard": "is", "status": "error"}
+  ],
+  "accuracy": 0.8,
+  "confidence": 0.94
+}
+```
+
+## 特殊说明
+- 必须返回有效的 JSON 格式
+- confidence 范围：0-1.0
+- accuracy = correct_count / total_questions

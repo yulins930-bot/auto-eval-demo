@@ -1,0 +1,143 @@
+# Cursor Prompt: 古诗词答案卷 OCR 校验 — 数据结构化 + 大模型质检
+
+## 背景
+
+我们的业务是 K-12 语文古诗词默写的机器批改。流程是：
+1. 老师手写答案卷 → 扫描 → OCR 识别 → 生成 `standardAnswers`
+2. 学生答卷 → 扫描 → OCR 识别 → 与 standardAnswers 对比 → 自动批改
+
+**问题在第 1 步**：老师答案卷的 OCR 可能识别错误（形近字、草书误判等），也可能老师本身写错了字。无论哪种原因，standardAnswers 一旦出错，后续所有学生的批改结果都会跟着错。
+
+**目标**：用大模型对答案卷 OCR 结果做快速质检，筛出可疑项，再让标注人员进场修复。
+
+## 数据源
+
+数据库表，每行 3 列：`trace_id`、`request_body`（JSON）、`response_body`（JSON）。
+
+### request_body 中与答案卷相关的关键路径：
+
+```
+request_body
+├── contentInfos[]                         # 大题列表
+│   ├── id                                 # 大题 ID: "1"=氓, "2"=离骚, "3"=蜀道难 ...
+│   ├── topicDetail
+│   │   ├── stem                           # 大题标题
+│   │   └── subTopicDetails[]              # 小题列表
+│   │       ├── id                         # 小题序号
+│   │       ├── stem                       # 题干（含 \ifly_answer_0 占位符 = 填空位）
+│   │       └── answers[]                  # ⭐ 答案卷 OCR 的结果（作为标准答案使用）
+│   │           ├── id                     # 空的 index
+│   │           ├── standardAnswer[]       # OCR 识别出的"标准答案"文本
+│   │           └── topicType              # "blank"
+│   └── topicId
+├── inputInfos[]                           # 学生答卷图片（本任务不关注）
+└── templateInfos[]                        # 答案卷模板图片 + 答题区域坐标
+    ├── image.imageData                    # 答案卷扫描图片 URL
+    └── layoutInfos[]                      # 每个填空位在图片上的坐标
+        └── subLayoutInfo[]
+            ├── topicId                    # 关联的大题
+            ├── answerAreas[]              # 每个空的坐标区域
+            │   ├── id
+            │   └── coords[]              # 在答案卷图片上的位置 (ltX, ltY, width, height)
+            └── stemCoords[]
+```
+
+### response_body 中的关键路径（可选参考）：
+
+response_body 的 `correctResults` 包含学生卷的 OCR 和批改结果。其中也携带了 `standardAnswers`，可以交叉验证。但**本任务的核心对象是 request_body 中的答案卷 OCR**。
+
+```
+response_body
+└── correctResults[]
+    └── resultDetail
+        └── subTopicResults[]
+            └── answerAreas[]
+                ├── standardAnswers[]      # 同 request 中的标准答案
+                ├── handInfos[]            # 学生卷的手写 OCR（非本任务重点）
+                │   └── userAnswer
+                │       ├── content        # 学生写的
+                │       └── conf
+                └── correctInfo
+                    └── scoreInfo.wholeScore
+```
+
+## 请帮我写一个 Python 脚本
+
+### Step 1: 结构化提取
+
+从每条 trace 的 `request_body` 中提取答案卷的每个填空位，输出一个扁平 CSV：
+
+| 字段 | 来源 | 说明 |
+|------|------|------|
+| trace_id | 原始行 | |
+| topic_id | contentInfos[].id | 大题 ID |
+| topic_title | contentInfos[].topicDetail.stem | 如"一、氓" |
+| sub_topic_id | subTopicDetails[].id | 小题序号 |
+| sub_topic_stem | subTopicDetails[].stem | 题干原文（清理转义符后） |
+| blank_index | answers[].id | 填空位序号 |
+| ocr_standard_answer | answers[].standardAnswer[0] | ⭐ 答案卷 OCR 出来的文本（待校验对象）|
+| answer_img_url | templateInfos[].image.imageData | 答案卷图片 URL（可用于人工复核）|
+| blank_coord | answerAreas[].coords[0] | 该空在答案卷上的坐标（JSON）|
+
+**题干清理规则**：
+- 移除 `\ifly_answer_0`（填空占位符）
+- 移除多余的 `\\\\`、`\\` 转义
+- 去除首尾空白
+- 保留题号和核心描述
+
+### Step 2: 调用大模型做质检
+
+对结构化后的每行数据，调用大模型 API 判断 OCR 结果是否正确。
+
+**Prompt 设计**：
+
+```
+你是一个古诗词校对专家。以下是一道高中语文古诗词默写填空题，"待校验文本"是从老师手写答案卷 OCR 识别出来的结果。
+
+请你根据题干描述的语境和你的古诗词知识，判断这个 OCR 结果是否正确。
+
+【题干】{sub_topic_stem}
+【待校验文本】{ocr_standard_answer}
+
+请输出 JSON（不要输出其他内容）：
+{
+  "correct": true/false,          // OCR 文本是否就是正确的诗句
+  "correct_text": "...",          // 你认为正确的诗句原文（无论对错都填）
+  "error_type": "none/ocr_misread/teacher_error/ambiguous",
+    // none: 无错误
+    // ocr_misread: 疑似 OCR 形近字误识别（如 晏→宴, 女也→她）
+    // teacher_error: 疑似老师手写就写错了
+    // ambiguous: 无法确定是 OCR 错还是老师错
+  "confidence": 0.0~1.0,          // 你对自己判断的置信度
+  "reason": "..."                 // 简要说明
+}
+```
+
+**典型 case 举例**（方便你理解判断逻辑）：
+
+1. OCR 出 "言笑宴宴"，正确应为 "言笑晏晏" → `ocr_misread`（"晏"和"宴"形近）
+2. OCR 出 "她不爽"，正确应为 "女也不爽" → `ocr_misread`（"女也"连写被识别为"她"）
+3. OCR 出 "扈江离与辟芷兮"，正确应为 "朝搴阰之木兰兮" → 可能 `teacher_error`（老师写错了整句）也可能题目对应关系错位
+4. OCR 出 "纫秋兰以为佣"，正确应为 "夕揽洲之宿莽" → 同上
+
+### Step 3: 汇总输出
+
+在结构化 CSV 基础上追加大模型返回的字段：
+
+| 新增字段 | 说明 |
+|----------|------|
+| llm_correct | 大模型判断是否正确 |
+| llm_correct_text | 大模型给出的正确答案 |
+| llm_error_type | 错误类型 |
+| llm_confidence | 大模型置信度 |
+| llm_reason | 判断理由 |
+
+最终输出一个完整的 CSV，标注人员只需关注 `llm_correct = false` 的行即可。
+
+## 处理要点
+
+1. **编码**：全程 UTF-8，古诗词含生僻字（如 隰、泮、阰、搴）
+2. **批量处理**：数据量可能很大，脚本需支持分批读取和断点续跑
+3. **大模型调用**：加 retry + rate limit 控制，失败的行标记后跳过
+4. **跨页数据**：有些大题（如离骚）跨两页，`contentInfos` 中是完整的不受影响，但 `templateInfos` 的坐标需要注意 `pageIndex`
+5. **答案卷图片 URL 和坐标关联**：`templateInfos[pageIndex].image.imageData` 是该页的图片，`answerAreas[].coords` 是相对该页图片的坐标。如果后续需要裁切空的图片做人工复核，这两个要配合使用

@@ -1,0 +1,13 @@
+# Prompt / 策略参考
+
+完整重构说明见源码：
+
+- ../错别字/未知版本_错别字识别_PROMPT.txt
+- ../test_chinese/未知版本_错别字识别_PROMPT.txt
+
+核心策略（两阶段）：
+
+1. 先识别空内学生写了什么（受约束 OCR）
+2. 再与标答逐字比对 → 输出 a/b/c
+
+平台模板（一期）：`backend/prompts/templates/classify_chinese_typo.j2`

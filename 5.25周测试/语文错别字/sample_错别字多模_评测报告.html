@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"/><title>多模型错别字评测</title>
+<style>
+body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:#f1f5f9;margin:0;padding:24px;color:#0f172a}
+.wrap{max-width:1080px;margin:0 auto}
+h1{margin:0 0 8px;font-size:1.45rem}
+.meta{color:#64748b;font-size:.9rem;margin-bottom:20px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-bottom:20px}
+.card{background:#fff;border-radius:10px;padding:16px;border:1px solid #e2e8f0}
+.card b{display:block;font-size:1.5rem;margin:6px 0}
+.card span{font-size:.85rem;color:#64748b}
+section{background:#fff;border-radius:10px;padding:18px;margin-bottom:16px;border:1px solid #e2e8f0}
+h2{margin:0 0 12px;font-size:1.05rem;border-bottom:1px solid #e2e8f0;padding-bottom:8px}
+table{width:100%;border-collapse:collapse;font-size:.88rem}
+th,td{padding:8px 10px;border-bottom:1px solid #f1f5f9;text-align:left}
+th{color:#64748b;font-weight:600}
+.hl{background:#eff6ff;border-left:4px solid #2563eb;padding:12px;border-radius:0 8px 8px 0}
+.best{color:#16a34a;font-weight:700}
+</style></head><body><div class="wrap">
+<h1>多模型错别字评测对比</h1>
+<p class="meta">sample_错别字多模.csv · 2026-05-25 15:53 ·
+共集投票=三模型均成功行（168 行）</p>
+
+<div class="cards">
+  <div class="card">最佳单模<span>Gemini_3_1_Pro</span>
+    <b>74.82%</b><span>逐字 743/993</span></div>
+  <div class="card">交集多数投票<span>共 168 行</span>
+    <b>76.2%</b><span>逐字 557/731 · 整串 36.31%</span></div>
+  <div class="card">可达上限 Oracle<span>有位任一模判对即算对</span>
+    <b>78.6%</b><span>逐字 1513/1925 · 整串 38.66%</span></div>
+  <div class="card">≥2模投票<span>325 行</span>
+    <b>73.56%</b><span>参考：非严格共集</span></div>
+</div>
+
+<section><h2>各模型（仅统计该模成功行，失败不计）</h2>
+<table><thead><tr>
+<th>模型</th><th>成功行</th><th>失败行</th><th>逐字准确率</th><th>字次</th><th>整串全对</th>
+<th>正确字Recall</th><th>别字Recall</th><th>错字Recall</th>
+</tr></thead><tbody><tr>
+          <td><strong>Gemini_3_1_Pro</strong></td>
+          <td>226</td>
+          <td>210</td>
+          <td>74.82%</td>
+          <td>743/993</td>
+          <td>36.73%</td>
+          <td>0.9378</td>
+          <td>0.582</td>
+          <td>0.212</td>
+        </tr><tr>
+          <td><strong>GPT_5_5</strong></td>
+          <td>431</td>
+          <td>5</td>
+          <td>72.88%</td>
+          <td>1376/1888</td>
+          <td>22.51%</td>
+          <td>0.974</td>
+          <td>0.4947</td>
+          <td>0.0169</td>
+        </tr><tr>
+          <td><strong>豆包_Seed_Pro</strong></td>
+          <td>268</td>
+          <td>168</td>
+          <td>70.11%</td>
+          <td>863/1231</td>
+          <td>29.1%</td>
+          <td>0.869</td>
+          <td>0.5692</td>
+          <td>0.21</td>
+        </tr></tbody></table></section>
+
+<section><h2>交集多数投票（共集）</h2>
+<div class="hl">
+<p>仅在 <strong>168</strong> 行上，GPT_5_5, Gemini_3_1_Pro, 豆包_Seed_Pro 均跑通时，
+按字位多数票（a/b/c）合成 judge 再与 judge_gt 比。</p>
+<ul>
+<li>逐字准确率：<strong>76.2%</strong>（557/731）</li>
+<li>整串全对率：<strong>36.31%</strong>（61/168）</li>
+<li>别字 Recall 0.6196 · 错字 Recall 0.0859 · 正确字 Recall 0.98</li>
+</ul></div></section>
+
+<section><h2>可达最好（Oracle 上界）</h2>
+<p>每位：只要<strong>任一</strong>成功模型在该字位与金标一致，即计为对。行数 432（至少一模成功）。</p>
+<ul>
+<li>逐字：<strong class="best">78.6%</strong>（1513/1925）</li>
+<li>整串全对：<strong>38.66%</strong>（167/432）</li>
+</ul></section>
+</div></body></html>

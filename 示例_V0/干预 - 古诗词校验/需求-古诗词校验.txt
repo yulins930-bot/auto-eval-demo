@@ -1,0 +1,8 @@
+OCR_standard_answer代表 引擎识别结果。识别结果（0=错误）这个代表人工标注。这个是我们现在需要看模型能否正确矫正引擎识别结果。引擎是基于手写OCR识别古诗词，但这个古诗词可能错误。需要校验.
+
+输出该古诗词是否为合法古诗词，true合法 false不合法
+
+
+doubao-seed-2-0-mini-260215
+
+gemini-3.1-flash-lite-preview

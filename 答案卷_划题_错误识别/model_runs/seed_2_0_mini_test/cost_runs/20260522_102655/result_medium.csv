@@ -1,0 +1,3 @@
+﻿辅助列,trace_id,topic_id,topic_title,sub_topic_id,sub_topic_stem,blank_index_in_topic,global_blank_seq,ocr_standard_answer,识别结果（0=错误）,answer_img_url,answer_img_page,blank_coord,Unnamed: 13,original_ocr,wrong_format,llm_provider,llm_model,llm_correct,llm_correct_text,llm_error_type,llm_confidence,llm_reason,llm_prefilter_is_classical,llm_prefilter_reason,llm_prefilter_entry_type
+,,,,,,,,独夫之心,,,,,,,,gpt,doubao-seed-2-0-mini-260215,True,独夫之心,none,1.0,《阿房宫赋》片段对齐,,,
+,,,,,,,,日益骄固,,,,,,,,gpt,doubao-seed-2-0-mini-260215,True,日益骄固,none,1.0,《阿房宫赋》片段对齐,,,

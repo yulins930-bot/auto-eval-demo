@@ -1,0 +1,29 @@
+OPENAI API KEY：
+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
+
+GEMINI API KEY：
+AIzaSyDTKuThkb34K8YQYDykVMjwfDOal4opSHs
+
+model name:
+gemini-3.1-flash-lite-preview
+
+GLM API KEY：
+e5abe6e181644dad8eafe4d3e395af23.cIojhhc4iMlDP4xm
+
+SEED API KEY：
+cd24a06c-4822-4100-a241-80681e6577db
+
+model name: 
+doubao-seed-2-0-pro-260215
+doubao-seed-2-0-mini-260215
+
+API_KEY = 'ark-5eda1fe7-2301-4fd3-808a-0e010d8f9353-6ec0b'
+MODEL_NAME = 'ep-20260513211526-9cp6w'
+
+KIMI：
+sk-yvlNisdWU3FPO4nn9W8aBVHLbiH0NredG1pV5LvqzJk5E4f1
+
+FeedWE:
+1Bb6kStGyGcPskR37dCmUSchR9uslJwuk78gHjAXoRg
+
+
